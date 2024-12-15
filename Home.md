@@ -16,9 +16,8 @@ Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wi
 
 ----
 
-> Frage: Foodsharing Vorarlberg ist A eine Initiative B eine Organisation
-
-> Frage: F Ich muss mich regelmäßig beteiligen.
+Frage: Foodsharing Vorarlberg ist A eine Initiative B eine Organisation
+Frage: F Ich muss mich regelmäßig beteiligen.
 
 ----
 
