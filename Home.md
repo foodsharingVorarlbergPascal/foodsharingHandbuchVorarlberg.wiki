@@ -88,15 +88,15 @@ Im Quiz sind summiert maximal 2 Fehlerpunkte erlaubt (können zwischen 0,25 und 
 
 Bei Fragen wird Hilfe unter folgenden Adressen geboten:
 
-[servus.bregenz@foodsharing.n](mailto:servus.bregenz@foodsharing.at)etwork
+[servus.bregenz@foodsharing.network](mailto:servus.bregenz@foodsharing.network)
 
-[servus.bludenz@foodsharing.](mailto:servus.bludenz@foodsharing.at)[n](mailto:servus.bregenz@foodsharing.at)etwork
+[servus.bludenz@foodsharing.network](mailto:servus.bludenz@foodsharing.network)
 
-[servus.bregenzerwald@foodsharing](mailto:servus.bregenzerwald@foodsharing.at)[.n](mailto:servus.bregenz@foodsharing.at)etwork
+[servus.bregenzerwald@foodsharing.network](mailto:servus.bregenzerwald@foodsharing.network)
 
-[servus.dornbirn@foodsharing](mailto:servus.dornbirn@foodsharing.at)[.n](mailto:servus.bregenz@foodsharing.at)etwork
+[servus.dornbirn@foodsharing.network](mailto:servus.dornbirn@foodsharing.network)
 
-[servus.feldkirch@foodsharing](mailto:servus.feldkirch@foodsharing.at)[.n](mailto:servus.bregenz@foodsharing.at)etwork
+[servus.feldkirch@foodsharingnetwork](mailto:servus.feldkirch@foodsharing.network)
 
 # 🌱 Rechtsvereinbarung Foodsavende, Eigenerklärung - Verhaltenskodex und Sorgfaltspflichten (gekürzte Variante)
 
