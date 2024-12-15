@@ -14,9 +14,13 @@ Es hilft zur Vorbereitung auf das Quiz, dient als eine Einführung und beinhalte
 
 Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wirst du noch brauchen. Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
 
+----
+
 > Frage: Foodsharing Vorarlberg ist A eine Initiative B eine Organisation
 
 > Frage: F Ich muss mich regelmäßig beteiligen.
+
+----
 
 Für unser Ziel Lebensmittel vor der Tonne zu retten, benötigen wir Kooperationspartner, denen wir eine gute Zusammenarbeit gewährleisten. Das schaffen wir mit den von foodsharing ausgearbeiteten Regeln, die im Wiki beschrieben und hier im Handbuch zusammengefasst sind. Das Wiki ist sehr ausführlich, wodurch die Gefahr besteht, dass wesentliche Inhalte überflogen werden.
 
