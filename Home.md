@@ -5,7 +5,7 @@ Kann noch unvollständig sein, in Bearbeitung
 Wir setzen uns für mehr Lebensmittelwertschätzung und gegen  
 Lebensmittelverschwendung ein.
 
-Als Mitglied der Initiative foodsharing.at in Vorarlberg hast du die Möglichkeit bei Kooperierenden Betrieben die Abholung unverkäuflicher Lebensmittel zu übernehmen und holst diese zur festgelegten Zeit ab. Was und wie viel das ist, ist unbekannt. Meistens ist es aber recht viel, kann von geschickten Fahrradfahrern bei Kooperationen in Vorarlberg Autofrei abgeholt werden. Wie du die Lebensmittel verwendest, ist dir überlassen, wenn du sie nicht verkaufst oder eine Tauschware erwartest und dafür sorgst, das sie von Menschen gegessen werden. Wer Mitglied werden will, muss vier Einführungen und ein Quiz bestehen. Dann kannst du selbst entscheiden, wann und wie oft du Abholungen machen möchtest. 
+Als Mitglied der Initiative foodsharing.at in Vorarlberg hast du die Möglichkeit bei Kooperierenden Betrieben die Abholung unverkäuflicher Lebensmittel zu übernehmen und holst diese zur festgelegten Zeit ab. Was und wie viel das ist, ist unbekannt. Meistens ist es aber recht viel, kann von geschickten Fahrradfahrern bei Kooperationen in Vorarlberg Autfrei abgeholt werden. Wie du die Lebensmittel verwendest, ist dir überlassen, wenn du sie nicht verkaufst oder eine Tauschware erwartest und dafür sorgst, das sie von Menschen gegessen werden. Wer Mitglied werden will, muss vier Einführungen und ein Quiz bestehen. Dann kannst du selbst entscheiden, wann und wie oft du Abholungen machen möchtest. 
 
   
 Dieses Handbuch ist eine Einführung und ein Nachschlagewerk für alle Foodsavenden, die in Vorarlberg Abholungen machen bzw. machen wollen. 
@@ -218,9 +218,9 @@ Bei korrektem Umgang können VD-Lebensmittel am selben Tag noch genießbar sein.
 Frage: T Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich darauf hinweise.
 
 ### 🌱 Sensible Lebensmittel
-🥩 rohes Fleisch
-🐟 roher Fisch 
-🥚 rohe Eier
+🥩 rohes Fleisch  
+🐟 roher Fisch   
+🥚 rohe Eier  
 🐚 rohe Meeresfrüchte
 
 ### 🌱 Empfindliche Lebensmittel
