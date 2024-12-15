@@ -214,17 +214,12 @@ Bei korrektem Umgang können VD-Lebensmittel am selben Tag noch genießbar sein.
 Frage: T Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich darauf hinweise.
 
 ### 🌱 Sensible Lebensmittel
-
 🥩 rohes Fleisch
-
 🐟 roher Fisch 
-
 🥚 rohe Eier
-
 🐚 rohe Meeresfrüchte
 
 ### 🌱 Empfindliche Lebensmittel
-
 🥗 Feinkost, fertige Salate  
 🍰 Creme- und Frucht-Backwaren  
 🥛 Milchprodukte  
