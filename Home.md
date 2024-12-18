@@ -360,7 +360,7 @@ Wenn du einen Ausweis hast und an einer der Online-Hygieneschulungen in Österre
 - Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://foodsharing.at/dashboard). Dort siehst du alle aktuellen, persönlichen Informationen wie Abholtermine, Termine zu Treffen und Hygieneschulungen sowie die neuesten Pinnwand- und Forenbeiträge.
 - Achte auf deine E-Mails, da Chatnachrichten üblicherweise per E-Mail weitergeleitet werden. Schau regelmäßig auf die Webseite, neue Betriebe werden dir nur per Glocke angezeigt. Für schnellere Kommunikation kannst du die Android-App vom [PlayStore](https://play.google.com/store/search?q=foodsharing&c=apps) oder [F-Droid](https://f-droid.org/packages/de.foodsharing.app/) verwenden. Die App bietet jedoch nur die Möglichkeit zur Kommunikation, eine Übersicht über Essenskörbe und Abgabestellen sowie eine Liste deiner Termine.
 - Einige Handy-Browser unterstützen Push-Benachrichtigungen, die du in den Profileinstellungen aktivieren kannst. So erhältst du Nachrichten sofort und kannst spontan einspringen.
-- Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten. Beispielsweise bearbeitet die AG zu diesem Handbuch dieses. Dort wird zentral ein Forum verwendet.
+- Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten.
 - Essenskörbe sind Online-Kleinanzeigen, über die man Lebensmittel verschenken kann. Fotografiere und beschreibe die Lebensmittel.
 - Abstimmungen/Umfragen können von der Abstimmungs-AG erstellt werden, an denen alle teilnehmen können.
 - Termine können von den BOTs erstellt werden, bei denen alle eine Zu- oder Absage machen können.
