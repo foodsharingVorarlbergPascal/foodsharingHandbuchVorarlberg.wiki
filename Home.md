@@ -211,7 +211,7 @@ Bakterien vermehren sich durch Zellteilung rasant. Auf zu kühlende Produkten, w
 
 ### 🌱 Basis Schulung
 
-In Österreich musst du mindestens jährlich bei der Online Hygiene Schulung teilnehmen. Um dich, andere und Kooperationen zu schützen. [Termine siehst du auf deinem Dashboard oder im Bezirk Österreich](https://github.com/region%3Fbid=63&sub=events). Besonderheiten zu Betrieben findest du in den Betriebsteams. Der Inhalt der Schulung ist in diesem Kapitel zusammen gefasst. Die ausführliche Hygieneschulung, die mit dem Quiz auf der Plattform bestätigt werden muss ist auch gültig. Zu diesem Quiz findest du auf der Profilseite links.
+In Österreich musst du mindestens jährlich bei der Online Hygiene Schulung teilnehmen. Um dich, andere und Kooperationen zu schützen. [Termine siehst du auf deinem Dashboard oder im Bezirk Österreich](https://foodsharing.at/region?bid=63&sub=events). Besonderheiten zu Betrieben findest du in den Betriebsteams. Der Inhalt der Schulung ist in diesem Kapitel zusammen gefasst. Die ausführliche Hygieneschulung, die mit dem Quiz auf der Plattform bestätigt werden muss ist auch gültig. Zu diesem Quiz findest du auf der Profilseite links.
 
 -----------
 
@@ -361,8 +361,8 @@ Wenn du einen Ausweis hast und an einer der online “Hygieneschulung Österreic
 # 🌱Kleiner Webseiten-Guide
 
 - Die Plattform zeigt nur, was für die jeweilige Person relevant ist.
-- In der Obersten Leiste findest du alles: die [Karte](https://github.com/karte) mit den Betrieben und offenen Kühlschränken, den Link zum [Wiki](https://wiki.foodsharing.de/) (unter "Hilfe nötig?" oder im Menü am Handy), die Team- und persönlichen [Nachrichten](https://github.com/%3Fpage=msg), Neue relevante Informationen (Glocke mit Anzahl der neuen Informationen) und vieles mehr. 
-- Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://github.com/%3Fpage=dashboard). Dort siehst du alle aktuellen, persönlichen Informationen, wie Abholtermine, Termine zu Treffen und Hygieneschulungen und die neuesten Pinnwand- und Forenbeiträge.
+- In der Obersten Leiste findest du alles: die [Karte](https://foodsharing.at/karte) mit den Betrieben und offenen Kühlschränken, den Link zum [Wiki](https://wiki.foodsharing.de/) (unter "Hilfe nötig?" oder im Menü am Handy), die Team- und persönlichen [Nachrichten](https://foodsharing.at/msg), Neue relevante Informationen (Glocke mit Anzahl der neuen Informationen) und vieles mehr. 
+- Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://beta.foodsharing.at/dashboard). Dort siehst du alle aktuellen, persönlichen Informationen, wie Abholtermine, Termine zu Treffen und Hygieneschulungen und die neuesten Pinnwand- und Forenbeiträge.
 - Achte auf deine E-Mails, Chatnachrichten werden dir üblicherweise per mail weitergeleitet. Schau regelmäßig auf die Webseite, neue Betriebe werden dir nur per Glocke angezeigt. Wenn du magst, kannst du für schnellere Kommunikation die Android App vom [PlayStore](https://play.google.com/store/search?q=foodsharing&c=apps) oder [F-Droid](https://f-droid.org/packages/de.foodsharing.app/) verwenden. Die App bietet allerdings nur die Möglichkeit zur Kommunikation, eine Übersicht über Essenskörbe und Abgabestellen sowie eine Liste deiner Termine.
 - Einige Handy-Browser unterstützen Push-Benachrichtigungen, die du in den Profileinstellungen aktivieren kannst. So erhältst du Nachrichten sofort und kannst spontan einspringen.
 - Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten. Beispielsweise die AG zu diesem Handbuch bearbeitet dieses. Dort wird zentral ein Forum verwendet.
