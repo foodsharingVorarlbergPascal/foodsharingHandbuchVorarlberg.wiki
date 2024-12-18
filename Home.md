@@ -13,8 +13,7 @@ Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wi
 
 -----------
 
-Frage: Foodsharing Vorarlberg ist **A** eine Initiative **B** eine Organisation
-
+Frage: Foodsharing Vorarlberg ist **A** eine Initiative **B** eine Organisation  
 Frage: **F** Ich muss mich regelmäßig beteiligen.
 
 -----------
@@ -173,14 +172,10 @@ Frage: **J** Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigiere
 
 -----------
 
-Frage: **K** Freunde ohne Foodsharing Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen
-
-Frage: **L** Befinden sich 2 Abholtermine nebeneinander müssen die 2 eingetragenen Personen zeitgleich in den Betrieb
-
-Frage: **M** Der Betrieb sieht am foodsharingausweis, dass ich die Verantwortung für die Produkte übernehme
-
-Frage: **N** Wenn ich mich für eine Abholung eintrage muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss dann aber für Ersatz sorgen.
-
+Frage: **K** Freunde ohne Foodsharing Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen  
+Frage: **L** Befinden sich 2 Abholtermine nebeneinander müssen die 2 eingetragenen Personen zeitgleich in den Betrieb  
+Frage: **M** Der Betrieb sieht am foodsharingausweis, dass ich die Verantwortung für die Produkte übernehme  
+Frage: **N** Wenn ich mich für eine Abholung eintrage muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss dann aber für Ersatz sorgen.  
 Frage: **O** Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
 
 -----------
@@ -203,8 +198,7 @@ Ich verzichte gegenüber dem [foodsharing e.V.](https://wiki.foodsharing.de/Food
 
 -----------
 
-Frage: **P** Ich allein trage die Verantwortung über die geretteten Lebensmittel
-
+Frage: **P** Ich allein trage die Verantwortung über die geretteten Lebensmittel  
 Frage: **Q** Fehlverhalten kann Kooperationen gefährden, daher müssen diese gemeldet werden.
 
 -----------
@@ -290,8 +284,7 @@ Lagerung: dunkel, trocken
 
 -----------
 
-Frage: **U** Zubereiteten Reis kann ich selbst sofort gefrieren und nach dem Auftauen sofort erhitzen und essen.
-
+Frage: **U** Zubereiteten Reis kann ich selbst sofort gefrieren und nach dem Auftauen sofort erhitzen und essen.  
 Frage: **V** Eier mit 5 Tagen überschrittenem MHD darf ich nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen, die enthalten sein können, absterben; Toxine scheiden diese nicht aus.
 
 -----------
@@ -314,7 +307,7 @@ Der Umgang mit Lebensmitteln ist zu unterlassen bei Krankheiten wie z.B.:
 
 - 💩 Durchfall
 - 🤮  Übelkeit und Erbrechen
-- 🩹 Hauterkrankungen und offenen, eitrigen, entzündeten o. nässenden Wunden
+- 🖐️ Hauterkrankungen und offenen, eitrigen, entzündeten o. nässenden Wunden
 - 🤧 Starke Erkältung
 - 🤒 bei ansteckenden Krankheiten, v.a. Cholera, Typhus, Paratyphus, Hepatitis, Salmonellose
 - 🌡️ Bei Fieber über 38,5 °C
@@ -353,8 +346,7 @@ Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 [Einführungsabhol
 
 -----------
 
-Frage: **Y** Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen
-
+Frage: **Y** Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen  
 Frage: **Z** Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
 
 -----------
