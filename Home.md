@@ -1,15 +1,15 @@
 # Foodsharing Vorarlberg Handbuch
 
-Wir setzen uns für mehr Lebensmittelwertschätzung und gegen  
+Wir setzen uns für mehr Wertschätzung von Lebensmitteln und gegen  
 Lebensmittelverschwendung ein.
 
-Als Mitglied der Initiative foodsharing.at in Vorarlberg hast du die Möglichkeit bei Kooperierenden Betrieben die Abholung unverkäuflicher Lebensmittel zu übernehmen und holst diese zur festgelegten Zeit ab. Was und wie viel das ist, ist unbekannt. Meistens ist es aber recht viel, kann von geschickten Fahrradfahrern bei Kooperationen in Vorarlberg Autofrei abgeholt werden. Wie du die Lebensmittel verwendest, ist dir überlassen, wenn du sie nicht verkaufst oder eine Tauschware erwartest und dafür sorgst, das sie von Menschen gegessen werden. Wer Mitglied werden will, muss vier Einführungen und ein Quiz bestehen. Dann kannst du selbst entscheiden, wann und wie oft du Abholungen machen möchtest. 
-  
-Dieses Handbuch ist eine Einführung und ein Nachschlagewerk für alle Foodsavenden, die in Vorarlberg Abholungen machen bzw. machen wollen. 
+Als Mitglied der Initiative foodsharing.at in Vorarlberg hast du die Möglichkeit, bei kooperierenden Betrieben unverkäufliche Lebensmittel abzuholen und diese zur festgelegten Zeit abzuholen. Was und wie viel das ist, ist unbekannt. Meistens ist es aber recht viel, das von geschickten Fahrradfahrern bei Kooperationen in Vorarlberg autofrei abgeholt werden kann. Wie du die Lebensmittel verwendest, ist dir überlassen, solange du sie nicht verkaufst oder eine Tauschware erwartest und dafür sorgst, dass sie von Menschen gegessen werden. Wer Mitglied werden möchte, muss vier Einführungen und ein Quiz bestehen. Danach kannst du selbst entscheiden, wann und wie oft du Abholungen durchführen möchtest. 
 
-Es hilft zur Vorbereitung auf das Quiz, dient als eine Einführung und beinhaltet alle Informationen, die für foodsharing in Vorarlberg wichtig sind.
+Dieses Handbuch ist eine Einführung und ein Nachschlagewerk für alle Foodsavenden, die in Vorarlberg Abholungen durchführen oder machen wollen. 
 
-Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wirst diese abgeben müssen. Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
+Es hilft dir zur Vorbereitung auf das Quiz, dient als Einführung und beinhaltet alle wichtigen Informationen, die für foodsharing in Vorarlberg wichtig sind.
+
+Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese musst du abgeben. Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
 
 -----------
 
@@ -18,16 +18,17 @@ Frage: **F** Ich muss mich regelmäßig beteiligen.
 
 -----------
 
-Für unser Ziel Lebensmittel vor der Tonne zu retten, benötigen wir Kooperationspartner, denen wir eine gute Zusammenarbeit gewährleisten. Das schaffen wir mit den von foodsharing ausgearbeiteten Regeln, die im Wiki beschrieben und hier im Handbuch zusammengefasst sind. Das Wiki ist sehr ausführlich, wodurch die Gefahr besteht, dass wesentliche Inhalte überflogen werden. In Vorarlberg halten wir uns an die Reglen in diesem Handbuch beschrieben. Bei Differenzen im Vergleich zum Wiki gelten die dort festgelegten Regeln.
+Für unser Ziel, Lebensmittel vor der Tonne zu retten, benötigen wir Kooperationspartner, mit denen wir eine gute Zusammenarbeit gewährleisten. Das schaffen wir mit den von foodsharing ausgearbeiteten Regeln, die im Wiki beschrieben und hier im Handbuch zusammengefasst sind. Das Wiki ist sehr ausführlich, was die Gefahr birgt, dass wesentliche Inhalte überflogen werden. In Vorarlberg halten wir uns an die Regeln, die in diesem Handbuch beschrieben sind. Bei Differenzen im Vergleich zum Wiki gelten die dort festgelegten Regeln.
 
 In den Titeln ist markiert, von wem das Kapitel unbedingt verstanden werden muss.
 
-🌱 Für alle Mitglieder und die die es werden wollen (Foodsharing Ausweis)  
-🛒 Für alle die als Betriebsverantwortliche Kooperationen aufbauen oder pflegen wollen  
-🗣️ Personen die Botschafter:in werden wollen  
-📖 Über dieses Handbuch, Arbeitsweise der Autoren
+🌱 Für alle Mitglieder und die, die es werden wollen (Foodsharing-Ausweis)  
+🛒 Für alle, die als Betriebsverantwortliche Kooperationen aufbauen oder pflegen wollen  
+🗣️ Für Personen, die Botschafter:in werden wollen  
+📖 Über dieses Handbuch und die Arbeitsweise der Autoren
 
-Änderungsvorschläge, Korrekturen Lob und Kritik zu dem Handbuch an handbuch.vorarlberg@foodsharing.network senden.
+Änderungsvorschläge, Korrekturen, Lob und Kritik zu diesem Handbuch bitte an handbuch.vorarlberg@foodsharing.network senden.
+
 
 # 🌱 Rollen der Mitglieder bei foodsharing
 
