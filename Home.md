@@ -80,7 +80,7 @@ Frage: **H** Bei Fragen, die den Bezirk betreffen, wende ich mich an den/die BOT
 
 Mitglieder des Teams begrüßen neue Foodsavende, die das Quiz bestanden haben und einem Bezirk beitreten.
 
-## 🌱 Betrieb
+# 🌱 Betrieb
 
 Ein Betrieb ist im foodsharing-Sinne ein einzelner Ort, an dem Lebensmittel verkauft, verarbeitet oder gelagert werden (z.B. Supermarkt-Filiale, Bäckerei, Restaurant, Bauernhof, Kantine, Stand auf einem Wochenmarkt, ein Zentrallager). Bei mehreren Standorten ist jeder Standort ein Betrieb.
 
@@ -218,7 +218,7 @@ Frage: **R** Bis ich die Schulung für Abholungen benötige, habe ich eine Über
 
 ### 🌱 Mindesthaltbarkeitsdatum (MHD)
 
-Das MHD ist ein Versprechen des Herstellers, bis zu welchem das Lebensmittel spezifische Eigenschaften wie Farbe, Textur und Geschmack behält. Lebensmittel sind oft auch nach Ablauf des MHD nicht genießbar. Mit einem Hinweis können diese Lebensmittel jedoch auch nach Überschreitung des MHD weitergegeben werden, außer bei Eiern (siehe unten). Vor der Weitergabe oder dem Konsum sollte ein sensorischer Test (Sehen, Riechen, Schmecken) durchgeführt werden, sofern keine Verpackung geöffnet werden muss.
+Das MHD ist ein Versprechen des Herstellers, bis zu welchem das Lebensmittel spezifische Eigenschaften wie Farbe, Textur und Geschmack behält. Lebensmittel sind oft auch nach Ablauf des MHD noch genießbar. Mit einem Hinweis können diese Lebensmittel jedoch auch nach Überschreitung des MHD weitergegeben werden, außer bei Eiern (siehe unten). Vor der Weitergabe oder dem Konsum sollte ein sensorischer Test (Sehen, Riechen, Schmecken) durchgeführt werden, sofern keine Verpackung geöffnet werden muss.
 
 -----------
 
