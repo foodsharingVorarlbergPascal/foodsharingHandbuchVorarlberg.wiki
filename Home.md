@@ -4,7 +4,6 @@ Wir setzen uns für mehr Lebensmittelwertschätzung und gegen
 Lebensmittelverschwendung ein.
 
 Als Mitglied der Initiative foodsharing.at in Vorarlberg hast du die Möglichkeit bei Kooperierenden Betrieben die Abholung unverkäuflicher Lebensmittel zu übernehmen und holst diese zur festgelegten Zeit ab. Was und wie viel das ist, ist unbekannt. Meistens ist es aber recht viel, kann von geschickten Fahrradfahrern bei Kooperationen in Vorarlberg Autofrei abgeholt werden. Wie du die Lebensmittel verwendest, ist dir überlassen, wenn du sie nicht verkaufst oder eine Tauschware erwartest und dafür sorgst, das sie von Menschen gegessen werden. Wer Mitglied werden will, muss vier Einführungen und ein Quiz bestehen. Dann kannst du selbst entscheiden, wann und wie oft du Abholungen machen möchtest. 
-
   
 Dieses Handbuch ist eine Einführung und ein Nachschlagewerk für alle Foodsavenden, die in Vorarlberg Abholungen machen bzw. machen wollen. 
 
@@ -14,9 +13,9 @@ Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wi
 
 -----------
 
-Frage: Foodsharing Vorarlberg ist A eine Initiative B eine Organisation
+Frage: Foodsharing Vorarlberg ist **A** eine Initiative **B** eine Organisation
 
-Frage: F Ich muss mich regelmäßig beteiligen.
+Frage: **F** Ich muss mich regelmäßig beteiligen.
 
 -----------
 
@@ -24,12 +23,9 @@ Für unser Ziel Lebensmittel vor der Tonne zu retten, benötigen wir Kooperation
 
 In den Titeln ist markiert, von wem das Kapitel unbedingt verstanden werden muss.
 
-🌱 Für alle Mitglieder und die die es werden wollen (Foodsharing Ausweis)
-
-🛒 Für alle die als Betriebsverantwortliche Kooperationen aufbauen oder pflegen wollen
-
-🗣️ Personen die Botschafter:in werden wollen
-
+🌱 Für alle Mitglieder und die die es werden wollen (Foodsharing Ausweis)  
+🛒 Für alle die als Betriebsverantwortliche Kooperationen aufbauen oder pflegen wollen  
+🗣️ Personen die Botschafter:in werden wollen  
 📖 Über dieses Handbuch, Arbeitsweise der Autoren
 
 Änderungsvorschläge, Korrekturen Lob und Kritik zu dem Handbuch an handbuch.vorarlberg@foodsharing.network senden.
@@ -42,7 +38,7 @@ Ein:e Foodsharer:in ist ein registriertes Mitglied von [foodsharing](https://foo
 
 -----------
 
-Frage: Foodsharende dürfen bei Betrieben Lebensmittel abholen C ja  D nein
+Frage: **C** Foodsharende dürfen bei Betrieben Lebensmittel abholen
 
 -----------
 
@@ -58,19 +54,18 @@ Frage: Foodsharende dürfen bei Betrieben Lebensmittel abholen C ja  D nein
 
 -----------
 
-Frage: Foodsavende E haben weitere Einführungen bekommen, F können sich selbständig   in Abholtermine eintragen, G können Betriebe zur Kooperation bitten
+Frage: Foodsavende **D** haben weitere Einführungen bekommen, **E** können sich selbständig   in Abholtermine eintragen, **F** können Betriebe zur Kooperation bitten
 
 -----------
 
 ## 🌱 Betriebsverantwortliche (BV)
 
-Betriebsverantwortliche haben ein weiteres Quiz bestanden. 
-
+Betriebsverantwortliche haben ein weiteres Quiz bestanden.  
 Sie sind für die Pflege der Kooperation mit einem Betrieb zuständig, Ansprech-Personen für den Betrieb und alle Foodsavenden im zugehörigen Betriebsteam.
 
 -----------
 
-Frage: H Foodsavende sind automatisch Betriebsverantwortliche
+Frage: **G** Foodsavende sind automatisch Betriebsverantwortliche
 
 -----------
 
@@ -80,7 +75,7 @@ BOTs leiten und repräsentieren foodsharing in einem oder mehreren Bezirken, sie
 
 -----------
 
-Frage: I Bei Fragen, die den Bezirk betreffen, wende ich mich an den / die BOT
+Frage: **H** Bei Fragen, die den Bezirk betreffen, wende ich mich an den / die BOT
 
 -----------
 
@@ -94,24 +89,19 @@ Ein Betrieb ist im foodsharing-Sinne ein einzelner Ort, an dem Lebensmittel verk
 
 # 🌱 Quiz
 
-Zum Quiz gelangst du wie folgt: Profilbild, rechts oben →  Einstellungen → Werde Foodsaver:in
+Zum Quiz gelangst du wie folgt: Profilbild, rechts oben →  Einstellungen → Werde Foodsaver:in.
 
 Zur Vorbereitung und danach hilft dir in Vorarlberg dieses Dokument. Für eine Ausführliche Fassung und um Hintergründe zu verstehen, kannst du das [foodsharing Wiki](https://wiki.foodsharing.de/) nutzen.
 
-[6 min langes Video zur Vorbereitung aufs Quiz](https://youtu.be/9Fk6MHC-M1o).
+[6 min langes Youtube-Video zur Vorbereitung aufs Quiz](https://youtu.be/9Fk6MHC-M1o).
 
 Im Quiz sind summiert maximal 2 Fehlerpunkte erlaubt (können zwischen 0,25 und 3 liegen). Nach 3 nicht bestandenen Versuchen ist eine Pause von einem Monat erforderlich. 
 
-Bei Fragen wird Hilfe unter folgenden Adressen geboten:
-
-[servus.bregenz@foodsharing.network](mailto:servus.bregenz@foodsharing.network)
-
-[servus.bludenz@foodsharing.network](mailto:servus.bludenz@foodsharing.network)
-
-[servus.bregenzerwald@foodsharing.network](mailto:servus.bregenzerwald@foodsharing.network)
-
-[servus.dornbirn@foodsharing.network](mailto:servus.dornbirn@foodsharing.network)
-
+Bei Fragen wird Hilfe unter folgenden Adressen geboten:  
+[servus.bregenz@foodsharing.network](mailto:servus.bregenz@foodsharing.network),  
+[servus.bludenz@foodsharing.network](mailto:servus.bludenz@foodsharing.network),  
+[servus.bregenzerwald@foodsharing.network](mailto:servus.bregenzerwald@foodsharing.network),  
+[servus.dornbirn@foodsharing.network](mailto:servus.dornbirn@foodsharing.network),  
 [servus.feldkirch@foodsharing.network](mailto:servus.feldkirch@foodsharing.network)
 
 # 🌱 Rechtsvereinbarung Foodsavende, Eigenerklärung - Verhaltenskodex und Sorgfaltspflichten (gekürzte Variante)
@@ -140,22 +130,20 @@ Ich bestätige, die Verhaltensregeln einzuhalten. Verstöße andere Foodsavenden
 
 -----------
 
-Frage: J mit der Bestätigung der Rechtsvereinbarung für Foodsavende, darf ich keine Kooperationen aufbauen
+Frage: **I** mit der Bestätigung der Rechtsvereinbarung für Foodsavende, darf ich keine Kooperationen aufbauen
 
 -----------
 
 ## 🌱 Verhaltensregeln
 
-Die [Verhaltensregeln](https://wiki.foodsharing.de/Verhaltensregeln) sind im Wiki als Verhaltensregeln, [Regelverletzungen Konsequenzen und Bearbeitung](https://wiki.foodsharing.de/Regelverletzungen_-_Konsequenzen_und_Bearbeitung), [Grundsätze](https://wiki.foodsharing.de/Grunds%C3%A4tze) und  [Kontext und Selbstverständnis](https://wiki.foodsharing.de/Kontext_und_Selbstverst%C3%A4ndnis) sehr ausführlich beschrieben und erläutert, diese Punkte  sind hier redundanzfrei zusammengefasst.
+Die Verhaltensregeln sind im Wiki als [Verhaltensregeln](https://wiki.foodsharing.de/Verhaltensregeln), [Regelverletzungen Konsequenzen und Bearbeitung](https://wiki.foodsharing.de/Regelverletzungen_-_Konsequenzen_und_Bearbeitung), [Grundsätze](https://wiki.foodsharing.de/Grunds%C3%A4tze) und  [Kontext und Selbstverständnis](https://wiki.foodsharing.de/Kontext_und_Selbstverst%C3%A4ndnis) sehr ausführlich beschrieben und erläutert, diese Punkte  sind hier redundanzfrei zusammengefasst.
 
 - Foodsavende sind verpflichtet, in ihrem Profil auf der foodsharing-Plattform Name, Postadresse, Geburtsdatum, Profilfoto, auf dem sie erkennbar sind, und eine Telefonnummer korrekt einzutragen, aktuell zu halten und sie auf Anfrage mit einem Ausweisdokument nachzuweisen.
-
-
 - Informationen zu den internen Abläufen bei foodsharing (z.B. persönliche Daten anderer Foodsavenden, Details zu Kooperationen, Abholzeiten) dürfen nur innerhalb von foodsharing und nur an die Foodsavende kommuniziert werden, die sie für die Arbeit bei foodsharing benötigen.
 
 -----------
 
-Frage: K Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren lassen
+Frage: **J** Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren lassen
 
 -----------
 
@@ -185,15 +173,15 @@ Frage: K Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren la
 
 -----------
 
-Frage: K Freunde ohne Foodsharing Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen
+Frage: **K** Freunde ohne Foodsharing Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen
 
-Frage: L Befinden sich 2 Abholtermine nebeneinander müssen die 2 eingetragenen Personen zeitgleich in den Betrieb
+Frage: **L** Befinden sich 2 Abholtermine nebeneinander müssen die 2 eingetragenen Personen zeitgleich in den Betrieb
 
-Frage: M Der Betrieb sieht am foodsharingausweis, dass ich die Verantwortung für die Produkte übernehme
+Frage: **M** Der Betrieb sieht am foodsharingausweis, dass ich die Verantwortung für die Produkte übernehme
 
-Frage: N Wenn ich mich für eine Abholung eintrage muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss dann aber für Ersatz sorgen.
+Frage: **N** Wenn ich mich für eine Abholung eintrage muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss dann aber für Ersatz sorgen.
 
-Frage: O Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
+Frage: **O** Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
 
 -----------
 
@@ -215,9 +203,9 @@ Ich verzichte gegenüber dem [foodsharing e.V.](https://wiki.foodsharing.de/Food
 
 -----------
 
-Frage: P Ich allein trage die Verantwortung über die geretteten Lebensmittel
+Frage: **P** Ich allein trage die Verantwortung über die geretteten Lebensmittel
 
-Frage: Q Fehlverhalten kann Kooperationen gefährden, daher müssen diese gemeldet werden.
+Frage: **Q** Fehlverhalten kann Kooperationen gefährden, daher müssen diese gemeldet werden.
 
 -----------
 
@@ -233,7 +221,7 @@ In Österreich musst du mindestens jährlich bei der Online Hygiene Schulung tei
 
 -----------
 
-Frage: R bis ich die Schulung für Abholungen brauche habe ich eine Übergangsfrist.
+Frage: **R** bis ich die Schulung für Abholungen brauche habe ich eine Übergangsfrist.
 
 -----------
 
@@ -243,7 +231,7 @@ Das MHD ist ein Versprechen des Herstellers bis zu welchem das Lebensmittel spez
 
 -----------
 
-Frage: S Ananas in der Dose bei der das MHD 1 Mon. Überschritten ist muss ich öffnen und probieren bevor ich es weiter gebe.
+Frage: **S** Ananas in der Dose bei der das MHD 1 Mon. Überschritten ist muss ich öffnen und probieren bevor ich es weiter gebe.
 
 -----------
 
@@ -257,57 +245,54 @@ Bei korrektem Umgang können VD-Lebensmittel am selben Tag noch genießbar sein.
 
 -----------
 
-Frage: T Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich darauf hinweise.
+Frage: **T** Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich darauf hinweise.
 
 -----------
 
 ### 🌱 Sensible Lebensmittel
 
-🥩 rohes Fleisch
-
-🐟 roher Fisch 
-
-🥚 rohe Eier
-
-🐚 rohe Meeresfrüchte
+- 🥩 rohes Fleisch
+- 🐟 roher Fisch 
+- 🥚 rohe Eier
+- 🐚 rohe Meeresfrüchte
 
 ### 🌱 Empfindliche Lebensmittel
 
-🥗 Feinkost, fertige Salate  
-🍰 Creme- und Frucht-Backwaren  
-🥛 Milchprodukte  
-🥫 Mayonnaisen und Marinaden  
-🍖 Wurstware  
-🍽️ Fertige Speisen vom Buffet  
-👶 Säuglings- und Kindernahrung
+- 🥗 Feinkost, fertige Salate  
+- 🍰 Creme- und Frucht-Backwaren  
+- 🥛 Milchprodukte  
+- 🥫 Mayonnaisen und Marinaden  
+- 🍖 Wurstware  
+- 🍽️ Fertige Speisen vom Buffet  
+- 👶 Säuglings- und Kindernahrung
 
 Kühlkette einhalten! Milchprodukte, Wurstwaren, etc.: mit geöffneten Packungen nicht in Fairteiler oder Offene Kühlschränke!
 
 ### 🌱 Unempfindliche Lebensmittel
 
-🍏 Obst  
-🥕 Gemüse  
-🥤 Getränke  
-📦 Nicht kühl-pflichtig verpackte Lebensmittel  
-🥐  Kleingebäck  
-🍞 Brot  
-🍓 Konfitüren 
+- 🍏 Obst  
+- 🥕 Gemüse  
+- 🥤 Getränke  
+- 📦 Nicht kühl-pflichtig verpackte Lebensmittel  
+- 🥐  Kleingebäck  
+- 🍞 Brot  
+- 🍓 Konfitüren 
 
 Lagerung: dunkel, trocken
 
 ### 🌱 Sonderfälle
 
-🍚  Reis enthält immer eine geringe Menge des Bakteriums Bacillus cereus, das sich im trockenen Zustand nicht vermehrt und beim Kochen überlebt. Nach der Zubereitung vermehrt es sich schnell und bildet Toxine (Giftstoffe), die Übelkeit und Erbrechen verursachen. Zubereiteter Reis muss daher in kleinen Portionen schnell auf unter 5 °C gekühlt, am nächsten Tag verzehrt und darf nicht weitergegeben werden. 
+🍚  **Reis** enthält immer eine geringe Menge des Bakteriums Bacillus cereus, das sich im trockenen Zustand nicht vermehrt und beim Kochen überlebt. Nach der Zubereitung vermehrt es sich schnell und bildet Toxine (Giftstoffe), die Übelkeit und Erbrechen verursachen. Zubereiteter Reis muss daher in kleinen Portionen schnell auf unter 5 °C gekühlt, am nächsten Tag verzehrt und darf nicht weitergegeben werden. 
 
-🍄 Pilze sind sehr empfindlich, verderben schnell und bilden dabei Toxine. Selbst gesammelt dürfen sie nicht in Fairteiler oder Offene Kühlschränke.
+🍄 **Pilze** sind sehr empfindlich, verderben schnell und bilden dabei Toxine. Selbst gesammelt dürfen sie nicht in Fairteiler oder Offene Kühlschränke.
 
-🥚 Eier haben ein MHD von 28 Tage nach dem Legedatum. Sie dürfen nach Ablauf des MHD nicht mehr weiter gegeben oder roh verzehrt werden. Temperaturänderungen können die Schale der Eier beeinträchtigen und somit die Haltbarkeit verringern, da Bakterien wie Salmonellen eindringen können. Eier können selbst verwendet und auf mindestens 70 °C erhitzt werden. Danach sind sie etwa zwei Wochen haltbar.
+🥚 **Eier** haben ein MHD von 28 Tage nach dem Legedatum. Sie dürfen nach Ablauf des MHD nicht mehr weiter gegeben oder roh verzehrt werden. Temperaturänderungen können die Schale der Eier beeinträchtigen und somit die Haltbarkeit verringern, da Bakterien wie Salmonellen eindringen können. Eier können selbst verwendet und auf mindestens 70 °C erhitzt werden. Danach sind sie etwa zwei Wochen haltbar.
 
 -----------
 
-Frage: U Zubereiteten Reis kann ich selbst sofort gefrieren und nach dem Auftauen sofort erhitzen und essen.
+Frage: **U** Zubereiteten Reis kann ich selbst sofort gefrieren und nach dem Auftauen sofort erhitzen und essen.
 
-Frage: V Eier mit 5 Tagen überschrittenem MHD darf ich nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen, die enthalten sein können, absterben; Toxine scheiden diese nicht aus.
+Frage: **V** Eier mit 5 Tagen überschrittenem MHD darf ich nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen, die enthalten sein können, absterben; Toxine scheiden diese nicht aus.
 
 -----------
 
@@ -319,7 +304,7 @@ Beim Umgang mit offenen Lebensmitteln, wie Backwaren und bei Buffetabholungen m�
 
 -----------
 
-Frage: W Dreckige Hände sind schon ein Problem auch wenn die Lebensmittel manchmal dreckiger sind
+Frage: **W** Dreckige Hände sind schon ein Problem auch wenn die Lebensmittel manchmal dreckiger sind
 
 -----------
 
@@ -327,16 +312,16 @@ Frage: W Dreckige Hände sind schon ein Problem auch wenn die Lebensmittel manch
 
 Der Umgang mit Lebensmitteln ist zu unterlassen bei Krankheiten wie z.B.:
 
-- Durchfall
+- 💩 Durchfall
 - 🤮  Übelkeit und Erbrechen
-- Hauterkrankungen und offenen, eitrigen, entzündeten o. nässenden Wunden
-- Starke Erkältung
-- bei ansteckenden Krankheiten, v.a. Cholera, Typhus, Paratyphus, Hepatitis, Salmonellose
-- Bei Fieber über 38,5 °C
+- 🩹 Hauterkrankungen und offenen, eitrigen, entzündeten o. nässenden Wunden
+- 🤧 Starke Erkältung
+- 🤒 bei ansteckenden Krankheiten, v.a. Cholera, Typhus, Paratyphus, Hepatitis, Salmonellose
+- 🌡️ Bei Fieber über 38,5 °C
 
 -----------
 
-Frage: X wenn ich Durchfall habe und keine:r die Abholung übernimmt führe ich diese durch, da ich dafür verantwortlich bin.
+Frage: **X** wenn ich Durchfall habe und keine:r die Abholung übernimmt führe ich diese durch, da ich dafür verantwortlich bin.
 
 -----------
 
@@ -368,9 +353,9 @@ Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 [Einführungsabhol
 
 -----------
 
-Frage: Y Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen
+Frage: **Y** Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen
 
-Frage: Z Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
+Frage: **Z** Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
 
 -----------
 
@@ -410,7 +395,7 @@ Wenn du einen Ausweis hast und an einer der online “Hygieneschulung Österreic
 
 -----------
 
-Frage: B bei betrieben ohne Fairnessregel darf ich so viele Termine für mich reservieren wie ich kann
+Frage: **B** bei betrieben ohne Fairnessregel darf ich so viele Termine für mich reservieren wie ich kann
 
 -----------
 
@@ -445,7 +430,7 @@ In Vorarlberg gibt es die Offenen Kühlschränke, die das gleiche Prinzip verfol
 
 Spendenboxen und Videoüberwachung ist in den Fairteilern nicht gestattet.
 
-Diese Lebensmittel dürfen nicht in den Fairteiler oder in Offene Kühlschränke
+Diese Lebensmittel dürfen nicht in den Fairteiler oder in Offene Kühlschränke:
 
 - nach Ablauf des Verbrauchsdatums
 - bei denen die Verpackung schon geöffnet ist
@@ -468,9 +453,9 @@ In Fairteilern und Offenen Kühlschränken:
 - Trenne Backwaren und frische Lebensmittel
 - Packe Gebäck ab z.B. 10 – 20 Stück je Beutel
 - Plaziere erde behaftete Lebensmittel ganz unten
-- decke frisch zubereitete Speisen gut ab
-- kennzeichne selbst gemachtes mit einer vollständigen Zutatenliste und Allergenen
-- lagere keine Lebensmittel in Müllsäcken
+- Decke frisch zubereitete Speisen gut ab
+- Kennzeichne selbst gemachtes mit einer vollständigen Zutatenliste und Allergenen
+- Lagere keine Lebensmittel in Müllsäcken
 - Portioniere Großgebinde wenn möglich
 - Verwende nur Lebensmittelecht gekenzeichnete Verpackung
 
@@ -485,7 +470,7 @@ Für das reinigen der  Fairteiler eignen sich Papier- und Hygienetücher, Wischt
 
 -----------
 
-Frage C Für Brot muss ich leider verpacken wenn keine Gebäckzange am Fairteiler ist
+Frage: **C** Für Brot muss ich leider verpacken wenn keine Gebäckzange am Fairteiler ist
 
 -----------
 
@@ -508,7 +493,7 @@ Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich h
 
 -----------
 
-Frage D Nicht einmal auf Pfandflaschen darf ich Geld verlangen
+Frage: **D** Nicht einmal auf Pfandflaschen darf ich Geld verlangen
 
 -----------
 
