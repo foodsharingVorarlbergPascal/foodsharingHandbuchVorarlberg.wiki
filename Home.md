@@ -446,7 +446,7 @@ In Fairteilern und Offenen Kühlschränken:
 - Portioniere Großgebinde, wenn möglich
 - Verwende nur lebensmittelecht gekennzeichnete Verpackungen
 
-Für die Reinigung der Fairteiler eignen sich Papier- und Hygienetücher, Wischtücher, Wasser mit Spülmittel oder Essig, eine Sprühflasche mit Küchen- oder Desinfektionsreiniger, Flächen-Desinfektionsmittel, eine Gebäckzange, ein Handbesen, Sackerln für loses Gebäck sowie ein Abfallsack oder -behälter. Damit bleibt der Fairteiler sauber und einladend.
+Für die Reinigung der Fairteiler eignen sich Papier- und Hygienetücher, Wischtücher, Wasser mit Spülmittel oder Essig, eine Sprühflasche mit Küchen- oder Desinfektionsreiniger, Flächen-Desinfektionsmittel, eine Gebäckzange, ein Handbesen, Sackerln für loses Gebäck sowie ein Abfallsack oder -behälter. Damit bleibt der Fairteiler sauber und einladend. Dies wird Täglich durchgeführt. Um die Offenen Kühlschränke kümmert sich je Standort ein von foodsharing separates Team.
 
 - Vor jedem Befüllen reinigen!
 - Temperaturkontrolle im Kühlschrank (In Liste beim Fairteiler eintragen oder Foto!)
@@ -457,7 +457,7 @@ Für die Reinigung der Fairteiler eignen sich Papier- und Hygienetücher, Wischt
 
 -----------
 
-Frage: **C** Für Brot muss ich leider verpacken, wenn keine Gebäckzange im Fairteiler ist.
+Frage: **C** Brot muss ich leider verpacken, wenn keine Gebäckzange im Fairteiler ist.
 
 -----------
 
