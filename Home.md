@@ -336,7 +336,7 @@ Nach dem erfolgreich bestandenem Quiz wirst du gefragt in welchem Bezirk du zuha
 
 Dann wirst du persönlich begrüßt, sende dieser Person die Buchstaben zu den richtigen Fragen / Aussagen aus diesem Handbuch.
 
-Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 [Einführungsabholungen (EA)](https://wiki.foodsharing.de/Einf%C3%BChrungsabholungen).
+Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 Einführungsabholungen (EA).
 
 - Frage eine:n aus dem Begrüßungsteam per Nachricht nach den Terminen. Nenne bei der Frage, an welchen Orten / Zeiten du am besten mit zur EA kannst, z.B. Bregenz, Haselstauden (am Morgen)
 - In Vorarlberg machen wir 2 klassische Abholungen bei 2 verschiedenen Betrieben, bei dem wir Lebensmittel retten (du bekommst die Hälfte). Dafür benötigst du maximal 5 Taschen oder Kisten für den Transport. Eine Abholung dauert ca. 15 Minuten.
@@ -362,7 +362,7 @@ Wenn du einen Ausweis hast und an einer der online “Hygieneschulung Österreic
 
 - Die Plattform zeigt nur, was für die jeweilige Person relevant ist.
 - In der Obersten Leiste findest du alles: die [Karte](https://foodsharing.at/karte) mit den Betrieben und offenen Kühlschränken, den Link zum [Wiki](https://wiki.foodsharing.de/) (unter "Hilfe nötig?" oder im Menü am Handy), die Team- und persönlichen [Nachrichten](https://foodsharing.at/msg), Neue relevante Informationen (Glocke mit Anzahl der neuen Informationen) und vieles mehr. 
-- Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://beta.foodsharing.at/dashboard). Dort siehst du alle aktuellen, persönlichen Informationen, wie Abholtermine, Termine zu Treffen und Hygieneschulungen und die neuesten Pinnwand- und Forenbeiträge.
+- Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://foodsharing.at/dashboard). Dort siehst du alle aktuellen, persönlichen Informationen, wie Abholtermine, Termine zu Treffen und Hygieneschulungen und die neuesten Pinnwand- und Forenbeiträge.
 - Achte auf deine E-Mails, Chatnachrichten werden dir üblicherweise per mail weitergeleitet. Schau regelmäßig auf die Webseite, neue Betriebe werden dir nur per Glocke angezeigt. Wenn du magst, kannst du für schnellere Kommunikation die Android App vom [PlayStore](https://play.google.com/store/search?q=foodsharing&c=apps) oder [F-Droid](https://f-droid.org/packages/de.foodsharing.app/) verwenden. Die App bietet allerdings nur die Möglichkeit zur Kommunikation, eine Übersicht über Essenskörbe und Abgabestellen sowie eine Liste deiner Termine.
 - Einige Handy-Browser unterstützen Push-Benachrichtigungen, die du in den Profileinstellungen aktivieren kannst. So erhältst du Nachrichten sofort und kannst spontan einspringen.
 - Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten. Beispielsweise die AG zu diesem Handbuch bearbeitet dieses. Dort wird zentral ein Forum verwendet.
@@ -370,7 +370,7 @@ Wenn du einen Ausweis hast und an einer der online “Hygieneschulung Österreic
 - Abstimmungen / Umfragen können von der Abstimmungs-AG erstellt werden und alle Teil nehmen.
 - Termine können von den BOTs erstellt werden, bei dem alle eine Zu-oder Absage machen können
 - Für AGs und Bezirke gibt es die Möglichkeit Videokonferenzen zu organisieren (manchmal auch BBB oder Big Blue Button genannt)
-- Wir treffen uns etwa alle 2 Monate persönlich, um uns auszutauschen. Die Protokolle zu diesen Treffen findest du im [Vorarlberg Forum](https://github.com/region%3Fbid=134&sub=forum).
+- Wir treffen uns etwa alle 2 Monate persönlich, um uns auszutauschen. Die Protokolle zu diesen Treffen findest du im [Vorarlberg Forum](https://foodsharing.at/region%3Fbid=134&sub=forum).
 - Auf der Plattform können Foodsavende eine digitale Vertrauensbanane an andere vergeben. Sie symbolisiert Verlässlichkeit, Pünktlichkeit, Vertrauenswürdigkeit und angemessenes Verhalten. Wer mit mehreren ausgezeichnet wurde hat mehr Möglichkeiten in ein Betriebsteam oder eine AG aufgenommen zu werden. Da sie nicht ohne weiteres gelöscht werden kann, muss sie gut durchdacht sein.
 
 ## 🌱 Betriebsteam und Abholungen
@@ -505,7 +505,7 @@ BVs steht eine persönliche "@foodsharing.network"-Adresse für die Kommunikatio
 
 🛒 Betriebsverantwortlich werden
 
-Betriebsverantwortliche müssen ein weiteres [Quiz](https://wiki.foodsharing.de/Quiz#Quiz_f.C3.BCr_Betriebsverantwortliche) absolvieren. Dieses überprüft Wissen und Verständnis, welches für die Arbeit als Betriebsverantwortliche\*r notwendig ist. Zum Quiz oben rechts Profilbild →  Einstellungen→ Werde Betriebsverantwortliche:r
+Betriebsverantwortliche müssen ein weiteres Quiz absolvieren. Dieses überprüft Wissen und Verständnis, welches für die Arbeit als Betriebsverantwortliche\*r notwendig ist. Zum Quiz oben rechts Profilbild →  Einstellungen→ Werde Betriebsverantwortliche:r
 
 Das Quiz besteht aus 10 Fragen mit Zeitlimit, nach 3 Fehlversuchen hast du nach einer Lernpause einen weiteren Versuch.
 
@@ -585,7 +585,7 @@ Meist werden Kooperationen mit einem Gespräch abgelehnt oder nach mehreren Gesp
 - [Vorteile für den Lebensmittelbetrieb](https://cloud.foodsharing.at/index.php/s/3x7yRJTQLPAMPmD) 
 
 
-- [Visitenkarte](https://beta.foodsharing.at/region?bid=4419&sub=forum&tid=215087) für nicht sofortige Kooperationen. Statt dieser kann auch das oben genannte Dokument mit ausgefüllten Ansprechpartner:innen verwendet werden.
+- [Visitenkarte](https://foodsharing.at/region?bid=4419&sub=forum&tid=215087) für nicht sofortige Kooperationen. Statt dieser kann auch das oben genannte Dokument mit ausgefüllten Ansprechpartner:innen verwendet werden.
 
 ### 🛒 Ansprache (Vorschlag)
 
