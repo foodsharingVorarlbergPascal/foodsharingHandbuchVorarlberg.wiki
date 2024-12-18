@@ -491,17 +491,17 @@ Für das Quiz und andere Regionen ist es wichtig zu wissen: Wenn in einem Bezirk
 
 # 🛒 Kooperationsverantwortlichkeit / Betriebsverantwortlichkeit
 
-Betriebsverantwortliche (BVs) sind für die Verwaltung und Pflege der Kooperation mit einem Betrieb zuständig, bei dem Lebensmittel gerettet werden. Sie sind die Ansprech-Personen für den Betrieb und alle Foodsavenden im zugehörigen Betriebsteam. In der Regel gibt es mehrere BVs für einen Betrieb und die Rolle als BV für mehrere Betriebe zu übernehmen, ist möglich.
+Betriebsverantwortliche (BVs) verwalten die Kooperation mit Betrieben, die Lebensmittel retten. Sie sind die Ansprechpartner für den Betrieb und alle Foodsavenden im zugehörigen Team. In der Regel gibt es mehrere BVs pro Betrieb, und es ist möglich, die Rolle für mehrere Betriebe zu übernehmen.
 
-Sie holen häufig im Betrieb ab.
+BVs holen häufig im Betrieb ab.
 
-BVs steht eine persönliche "@foodsharing.network"-Adresse für die Kommunikation mit dem Betrieb zur Verfügung, zudem Erhalten sie weitere Berechtigungen auf der Platform, wie z.B. die Berechtigung Fairteiler und Abgabestellen anzulegen.
+BVs steht eine persönliche "@foodsharing.network"-Adresse für die Kommunikation mit dem Betrieb zur Verfügung. Zudem erhalten sie zusätzliche Berechtigungen auf der Plattform, wie z.B. die Möglichkeit, Fairteiler und Abgabestellen anzulegen.
 
-🛒 Betriebsverantwortlich werden
+## 🛒 Betriebsverantwortlich werden
 
-Betriebsverantwortliche müssen ein weiteres Quiz absolvieren. Dieses überprüft Wissen und Verständnis, welches für die Arbeit als Betriebsverantwortliche\*r notwendig ist. Zum Quiz oben rechts Profilbild →  Einstellungen→ Werde Betriebsverantwortliche:r
+Um Betriebsverantwortliche zu werden, müssen Interessierte ein Quiz absolvieren, das Wissen und Verständnis für die Rolle überprüft. Zum Quiz: oben rechts auf das Profilbild → Einstellungen → Werde Betriebsverantwortliche:r.
 
-Das Quiz besteht aus 10 Fragen mit Zeitlimit, nach 3 Fehlversuchen hast du nach einer Lernpause einen weiteren Versuch.
+Das Quiz besteht aus 10 Fragen mit Zeitlimit. Nach 3 Fehlversuchen gibt es nach einer Lernpause einen weiteren Versuch.
 
 ## 🛒 Betriebsketten
 
@@ -509,141 +509,139 @@ Betriebsketten sind Unternehmen, die mehr als 3 Betriebe betreiben. Kooperatione
 
 ## 🛒 Rechtsvereinbarung für Betriebsverantwortliche
 
-Zusatzrechtsvereinbarung für Betriebsverantwortliche bei foodsharing: 
+Zusatzrechtsvereinbarung für Betriebsverantwortliche bei foodsharing:
 
-Zusätzlich bin ich als Betriebsverantwortliche\*r dafür verantwortlich, nur Betriebe anzusprechen, bei denen ich auch garantieren kann, dass genügend Foodsavende bereit stehen, die notfalls auch 7 Tage die Woche ab Erstkontakt Lebensmittel abholen können. 
+Als Betriebsverantwortliche\*r bin ich dafür verantwortlich, nur Betriebe anzusprechen, bei denen ich garantieren kann, dass genügend Foodsavende bereitstehen, die notfalls auch 7 Tage die Woche ab Erstkontakt Lebensmittel abholen können.
 
-Bevor ich als Betriebsverantwortliche\*r aktiv werde, verpflichte ich mich, mit den Botschafter\*innen meiner Region in Kontakt zu treten und erst nach Absprache mit ihnen neue Kooperationspartner\*innen zu suchen. Dabei versichere ich, nur inhaber:innengeführte Betriebe anzusprechen und für alle Betriebe mit mehr als 3 Filialen das Betriebskettenteam zu kontaktieren.
+Bevor ich aktiv werde, verpflichte ich mich, mit den Botschafter\*innen meiner Region in Kontakt zu treten und erst nach Absprache mit ihnen neue Kooperationspartner\*innen zu suchen. Ich versichere, nur inhabergeführte Betriebe anzusprechen und bei Betrieben mit mehr als 3 Filialen das Betriebskettenteam zu kontaktieren.
 
-Noch bevor ich einen Betrieb anspreche, überprüfe ich, ob der Betrieb nicht bereits eingetragen wurde. Nach jedem Kontakt zum Betrieb trage ich alle relevanten Informationen noch am selben Tag bei foodsharing.at ein bzw. aktualisiere alle in Erfahrung gebrachten Informationen, die bei der Betriebseintragung abgefragt werden. 
+Vor der Ansprache eines Betriebs überprüfe ich, ob dieser bereits eingetragen ist. Nach jedem Kontakt trage ich alle relevanten Informationen noch am selben Tag bei foodsharing.at ein oder aktualisiere die Informationen, die bei der Betriebseintragung abgefragt werden.
 
-Alle Betriebe, die von mir im Rahmen von foodsharing angelegt und angesprochen werden, sind Teil des foodsharing-Netzwerkes.Wird mir aufgrund von Verstößen gegen die foodsharing-Regeln die Betriebsverantwortlichkeit entzogen, dann übernimmt bis zur Ernennung eines neuen Betriebsverantwortlichen der/die zuständige Botschafter\*in die Betriebsverantwortlichkeit. Das Gleiche gilt nach freiwilligem Rückzug als Betriebsverantwortliche:r. Des Weiteren ist es untersagt, die Kooperation zwischen foodsharing und einem Betrieb ohne Einverständnis und Absprache mit den Bundeslandbotschafter:innen bzw. des Orgateams zu beenden. 
+Alle Betriebe, die ich im Rahmen von foodsharing anlege und anspreche, sind Teil des foodsharing-Netzwerks. Wird mir aufgrund von Verstößen gegen die foodsharing-Regeln die Betriebsverantwortlichkeit entzogen, übernimmt bis zur Ernennung eines neuen Betriebsverantwortlichen der/die zuständige Botschafter\*in die Verantwortung. Das Gleiche gilt nach freiwilligem Rückzug als Betriebsverantwortliche:r. Es ist untersagt, die Kooperation zwischen foodsharing und einem Betrieb ohne Einverständnis und Absprache mit den Bundeslandbotschafter:innen oder dem Orgateam zu beenden.
 
-Ich habe dafür Sorge zu tragen, dass es bei allen Betrieben, bei denen ich die Betriebsverantwortlichkeit innehabe, eine gute Stimmung gibt und sich alle Beteiligten - Foodsaver sowie Angestellten - wohlfühlen. Damit Problemen vorgebeugt wird bzw. entstandene Probleme schnell gelöst werden, werde ich ausreichend Kommunikation betreiben. 
+Ich sorge dafür, dass es bei allen Betrieben, für die ich verantwortlich bin, eine gute Stimmung gibt und sich alle Beteiligten – Foodsaver sowie Angestellte – wohlfühlen. Um Problemen vorzubeugen oder diese schnell zu lösen, werde ich ausreichend kommunizieren.
 
-Ich verpflichte mich, jeden Verstoß gegen die Verhaltensregeln zu überprüfen und ggf. Konsequenzen zu ziehen, zu schlichten und einzelne Foodsavende, nach Absprache mit den zugehörigen Botschafter:innen, aus dem Team zu nehmen. 
+Ich verpflichte mich, jeden Verstoß gegen die Verhaltensregeln zu überprüfen, gegebenenfalls Konsequenzen zu ziehen, zu schlichten und nach Absprache mit den zugehörigen Botschafter:innen einzelne Foodsavende aus dem Team zu nehmen.
 
-Außerdem werde ich alle wichtigen Informationen zum Status der Kooperation sowie Änderungen umgehend auf die Pinnwand schreiben bzw. unter “Betrieb” einarbeiten. 
+Wichtige Informationen zum Status der Kooperation sowie Änderungen werde ich umgehend auf die Pinnwand schreiben oder unter „Betrieb“ einarbeiten.
 
-Zusätzlich erkläre ich mich als Betriebsverantwortliche:r bereit, foodsharing immer verantwortungsbewusst und motiviert zu repräsentieren. Ich bin mir bewusst, dass ich im Hinblick auf die Foodsavenden, Betriebsverantwortlichen und Botschafter:innenkolleg:innen eine Vorbildfunktion innehabe, die mir Freude bereitet und die ich ernstnehme. Das [Wiki-Dokument](https://wiki.foodsharing.de/Betriebsverantwortliche*r) bezüglich meiner Aufgaben und anderen Verpflichtungen als Betriebsverantwortliche:r habe ich gelesen, verinnerlicht und stehe dahinter. 
+Zusätzlich erkläre ich mich bereit, foodsharing verantwortungsbewusst und motiviert zu repräsentieren. Ich bin mir bewusst, dass ich eine Vorbildfunktion gegenüber Foodsavenden, Betriebsverantwortlichen und Botschafter:innenkolleg:innen innehabe, die mir Freude bereitet und die ich ernstnehme. Das [Wiki-Dokument](https://wiki.foodsharing.de/Betriebsverantwortliche*r) bezüglich meiner Aufgaben und Verpflichtungen habe ich gelesen, verinnerlicht und stehe dahinter.
+
 
 ## 🛒 Weitere Aufgaben von Betriebsverantwortlichen, die in der Rechtsvereinbarung unerwähnt bleiben
 
-### 🛒 Einspringen bei Ausfall:
+### 🛒 Einspringen bei Ausfall
 
-- Falls sich niemand findet, sind die BVs verpflichtet, die Abholung selbst durchzuführen oder im Notfall den Betrieb zu informieren, dass die Abholung ausfällt. Diese Situation sollte jedoch nur in sehr seltenen Fällen eintreten.
+- Falls sich niemand findet, sind die BVs verpflichtet, die Abholung selbst durchzuführen oder im Notfall den Betrieb zu informieren, dass die Abholung ausfällt. Diese Situation sollte jedoch nur selten eintreten.
 - Wenn Abholtage auf Feiertage fallen, besprechen die BVs rechtzeitig mit dem Betrieb, ob die Abholzeiten geändert werden müssen, und informieren das Betriebsteam darüber.
 
-### 🛒Betriebsteam:
+### 🛒 Betriebsteam
 
-BVs entscheiden, ob das Team nach weiteren Mitgliedern suchen soll, nehmen diese ins Team auf. Eine Ablehnung der Person ist gestattet, falls diese zu weit vom Abholort wohnt oder keine regelmäßige Beschäftigung im nahen Umkreis hat.
+BVs entscheiden, ob das Team nach weiteren Mitgliedern suchen soll, und nehmen diese ins Team auf. Eine Ablehnung ist gestattet, wenn die Person zu weit vom Abholort wohnt oder keine regelmäßige Beschäftigung im nahen Umkreis hat.
 
-Sie entfernen Mitglieder
+BVs entfernen Mitglieder, wenn:
 
-- Wenn diese den Bezirk verlassen 
-- Lange nicht im Betrieb Lebensmittel gerettet haben
-- Das Team zu voll wird und der Betrieb so zu viele Gesichter zu sehen bekommt
-- BVs organisieren sich bei Abwesenheit von foodsharing eine Vertretung.
+- Diese den Bezirk verlassen
+- Sie lange nicht im Betrieb Lebensmittel gerettet haben
+- Das Team zu voll wird und der Betrieb zu viele Gesichter sieht
 
-BVs müssen täglich auf der Plattform die Abholtermine bestätigen.
+BVs organisieren sich bei Abwesenheit von foodsharing eine Vertretung.
+
+BVs müssen täglich die Abholtermine auf der Plattform bestätigen.
 
 # 🛒 Neue Betriebe vorschlagen
 
-Als BV darfst du in Vorarlberg Betriebe anlegen, die angesprochen werden können. Frag im Zweifel einen BOT.  
-Bei einem angelegten Betrieb können alle Informationen im Nachhinein verändert werden.
+Als BV darfst du in Vorarlberg Betriebe anlegen, die angesprochen werden können. Bei Zweifeln frag einen BOT.  
+Nach dem Anlegen können alle Informationen im Nachhinein verändert werden.
 
-Nach dem Anlegen werden alle im Bezirk per Glocke automatisch darüber informiert.
+Nach dem Anlegen werden alle im Bezirk automatisch per Glocke informiert.
 
-### 🛒 1. Pinnwand Eintrag (Vorschlag)
+### 🛒 1. Pinnwandeintrag (Vorschlag)
 
-> Der Betrieb wird angesprochen wenn wir etwa 100% der Abholungen garantieren können.  
-> Schreibt mir wie oft und unter welchen Umständen (Morgens, Abends, Mi. Fr., Fahrrad ...) ihr beim Betrieb LM retten könnt.
+> Der Betrieb wird angesprochen, wenn wir etwa 100% der Abholungen garantieren können.  
+> Schreibt mir, wie oft und unter welchen Umständen (morgens, abends, Mi., Fr., Fahrrad ...) ihr beim Betrieb Lebensmittel retten könnt.
 
 ### 🛒 Öffentliche Informationen zum Betrieb (Vorschlag)
 
-> Betrieb wird angesprochen wenn das Team das groß genug ist
+> Der Betrieb wird angesprochen, wenn das Team groß genug ist.
 
 # 🛒 Betrieb ansprechen
 
-Verwende die [Kooperationszusammenfassung auf einem Papier](https://cloud.foodsharing.at/s/oL8JR4ACPK2yctN) um den Betrieb mit einer Checkliste über die Kooperation und die Ansprechpartner zu informieren.
+Verwende die [Kooperationszusammenfassung auf einem Papier](https://cloud.foodsharing.at/s/oL8JR4ACPK2yctN), um den Betrieb mit einer Checkliste über die Kooperation und die Ansprechpartner zu informieren.
 
-Im Wiki kannst du die [Checkliste für den Kooperationsaufbau](https://wiki.foodsharing.de/Kooperationsaufbau_-_Checkliste) und [Formulare und Mustertexte](https://wiki.foodsharing.de/Formulare_und_Mustertexte_f%C3%BCr_foodsharing-Bezirke#4.29_Betriebe) als Unterstützung und zum Training nutzen.
+Im Wiki kannst du die [Checkliste für den Kooperationsaufbau](https://wiki.foodsharing.de/Kooperationsaufbau_-_Checkliste) sowie [Formulare und Mustertexte](https://wiki.foodsharing.de/Formulare_und_Mustertexte_f%C3%BCr_foodsharing-Bezirke#4.29_Betriebe) als Unterstützung und zum Training nutzen.
 
-  
-Meist werden Kooperationen mit einem Gespräch abgelehnt oder nach mehreren Gesprächen bzw. einer Abholung zu Stande kommen.
+Kooperationen werden meist durch ein Gespräch abgelehnt oder nach mehreren Gesprächen bzw. einer Abholung zustande kommen.
 
-### Weitere Dokumente:
+### Weitere Dokumente
 
-- [Flyer](https://cloud.foodsharing.at/index.php/s/NJMRL3LBAtnAZWm) (gibt es in Papier bei den BOTs) 
-- [Wir machen mit Sticker oder Foto davon](https://cloud.foodsharing.at/s/4L79HxqKybX3s4J), der wird bei der 1. Abholung übergeben (gibt es bei BOTs)
-- [Vorteile für den Lebensmittelbetrieb](https://cloud.foodsharing.at/index.php/s/3x7yRJTQLPAMPmD) 
-
-
-- [Visitenkarte](https://foodsharing.at/region?bid=4419&sub=forum&tid=215087) für nicht sofortige Kooperationen. Statt dieser kann auch das oben genannte Dokument mit ausgefüllten Ansprechpartner:innen verwendet werden.
+- [Flyer](https://cloud.foodsharing.at/index.php/s/NJMRL3LBAtnAZWm) (erhältlich in Papierform bei den BOTs)
+- [Wir machen mit Sticker oder Foto](https://cloud.foodsharing.at/s/4L79HxqKybX3s4J), der bei der 1. Abholung übergeben wird (erhältlich bei BOTs)
+- [Vorteile für den Lebensmittelbetrieb](https://cloud.foodsharing.at/index.php/s/3x7yRJTQLPAMPmD)
+- [Visitenkarte](https://foodsharing.at/region?bid=4419&sub=forum&tid=215087) für nicht sofortige Kooperationen. Alternativ kann das oben genannte Dokument mit ausgefüllten Ansprechpartner:innen verwendet werden.
 
 ### 🛒 Ansprache (Vorschlag)
 
-Für die Erstansprachen kannst du eine:n erfahrenen BV mit nehmen. Das wirkt vermutlich professioneller.
+Für die Erstansprache kannst du eine:n erfahrenen BV mitnehmen. Das wirkt professioneller.
 
-Am besten erfolgt diese persönlich. 
+Am besten erfolgt die Ansprache persönlich.
 
 Wichtig:
 
-- Wir machen keinen Vertrag. Flexibilität für alle. Wir beweisen uns, indem wir unser Versprechen halten: 100% der abgemachten Zeiten da zu sein. 
-  - Der Markt sitzt am Langen Hebel, es gibt kein klein gedrucktes, außer die Bitte die Kühlkette für die Produkte zu halten.
-- Erzähle von Beispielen 
-  - Stolze Kooperationspartner Spar in Tosters
-  - Abholung auf Abruf bei MO Catering () 
-  - 6 Tage / Woche bei Supermärkten. Das meistern wir weil wir, bis zu 20 helfende haben.
+- Es wird kein Vertrag geschlossen. Flexibilität für alle. Wir beweisen uns, indem wir unser Versprechen halten: 100% der abgemachten Zeiten da zu sein.
+  - Der Markt hat die Oberhand; es gibt kein Kleingedrucktes, außer der Bitte, die Kühlkette für die Produkte zu halten.
+- Erzähle von Beispielen:
+  - Stolze Kooperationspartner: Spar in Tosters
+  - Abholung auf Abruf bei MO Catering
+  - 6 Tage/Woche bei Supermärkten. Das meistern wir, weil wir bis zu 20 Helfende haben.
+  - [Menge an Abholungen aus der Statistik des vergangenen Jahres](https://foodsharing.at/region?bid=134&sub=statistic)
 
-### 🛒 Beispiel bei e-Mails (Vorschlag)
+### 🛒 Beispiel bei E-Mails (Vorschlag)
 
-> Im Anhang habe ich wichtige Unterlagen und weitere Informationen zu uns zusammen gefasst.  
-> Die Weiteren Informationen sind:
+> Im Anhang habe ich wichtige Unterlagen und weitere Informationen zu uns zusammengefasst.  
+> Die weiteren Informationen sind:
+>
+> - KooperationsZusammenfassung.pdf  
+> - Unsere Abmachung und unser Versprechen  
+> - Rechtsvereinbarung Österreich.pdf  
+>   Das Dokument, das alle Mitglieder unseres Teams unterzeichnen. Wer sich mit einem foodsharing-Ausweis ausweisen kann, hat diese Rechtsvereinbarung / Haftungsausschluss unterzeichnet.
+> - Vorteile_für_Betriebe.pdf
+> - Flyer.pdf  
+>   Eine allgemeine Werbung zur Kooperation mit foodsharing.
 
-> KooperationsZusammenfassung.pdf  
-> Unsere Abmachung und unser Versprechen  
-> Rechtsvereinbarung Österreich.pdf  
-> Das Dokument, das alle unseres Teams unterzeichnen. Wer sich mit einem foodsharing-Ausweis ausweisen kann, hat diese Rechtsvereinbarung / Haftungsausschluss unterzeichnet.
+### 🛒 Wenn eine Kooperation zustande kommt
 
-> Vorteile_für_Betriebe.pdf
-
-> Flyer.pdf  
-> Eine allgemeine Werbung zur Kooperation mit foodsharing.
-
-### 🛒Wenn eine Kooperation zustande kommt
-
-- Falls mit wenigen Abholungen gestartet wird, weitere regelmäßige Abholungen planen 
-- Team per Betriebsteam Chat informieren, so bekommen alle eine e-Mail und Nachricht auf fs angezeigt. 
-- Status auf betrieb „kooperiert“ ändern 
-- Bei regelmäßigen Abholungen regelmäßige Slots einstellen 
-- Schreibe auf die Pinnwand: 
-  - Welche Informationen liegen dem Betrieb vor
-  - Wie eine Abholung erfolgt! Nicht in den “Besonderheiten”, denn diese können auch von den Springern gelesen werden, für die es nicht gedacht ist.
-  - Bei unregelmäßigen Abholungen dies dementsprechend kommunizieren z.B. "Die BVs sind im Kontakt mit der Chefköchin und erstellen, löschen und kommunizieren die spontanen und wahrscheinlichen Abholungen" 
-  - z.T. muss Anfahr- und Parkmöglichkeit erklärt werden 
+- Falls mit wenigen Abholungen gestartet wird, weitere regelmäßige Abholungen planen.
+- Team im Betriebsteam-Chat informieren, so erhalten alle eine E-Mail und eine Nachricht auf fs.
+- Status auf „kooperiert“ ändern.
+- Bei regelmäßigen Abholungen regelmäßige Slots einstellen.
+- Auf die Pinnwand schreiben:
+  - Welche Informationen dem Betrieb vorliegen.
+  - Wie eine Abholung erfolgt! Nicht in den „Besonderheiten“, da diese auch von den Springern gelesen werden können, für die es nicht gedacht ist.
+  - Bei unregelmäßigen Abholungen dies dementsprechend kommunizieren, z.B. "Die BVs sind im Kontakt mit der Chefköchin und erstellen, löschen und kommunizieren die spontanen und wahrscheinlichen Abholungen."
+  - Anfahr- und Parkmöglichkeiten gegebenenfalls erklären.
 
 ### 🛒 Wenn keine Kooperation zustande kommt
 
-- Status auf betrieb entsprechend ändern 
-- Team per Betriebsteam Chat informieren, dass keine Kooperation zustande gekommen ist 
-- Teamstatus auf "Team ist Geschlossen" ändern, damit der Betrieb nicht auf der Karte dargestellt wird und sich keine Helfer:innen anbieten 
+- Status des Betriebs entsprechend ändern.
+- Team im Betriebsteam-Chat informieren, dass keine Kooperation zustande gekommen ist.
+- Teamstatus auf "Team ist geschlossen" ändern, damit der Betrieb nicht auf der Karte dargestellt wird und sich keine Helfer:innen anbieten.
 
-🛒 Gefährdung der Kooperation:
+### 🛒 Gefährdung der Kooperation
 
-Wenn eine Kooperation gefährdet ist, suchen BVs Hilfe von den BOT. Für Kettenbetriebe kann auch die Gruppe Betriebsketten ([ketten@foodsharing.network](mailto:ketten@foodsharing.network)) helfen. Bei sehr ernsthaften Konflikten der foodsharing e.V. ([vorstand@foodsharing.de](mailto:vorstand@foodsharing.de)).
+Wenn eine Kooperation gefährdet ist, suchen BVs Hilfe bei den BOTs. Für Kettenbetriebe kann auch die Gruppe Betriebsketten ([ketten@foodsharing.network](mailto:ketten@foodsharing.network)) helfen. Bei sehr ernsthaften Konflikten kontaktiere den foodsharing e.V. ([vorstand@foodsharing.de](mailto:vorstand@foodsharing.de)).
 
-🛒 Betriebsverantwortung abgeben oder teilen:
+### 🛒 Betriebsverantwortung abgeben oder teilen
 
 Wenn die Betriebsverantwortung nicht alleine geführt werden soll oder abgegeben werden muss, schlage den zuständigen Botschafter:innen einen zuverlässigen und vertrauensvollen Foodsaver:in vor, der das Quiz für Betriebsverantwortliche bestanden hat und dem du die Aufgabe zutraust. Du kannst auch die Bots um Hilfe bei der Suche bitten.
 
-Informiere deine\*n Nachfolger\*in ggf. über Probleme.
+Informiere deine:n Nachfolger:in ggf. über Probleme.
 
-🛒 Abholungen von unbekannten Foodsaver:innen oder externen Personen:
+### 🛒 Abholungen von unbekannten Foodsaver:innen oder externen Personen
 
-Wenn du erfährst, dass jemand Unbekanntes im Namen von foodsharing bei einem Betrieb abgeholt hat, bitte den Betrieb, ab sofort alle Foodsaver:innen nach ihrem Ausweis zu fragen. 
+Wenn du erfährst, dass jemand Unbekanntes im Namen von foodsharing bei einem Betrieb abgeholt hat, bitte den Betrieb, ab sofort alle Foodsaver:innen nach ihrem Ausweis zu fragen.
 
-Berichte das Problem auf der Pinnwand und informiere in der Beschreibung des Betriebs, dass der Ausweis bei allen Abholungen unaufgefordert vorgezeigt werden muss. 
+Berichte das Problem auf der Pinnwand und informiere in der Beschreibung des Betriebs, dass der Ausweis bei allen Abholungen unaufgefordert vorgezeigt werden muss.
 
 Erstelle gegebenenfalls eine Liste mit Foodsaver-IDs (ohne Namen) und bitte darum, bei den Abholungen den Ausweis mit dieser Liste zu vergleichen. Für eine Liste mit Namen müssen die betroffenen Foodsaver:innen zustimmen, da es sich um persönliche Daten handelt.
 
@@ -651,14 +649,14 @@ Es ist wichtig, das Problem offen mit dem Betrieb zu kommunizieren und sich für
 
 # 🗣️ Botschafter:in
 
-BOTs werden gewählt oder haben den zugehörigen Bezirk in sLeben geholfen, wie es in Vorarlberg der Fall ist. BOTs müssen sich etwa 2-10 Stunden pro Woche für die Aufgabe einplanen können, sind mit foodsharing vertraut und im Bezirk physisch zuhause. Bevor ein Mitglied BOT werden kann muss es das BOT-Quiz bestehen. Den Link zum BOT-Quiz erhält es vom Botschafter:innen-Begrüßungsteam. Schreibe dazu eine E-Mail an welcome@foodsharing.network. Gib deine foodsharing ID und in welchem Bezirk du BOT werden möchtest an. 
+BOTs werden gewählt oder haben im zugehörigen Bezirk aktiv mitgearbeitet, wie es in Vorarlberg der Fall ist. BOTs müssen sich etwa 2-10 Stunden pro Woche für die Aufgabe einplanen können, sind mit foodsharing vertraut und im Bezirk physisch zuhause. Bevor ein Mitglied BOT werden kann, muss es das BOT-Quiz bestehen. Den Link zum BOT-Quiz erhält es vom Botschafter:innen-Begrüßungsteam. Schreibe dazu eine E-Mail an welcome@foodsharing.network und gib deine foodsharing-ID sowie den Bezirk an, in dem du BOT werden möchtest.
 
-Wenn du das BOT-Quiz bestanden hast, schickst du wieder eine E-Mail an die Person, von der du das BOT-Quiz erhalten hast. Es folgt ein 1-2 Stunden Begrüßungsgespräch, in welchem erwägt wird, ob du als BOT frei geschaltet wirst.  
-BOTs helfen BVs beim Ansprechen neuer Betrieben und stehen für Fragen zur Verfügung. Sie haben einen guten Überblick, ob ein neuer Betrieb angesprochen werden kann.
+Nach dem Bestehen des BOT-Quiz sendest du erneut eine E-Mail an die Person, von der du das BOT-Quiz erhalten hast. Es folgt ein 1-2-stündiges Begrüßungsgespräch, in dem entschieden wird, ob du als BOT freigeschaltet wirst.  
+BOTs helfen BVs beim Ansprechen neuer Betriebe und stehen für Fragen zur Verfügung. Sie haben einen guten Überblick, ob ein neuer Betrieb angesprochen werden kann.
 
-BOTs verteilen Verantwortung und Aufgaben an weitere Mitglieder mittels Arbeitsgruppen. BOTs treffen Entscheidungen aufgrund der vorgegebenen Regeln und gemeinsam mit ihrem Team.
+BOTs verteilen Verantwortung und Aufgaben an weitere Mitglieder mittels Arbeitsgruppen. Sie treffen Entscheidungen basierend auf den vorgegebenen Regeln und gemeinsam mit ihrem Team.
 
-BOTs repräsentieren foodsharing in ihren Bezirken nach außen. Dafür steht ihnen eine foodsharing-Emailadresse des Bezirks z.B. feldkirch@foodsharing.network bereit.
+BOTs repräsentieren foodsharing in ihren Bezirken nach außen. Dafür steht ihnen eine foodsharing-E-Mail-Adresse des Bezirks, z.B. feldkirch@foodsharing.network, zur Verfügung.
 
 BOTs achten darauf, dass die Website als Kommunikationsplattform genutzt wird.
 
