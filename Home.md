@@ -45,8 +45,8 @@ Frage: **C** Foodsharende dürfen bei Betrieben Lebensmittel abholen.
 - Haben das Quiz bestanden, das das Verständnis dieses Dokuments bestätigt.
 - Haben die nötigen Einführungen erhalten.
 - Haben die Rechtsvereinbarung und Datenschutzerklärung akzeptiert und handeln danach.
-- Wurden auf Korrekte Angaben im Profil überprüft.
-- Haben ein repräsentatives ausweisliches Profilfoto.
+- Wurden auf korrekte Angaben im Profil überprüft.
+- Haben ein repräsentatives und Ausweis-taugliches Profilfoto.
 - Sind Mitglied eines foodsharing-Stammbezirks, in welchem sie per Nachricht vom Begrüßungsteam aufgenommen wurden.
 - Haben die Möglichkeit, sich in Abholtermine einzutragen.
 
