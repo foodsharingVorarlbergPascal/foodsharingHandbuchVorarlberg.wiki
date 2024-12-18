@@ -46,7 +46,7 @@ Frage: **C** Foodsharende dürfen bei Betrieben Lebensmittel abholen.
 - Haben die nötigen Einführungen erhalten.
 - Haben die Rechtsvereinbarung und Datenschutzerklärung akzeptiert und handeln danach.
 - Wurden auf korrekte Angaben im Profil überprüft.
-- Haben ein repräsentatives und Ausweis-taugliches Profilfoto.
+- Haben ein repräsentatives und ausweisliches Profilfoto.
 - Sind Mitglied eines foodsharing-Stammbezirks, in welchem sie per Nachricht vom Begrüßungsteam aufgenommen wurden.
 - Haben die Möglichkeit, sich in Abholtermine einzutragen.
 
@@ -179,32 +179,32 @@ Frage: **O** Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
 
 ### 🌱 Als Foodsaver:in erkläre ich,
 
-die in dieser Vereinbarung festgehaltenen Werte zu achten und foodsharing nicht zu schädigen. Dies beinhaltet insbesondere die Pflicht, jegliche diskreditierenden Aussagen gegen foodsharing, ihren Botschafter:innen, Foodsavenden und anderen Unterstützer:innen, auch nach Beendigung meiner Teilnahme als Foodsaver:in, zu unterlassen. Ich nehme zur Kenntnis, dass ich bei Verstoß gegen diese Erklärung, insbesondere wenn ich foodsharing durch meine Handlungen oder Aussagen vorsätzlich oder grob fahrlässig schädige, von einer Teilnahme als Foodsaver:in ausgeschlossen werde bzw. mir die Teilnahme als Foodsaver:in untersagt wird. 
+die in dieser Vereinbarung festgehaltenen Werte zu achten und foodsharing nicht zu schädigen. Dies beinhaltet insbesondere die Pflicht, jegliche diskreditierenden Aussagen gegen foodsharing, ihre Botschafter:innen, Foodsavenden und anderen Unterstützer:innen, auch nach Beendigung meiner Teilnahme als Foodsaver:in, zu unterlassen. Ich nehme zur Kenntnis, dass ich bei Verstoß gegen diese Erklärung, insbesondere wenn ich foodsharing durch meine Handlungen oder Aussagen vorsätzlich oder grob fahrlässig schädige, von einer Teilnahme als Foodsaver:in ausgeschlossen werde bzw. mir die Teilnahme als Foodsaver:in untersagt wird. 
 
-Ich verpflichte mich, über aktuelle Informationen und Neuigkeiten auf dem Laufenden zu halten (Mails lesen). 
+Ich verpflichte mich, über aktuelle Informationen und Neuigkeiten auf dem Laufenden zu bleiben (Mails lesen). 
 
-Foodsharing ist parteipolitisch, neutral und religionsunabhängig.
+Foodsharing ist parteipolitisch neutral und religionsunabhängig.
 
 ### 🌱 Meldung und Konsequenzen
 
-Alle Mitglieder sollen unbedingt Verstößen gegen Verhaltensregeln von anderen Mitglieder oder sich selbst melden. Die Meldungen sind per Persönlicher Nachricht an eine:n BV oder BOT zu senden.
+Alle Mitglieder sollen unbedingt Verstöße gegen Verhaltensregeln von anderen Mitgliedern oder sich selbst melden. Die Meldungen sind per persönlicher Nachricht an eine:n BV oder BOT zu senden.
 
 Als Foodsaver:in habe ich die volle Verantwortung für die Lebensmittel, die ich abhole, und muss selbst entscheiden, ob diese für den Verzehr bzw. die Weitergabe noch geeignet sind. 
 
-Ich verzichte gegenüber dem [foodsharing e.V.](https://wiki.foodsharing.de/Foodsharing_e.V._und_dessen_Vorstand), den Betreibenden der foodsharing Plattform sowie gegenüber den jeweiligen Lebensmittelspendenden auf die Geltendmachung jeglichen Schadenersatzes, auch deren Lieferant:innen gegenüber.
+Ich verzichte gegenüber dem [foodsharing e.V.](https://wiki.foodsharing.de/Foodsharing_e.V._und_dessen_Vorstand), den Betreibenden der foodsharing-Plattform sowie gegenüber den jeweiligen Lebensmittelspendenden auf die Geltendmachung jeglichen Schadenersatzes, auch gegenüber deren Lieferant:innen.
 
 -----------
 
-Frage: **P** Ich allein trage die Verantwortung über die geretteten Lebensmittel  
+Frage: **P** Ich allein trage die Verantwortung für die geretteten Lebensmittel.  
 Frage: **Q** Fehlverhalten kann Kooperationen gefährden, daher müssen diese gemeldet werden.
 
 -----------
 
 ## 🌱 Hygiene
 
-Gefahren durch Verunreinigung sind Physisch z.B. Splitter, Chemisch z.B. Reinigungsmittel oder Pestizide, Biologisch z.B. Krankheitserreger wie Bakterien, Viren und Schimmelpilze.
+Gefahren durch Verunreinigung sind physisch (z.B. Splitter), chemisch (z.B. Reinigungsmittel oder Pestizide) und biologisch (z.B. Krankheitserreger wie Bakterien, Viren und Schimmelpilze).
 
-Bakterien vermehren sich durch Zellteilung rasant. Auf zu kühlende Produkten, wie z.B. Fleisch, kann eine unterbrochene Kühlkette das Produkt daher schnell gefährlich werden lassen.
+Bakterien vermehren sich durch Zellteilung rasant. Auf zu kühlende Produkte, wie z.B. Fleisch, kann eine unterbrochene Kühlkette das Produkt daher schnell gefährlich werden lassen.
 
 ### 🌱 Basis Schulung
 
