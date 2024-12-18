@@ -485,9 +485,9 @@ Frage: **D** Nicht einmal auf Pfandflaschen darf ich Geld verlangen.
 
 ## 🌱 foodsharing Bezirk
 
-In Vorarlberg existieren Bregenz, Bregenzerwald, Dornbirn, Feldkirch und Bludenz als ein foodsharing Bezirk. Mittelberg gehört zum foodsharing Bezirk Oberallgäu.
+In Vorarlberg gibt es die foodsharing-Bezirke Bregenz, Bregenzerwald, Dornbirn, Feldkirch und Bludenz. Mittelberg gehört zum foodsharing-Bezirk Oberallgäu.
 
-Für das Quiz und andere Regionen ist es wichtig zu wissen, wenn keine erkennbare Aktivität in einem Bezirk besteht musst du die Botschaftende Person ansprechen. Falls diese nicht antwortet oder es keine BOTs gibt sollst du versuchen dich mit anderen Mitgliedern zu vernetzen, dafür kann das Bezirksforum verwendet werden, eventuell Treffen organisieren und helfen den Bezirk auf die Beine zu bringen. Geduld ist gefragt. Du oder ein anderes Mitglied sollte die BOT Rolle übernehmen, falls sie von niemandem ausgeübt wird, in dem Fall könnt ihr das BOT Begrüßungsteam kontaktieren.
+Für das Quiz und andere Regionen ist es wichtig zu wissen: Wenn in einem Bezirk keine erkennbare Aktivität besteht, musst du die zuständige Person ansprechen. Falls diese nicht antwortet oder es keine Botschafter:innen (BOTs) gibt, solltest du versuchen, dich mit anderen Mitgliedern zu vernetzen. Dafür kann das Bezirksforum genutzt werden. Eventuell kannst du Treffen organisieren, um den Bezirk wieder aktiv zu machen. Geduld ist gefragt. Du oder ein anderes Mitglied sollte die BOT-Rolle übernehmen, falls sie von niemandem ausgeübt wird. In diesem Fall könnt ihr das BOT-Begrüßungsteam kontaktieren.
 
 # 🛒 Kooperationsverantwortlichkeit / Betriebsverantwortlichkeit
 
