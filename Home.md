@@ -45,8 +45,8 @@ Frage: **C** Foodsharende dürfen bei Betrieben Lebensmittel abholen.
 - Haben das Quiz bestanden, das das Verständnis dieses Dokuments bestätigt.
 - Haben die nötigen Einführungen erhalten.
 - Haben die Rechtsvereinbarung und Datenschutzerklärung akzeptiert und handeln danach.
-- Namen wurden auf Korrektheit überprüft.
-- Profilfoto ist repräsentativ und ausweislich.
+- Wurden auf Korrekte Angaben im Profil überprüft.
+- Haben ein repräsentatives ausweisliches Profilfoto.
 - Sind Mitglied eines foodsharing-Stammbezirks, in welchem sie per Nachricht vom Begrüßungsteam aufgenommen wurden.
 - Haben die Möglichkeit, sich in Abholtermine einzutragen.
 
@@ -84,7 +84,7 @@ Mitglieder des Teams begrüßen neue Foodsavende, die das Quiz bestanden haben u
 
 Ein Betrieb ist im foodsharing-Sinne ein einzelner Ort, an dem Lebensmittel verkauft, verarbeitet oder gelagert werden (z.B. Supermarkt-Filiale, Bäckerei, Restaurant, Bauernhof, Kantine, Stand auf einem Wochenmarkt, ein Zentrallager). Bei mehreren Standorten ist jeder Standort ein Betrieb.
 
-## 🌱 Quiz
+# 🌱 Quiz
 
 Zum Quiz gelangst du wie folgt: Profilbild, rechts oben → Einstellungen → Werde Foodsaver:in.
 
@@ -143,37 +143,36 @@ Die Verhaltensregeln sind im Wiki als [Verhaltensregeln](https://wiki.foodsharin
 Frage: **J** Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren lassen.
 
 -----------
-
 ### 🌱 Verhalten bei Abholungen
 
-- Pünktliche Abholung, nicht überpünktlich
-- Kein Mitbringen von Personen ohne Foodsharing Ausweis (Keine Kinder, Keine Tiere). Weitere Personen müssen als "Tragehilfe" abseits des Betriebs warten (z.B. wenn du  zu wenig Kapazität eingeplant hast).
-- Es dürfen nur diejenigen Abholen, die für den Termin eingetragene sind oder als Ersatz einspringende. Angehende FS dürfen nach akzeptieren der Rechtsvereinbarung und genehmigung des Begrüßungsteams eine Einführungsabholung gemeinsam mit einem FS. Durchführen.
-- Der FS-Ausweis muss mitgeführt werden und unaufgefordert in der Hand gehalten werden.
+- Pünktliche Abholung, nicht überpünktlich.
+- Kein Mitbringen von Personen ohne Foodsharing-Ausweis (keine Kinder, keine Tiere). Weitere Personen müssen als "Tragehilfe" abseits des Betriebs warten (z.B. wenn du zu wenig Kapazität eingeplant hast).
+- Es dürfen nur diejenigen abholen, die für den Termin eingetragen sind oder als Ersatz einspringen. Angehende FS dürfen nach Akzeptieren der Rechtsvereinbarung und Genehmigung des Begrüßungsteams eine Einführungsabholung gemeinsam mit einem FS durchführen.
+- Der FS-Ausweis muss mitgeführt und unaufgefordert in der Hand gehalten werden.
 - Abholungen außerhalb der festgelegten Termine sind nur nach Absprache mit einem BV und Termin auf der Plattform erlaubt.
-- Holen mehrere FS gemeinsam ab, dann betreten und verlassen sie den Betrieb gemeinsam und führen die Abholung ohne Diskussion durch. Gerettetes wird wenn nicht anders vereinbart gerecht geteilt.
+- Holen mehrere FS gemeinsam ab, dann betreten und verlassen sie den Betrieb gemeinsam und führen die Abholung ohne Diskussion durch. Gerettetes wird, wenn nicht anders vereinbart, gerecht geteilt.
 - Alle übergebenen Lebensmittel, die noch genießbar sind, werden mitgenommen.
 - Während der Abholung ist Rücksicht auf die Kundschaft und Beschäftigten des Betriebs zu nehmen. Diskussionen werden nicht geführt.
 - Kommentare zu Menge, Art und Verwendung der von den FS geretteten LM sind zu unterlassen.
-- Die Abholenden sind immer höflich
+- Die Abholenden sind immer höflich.
 - Die Abholenden richten sich nach den Wünschen der Beschäftigten und hinterlassen den Abholort ordentlich. Eine vom Betrieb gewünschte Wartezeit bis 15 Minuten muss akzeptiert werden.
-- Auf Pfand-Verpackung wird bei der Abholung Pfand gezahlt, dieser darf bei der Weitergabe verlangt werden.
-- Foodsavenden müssen vor der Abholung Pinnwandeinträge, Besonderheiten und Chat aus dem Betriebsteam bekannt sein.
+- Auf Pfandverpackungen wird bei der Abholung Pfand gezahlt; dieser darf bei der Weitergabe verlangt werden.
+- Foodsavende müssen vor der Abholung Pinnwandeinträge, Besonderheiten und Chat aus dem Betriebsteam kennen.
 - Alle Abholungen bei Betrieben werden über die jeweilige Betriebsseite auf der Online-Plattform von foodsharing koordiniert. Nur in Absprache mit den BOTs können, wenn erforderlich, andere Kommunikationswege genutzt werden, sofern dadurch kein Teammitglied ausgeschlossen wird.
-- Wer sich für einen Abholtermin einträgt, ist für die Abholung verantwortlich. Auch wenn es 2 Abholer:innen sind.
+- Wer sich für einen Abholtermin einträgt, ist für die Abholung verantwortlich, auch wenn es 2 Abholer:innen sind.
 - Wer einen Abholtermin nicht wahrnehmen kann, muss sich unverzüglich aus dem Termin austragen und per Nachricht an das Team nach Ersatz suchen, der am besten bereits bei dem Lebensmittelspendebetrieb abgeholt hat.
-- Bei einer Absage weniger als 24 Stunden vor dem Termin muss der/die FS per Nachricht an das Team und telefonisch Ersatz suchen und falls kein Ersatz gefunden wird, eine:n BV telefonisch informieren. Ist die Suche auch bis zu einer Stunde vor Abholtermin nicht erfolgreich, muss der/die Lebensmittelspender:in umgehend telefonisch über das Nichterscheinen informiert werden. Anschließend muss auch das Team darüber informiert werden.
+- Bei einer Absage weniger als 24 Stunden vor dem Termin muss der/die FS per Nachricht an das Team und telefonisch Ersatz suchen. Falls kein Ersatz gefunden wird, muss eine:n BV telefonisch informiert werden. Ist die Suche auch bis zu einer Stunde vor Abholtermin nicht erfolgreich, muss der/die Lebensmittelspender:in umgehend telefonisch über das Nichterscheinen informiert werden. Anschließend muss auch das Team darüber informiert werden.
 - Wird ein Abholtermin vergessen, muss dies so schnell wie möglich dem BV und dem Team gemeldet werden. Der BV kann dann Kontakt mit dem Betrieb aufnehmen. Ein Austragen aus anderen Terminen ist nicht nötig.
-- Über Produkte, die nicht zur Abholung angeboten werden wird nicht gesprochen, auch wenn diese theoretisch für foodsharing sind.
+- Über Produkte, die nicht zur Abholung angeboten werden, wird nicht gesprochen, auch wenn diese theoretisch für foodsharing sind.
 - Mitteilungen von Beschäftigten eines Betriebs an die Abholenden müssen direkt an mindestens eine:n BV oder auf die Pinnwand für alle geschrieben werden.
 - Alle Regelungen für einen Betrieb werden stets von den BV mit dem Betrieb vereinbart und auf der Pinnwand der Betriebsseite festgelegt.
 
 -----------
 
-Frage: **K** Freunde ohne Foodsharing Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen  
-Frage: **L** Befinden sich 2 Abholtermine nebeneinander müssen die 2 eingetragenen Personen zeitgleich in den Betrieb  
-Frage: **M** Der Betrieb sieht am foodsharingausweis, dass ich die Verantwortung für die Produkte übernehme  
-Frage: **N** Wenn ich mich für eine Abholung eintrage muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss dann aber für Ersatz sorgen.  
+Frage: **K** Freunde ohne Foodsharing-Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen.  
+Frage: **L** Befinden sich 2 Abholtermine nebeneinander, müssen die 2 eingetragenen Personen zeitgleich in den Betrieb.  
+Frage: **M** Der Betrieb sieht am Foodsharing-Ausweis, dass ich die Verantwortung für die Produkte übernehme.  
+Frage: **N** Wenn ich mich für eine Abholung eintrage, muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss ich dann aber für Ersatz sorgen.  
 Frage: **O** Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
 
 -----------
