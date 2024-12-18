@@ -28,56 +28,55 @@ In den Titeln ist markiert, von wem das Kapitel unbedingt verstanden werden muss
 📖 Über dieses Handbuch und die Arbeitsweise der Autoren
 
 Änderungsvorschläge, Korrekturen, Lob und Kritik zu diesem Handbuch bitte an handbuch.vorarlberg@foodsharing.network senden.
-
-
 # 🌱 Rollen der Mitglieder bei foodsharing
 
 ## 🌱 Foodsharer:in
 
-Ein:e Foodsharer:in ist ein registriertes Mitglied von [foodsharing](https://foodsharing.at/), kann aber nur Essenskörbe (Kleinanzeige für kostenlose Lebensmittel) auf der Plattform anbieten oder abholen. Die Nächste Stufe ist die Rolle Foodsaver:in
+Ein:e Foodsharer:in ist ein registriertes Mitglied von [foodsharing](https://foodsharing.at/), kann aber nur Essenskörbe (Kleinanzeige für kostenlose Lebensmittel) auf der Plattform anbieten oder abholen. Die nächste Stufe ist die Rolle Foodsaver:in.
 
 -----------
 
-Frage: **C** Foodsharende dürfen bei Betrieben Lebensmittel abholen
+Frage: **C** Foodsharende dürfen bei Betrieben Lebensmittel abholen.
 
 -----------
 
 ## 🌱 Foodsaver:in
 
-- Haben das Quiz bestanden, das das Verständnis dieses Dokuments bestätigt
-- Haben die nötigen Einführungen bekommen
-- Haben die Rechtsvereinbarung und Datenschutzerklärung akzeptiert und handeln nach ihr
-- Namen wurden auf Korrektheit überprüft
-- Profil Foto ist repräsentativ und ausweislich
-- Sind Mitglied eines foodsharing Stammbezirks in welchem sie per Nachricht vom Begrüßungsteam aufgenommen wurden
-- Haben die Möglichkeit sich in Abholtermine einzutragen
+- Haben das Quiz bestanden, das das Verständnis dieses Dokuments bestätigt.
+- Haben die nötigen Einführungen erhalten.
+- Haben die Rechtsvereinbarung und Datenschutzerklärung akzeptiert und handeln danach.
+- Namen wurden auf Korrektheit überprüft.
+- Profilfoto ist repräsentativ und ausweislich.
+- Sind Mitglied eines foodsharing-Stammbezirks, in welchem sie per Nachricht vom Begrüßungsteam aufgenommen wurden.
+- Haben die Möglichkeit, sich in Abholtermine einzutragen.
 
 -----------
 
-Frage: Foodsavende **D** haben weitere Einführungen bekommen, **E** können sich selbständig   in Abholtermine eintragen, **F** können Betriebe zur Kooperation bitten
+Frage: Foodsavende **D** haben weitere Einführungen erhalten, **E** können sich selbstständig in Abholtermine eintragen, **F** können Betriebe zur Kooperation bitten.
 
 -----------
 
 ## 🌱 Betriebsverantwortliche (BV)
 
 Betriebsverantwortliche haben ein weiteres Quiz bestanden.  
-Sie sind für die Pflege der Kooperation mit einem Betrieb zuständig, Ansprech-Personen für den Betrieb und alle Foodsavenden im zugehörigen Betriebsteam.
+Sie sind für die Pflege der Kooperation mit einem Betrieb zuständig, Ansprechpersonen für den Betrieb und alle Foodsavenden im zugehörigen Betriebsteam.
 
 -----------
 
-Frage: **G** Foodsavende sind automatisch Betriebsverantwortliche
+Frage: **G** Foodsavende sind automatisch Betriebsverantwortliche.
 
 -----------
 
 ## 🌱 Botschafter (BOT)
 
-BOTs leiten und repräsentieren foodsharing in einem oder mehreren Bezirken, sie koordinieren BVs und Mitglieder und sorgen für regelmäßige Treffen. BOTs schalten die Plattform für Foodsavende, die alle Einführungen bestanden haben frei, generieren den foodsharing Ausweis und verifizieren die korrekte Namensangabe.
+BOTs leiten und repräsentieren foodsharing in einem oder mehreren Bezirken. Sie koordinieren BVs und Mitglieder und sorgen für regelmäßige Treffen. BOTs schalten die Plattform für Foodsavende, die alle Einführungen bestanden haben, frei, generieren den foodsharing-Ausweis und verifizieren die korrekte Namensangabe.
 
 -----------
 
-Frage: **H** Bei Fragen, die den Bezirk betreffen, wende ich mich an den / die BOT
+Frage: **H** Bei Fragen, die den Bezirk betreffen, wende ich mich an den/die BOT.
 
 -----------
+
 
 ## 🌱 Begrüßungsteam
 
