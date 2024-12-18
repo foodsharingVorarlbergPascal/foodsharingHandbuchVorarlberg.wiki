@@ -202,50 +202,50 @@ Frage: **Q** Fehlverhalten kann Kooperationen gefährden, daher müssen diese ge
 
 ## 🌱 Hygiene
 
-Gefahren durch Verunreinigung sind physisch (z.B. Splitter), chemisch (z.B. Reinigungsmittel oder Pestizide) und biologisch (z.B. Krankheitserreger wie Bakterien, Viren und Schimmelpilze).
+Verunreinigungen können physisch (z.B. Splitter), chemisch (z.B. Reinigungsmittel, Pestizide) oder biologisch (z.B. Bakterien, Viren, Schimmelpilze) sein. 
 
-Bakterien vermehren sich durch Zellteilung rasant. Auf zu kühlende Produkte, wie z.B. Fleisch, kann eine unterbrochene Kühlkette das Produkt daher schnell gefährlich werden lassen.
+Bakterien vermehren sich rasant durch Zellteilung. Eine unterbrochene Kühlkette kann bei kühlpflichtigen Produkten wie Fleisch schnell gefährlich werden.
 
-### 🌱 Basis Schulung
+### 🌱 Basisschulung
 
-In Österreich musst du mindestens jährlich bei der Online Hygiene Schulung teilnehmen. Um dich, andere und Kooperationen zu schützen. [Termine siehst du auf deinem Dashboard oder im Bezirk Österreich](https://foodsharing.at/region?bid=63&sub=events). Besonderheiten zu Betrieben findest du in den Betriebsteams. Der Inhalt der Schulung ist in diesem Kapitel zusammen gefasst. Die ausführliche Hygieneschulung, die mit dem Quiz auf der Plattform bestätigt werden muss ist auch gültig. Zu diesem Quiz findest du auf der Profilseite links.
+In Österreich ist eine jährliche Teilnahme an der Online-Hygieneschulung erforderlich, um dich, andere und Kooperationen zu schützen. [Termine findest du auf deinem Dashboard oder im Bezirk Österreich](https://foodsharing.at/region?bid=63&sub=events). Besonderheiten zu Betrieben sind in den Betriebsteams zu finden. Der Inhalt der Schulung ist in diesem Kapitel zusammengefasst. Die ausführliche Hygieneschulung, die mit einem Quiz auf der Plattform bestätigt werden muss, ist ebenfalls gültig. Das Quiz findest du auf der Profilseite links.
 
 -----------
 
-Frage: **R** bis ich die Schulung für Abholungen brauche habe ich eine Übergangsfrist.
+Frage: **R** Bis ich die Schulung für Abholungen benötige, habe ich eine Übergangsfrist.
 
 -----------
 
 ### 🌱 Mindesthaltbarkeitsdatum (MHD)
 
-Das MHD ist ein Versprechen des Herstellers bis zu welchem das Lebensmittel spezifischen Eigenschaften wie Farbe, Textur, Geschmack, Konsistenz, etc. behält. Die Lebensmittel sind meistens auch danach nicht genießbar. Mit einem Hinweis können diese Lebensmittel auch nachdem das MHD überschritten ist noch weiter gegeben werden, auch über Fairteiler und Offene Kühlschränke (Ausnahme Ei siehe unten). Vor der Weitergabe oder dem Konsum bitte einen Sensorischer Test (Sehen, Riechen, Schmecken) durchführen falls dabei keine Verpackung geöffnet werden muss.
+Das MHD ist ein Versprechen des Herstellers, bis zu welchem das Lebensmittel spezifische Eigenschaften wie Farbe, Textur und Geschmack behält. Lebensmittel sind oft auch nach Ablauf des MHD nicht genießbar. Mit einem Hinweis können diese Lebensmittel jedoch auch nach Überschreitung des MHD weitergegeben werden, außer bei Eiern (siehe unten). Vor der Weitergabe oder dem Konsum sollte ein sensorischer Test (Sehen, Riechen, Schmecken) durchgeführt werden, sofern keine Verpackung geöffnet werden muss.
 
 -----------
 
-Frage: **S** Ananas in der Dose bei der das MHD 1 Mon. Überschritten ist muss ich öffnen und probieren bevor ich es weiter gebe.
+Frage: **S** Ananas in der Dose, deren MHD um 1 Monat überschritten ist, muss ich öffnen und probieren, bevor ich sie weitergebe.
 
 -----------
 
-### 🌱 Verbrauchsdatums (VD) „zu verbrauchen bis …“
+### 🌱 Verbrauchsdatum (VD) „zu verbrauchen bis …“
 
-Lebensmittel mit überschrittenem VD können Gesundheitsgefährdend sein und dürfen keinesfalls weitergegeben werden. Auch der eigene Verzehr sollte in dem Fall zum Selbstschutz unterlassen werden.
+Lebensmittel mit überschrittenem VD können gesundheitsschädlich sein und dürfen nicht weitergegeben werden. Auch der eigene Verzehr sollte aus Selbstschutz unterlassen werden. 
 
-Das VD ist besonders relevant für Lebensmittel, bei denen eine sensorische Prüfung nicht zuverlässig funktioniert. Bei einer Unterbrechung der Kühlkette oder einer geöffneten Verpackung steigt das Risiko schon vor dem Erreichen des VD.
+Das VD ist besonders relevant für Lebensmittel, bei denen eine sensorische Prüfung nicht zuverlässig funktioniert. Bei einer Unterbrechung der Kühlkette oder einer geöffneten Verpackung steigt das Risiko bereits vor Erreichen des VD.
 
 Bei korrektem Umgang können VD-Lebensmittel am selben Tag noch genießbar sein.
 
 -----------
 
-Frage: **T** Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich darauf hinweise.
+Frage: **T** Hackfleisch mit überschrittenem VD kann ich weitergeben, wenn ich darauf hinweise.
 
 -----------
 
 ### 🌱 Sensible Lebensmittel
 
-- 🥩 rohes Fleisch
-- 🐟 roher Fisch 
-- 🥚 rohe Eier
-- 🐚 rohe Meeresfrüchte
+- 🥩 Rohes Fleisch
+- 🐟 Roher Fisch 
+- 🥚 Rohe Eier
+- 🐚 Rohe Meeresfrüchte
 
 ### 🌱 Empfindliche Lebensmittel
 
@@ -253,65 +253,65 @@ Frage: **T** Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich
 - 🍰 Creme- und Frucht-Backwaren  
 - 🥛 Milchprodukte  
 - 🥫 Mayonnaisen und Marinaden  
-- 🍖 Wurstware  
+- 🍖 Wurstwaren  
 - 🍽️ Fertige Speisen vom Buffet  
 - 👶 Säuglings- und Kindernahrung
 
-Kühlkette einhalten! Milchprodukte, Wurstwaren, etc.: mit geöffneten Packungen nicht in Fairteiler oder Offene Kühlschränke!
+Kühlkette einhalten! Milchprodukte, Wurstwaren usw. dürfen mit geöffneten Packungen nicht in Fairteiler oder offene Kühlschränke.
 
 ### 🌱 Unempfindliche Lebensmittel
 
 - 🍏 Obst  
 - 🥕 Gemüse  
 - 🥤 Getränke  
-- 📦 Nicht kühl-pflichtig verpackte Lebensmittel  
-- 🥐  Kleingebäck  
+- 📦 Nicht kühlpflichtig verpackte Lebensmittel  
+- 🥐 Kleingebäck  
 - 🍞 Brot  
 - 🍓 Konfitüren 
 
-Lagerung: dunkel, trocken
+Lagerung: dunkel und trocken.
 
 ### 🌱 Sonderfälle
 
-🍚  **Reis** enthält immer eine geringe Menge des Bakteriums Bacillus cereus, das sich im trockenen Zustand nicht vermehrt und beim Kochen überlebt. Nach der Zubereitung vermehrt es sich schnell und bildet Toxine (Giftstoffe), die Übelkeit und Erbrechen verursachen. Zubereiteter Reis muss daher in kleinen Portionen schnell auf unter 5 °C gekühlt, am nächsten Tag verzehrt und darf nicht weitergegeben werden. 
+🍚 **Reis** enthält immer eine geringe Menge des Bakteriums Bacillus cereus, das sich im trockenen Zustand nicht vermehrt, aber beim Kochen überlebt. Nach der Zubereitung vermehrt es sich schnell und bildet Toxine, die Übelkeit und Erbrechen verursachen. Zubereiteter Reis muss daher in kleinen Portionen schnell auf unter 5 °C gekühlt, am nächsten Tag verzehrt und darf nicht weitergegeben werden.
 
-🍄 **Pilze** sind sehr empfindlich, verderben schnell und bilden dabei Toxine. Selbst gesammelt dürfen sie nicht in Fairteiler oder Offene Kühlschränke.
+🍄 **Pilze** sind sehr empfindlich, verderben schnell und bilden Toxine. Selbst gesammelte Pilze dürfen nicht in Fairteiler oder offene Kühlschränke.
 
-🥚 **Eier** haben ein MHD von 28 Tage nach dem Legedatum. Sie dürfen nach Ablauf des MHD nicht mehr weiter gegeben oder roh verzehrt werden. Temperaturänderungen können die Schale der Eier beeinträchtigen und somit die Haltbarkeit verringern, da Bakterien wie Salmonellen eindringen können. Eier können selbst verwendet und auf mindestens 70 °C erhitzt werden. Danach sind sie etwa zwei Wochen haltbar.
+🥚 **Eier** haben ein MHD von 28 Tagen nach dem Legedatum. Nach Ablauf des MHD dürfen sie nicht mehr weitergegeben oder roh verzehrt werden. Temperaturänderungen können die Schale der Eier beeinträchtigen und die Haltbarkeit verringern, da Bakterien wie Salmonellen eindringen können. Eier können selbst verwendet und auf mindestens 70 °C erhitzt werden. Danach sind sie etwa zwei Wochen haltbar.
 
 -----------
 
-Frage: **U** Zubereiteten Reis kann ich selbst sofort gefrieren und nach dem Auftauen sofort erhitzen und essen.  
-Frage: **V** Eier mit 5 Tagen überschrittenem MHD darf ich nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen, die enthalten sein können, absterben; Toxine scheiden diese nicht aus.
+Frage: **U** Kann ich zubereiteten Reis sofort einfrieren und nach dem Auftauen direkt erhitzen und essen?  
+Frage: **V** Darf ich Eier mit 5 Tagen überschrittenem MHD nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen absterben, während Toxine nicht ausgeschieden werden?
 
 -----------
 
 ### 🌱 Abholung
 
-Trage saubere Kleidung und binde deine Haare zusammen. Verwende saubere Transportboxen, Behälter und Taschen. Lege oder stelle Lebensmittel und Behälter niemals auf den Boden. Im Sommer sind Kühlboxen und Kühlakkus nötig.
+Trage saubere Kleidung und binde deine Haare zusammen. Verwende saubere Transportboxen, Behälter und Taschen. Lege oder stelle Lebensmittel und Behälter niemals auf den Boden. Im Sommer sind Kühlboxen und Kühlakkus erforderlich.
 
-Beim Umgang mit offenen Lebensmitteln, wie Backwaren und bei Buffetabholungen müssen 30 Sekunden gründlich die Hände gewaschen werden. Sonst, sind saubere Einweghandschuhe unmittelbar vor dem Umgang mit den Lebensmitteln anzuziehen (nicht lose aus der Hosentasche).
+Beim Umgang mit offenen Lebensmitteln, wie Backwaren und bei Buffetabholungen, müssen die Hände 30 Sekunden gründlich gewaschen werden. Alternativ sind saubere Einweghandschuhe unmittelbar vor dem Umgang mit den Lebensmitteln anzuziehen (nicht lose aus der Hosentasche).
 
 -----------
 
-Frage: **W** Dreckige Hände sind schon ein Problem auch wenn die Lebensmittel manchmal dreckiger sind
+Frage: **W** Dreckige Hände sind ein Problem, auch wenn die Lebensmittel manchmal dreckiger sind.
 
 -----------
 
 ### 🌱 Bei Krankheit kein Umgang mit offenen Lebensmitteln
 
-Der Umgang mit Lebensmitteln ist zu unterlassen bei Krankheiten wie z.B.:
+Der Umgang mit Lebensmitteln ist bei folgenden Krankheiten zu unterlassen:
 
 - 💩 Durchfall
-- 🤮  Übelkeit und Erbrechen
-- 🖐️ Hauterkrankungen und offenen, eitrigen, entzündeten o. nässenden Wunden
+- 🤮 Übelkeit und Erbrechen
+- 🖐️ Hauterkrankungen sowie offenen, eitrigen, entzündeten oder nässenden Wunden
 - 🤧 Starke Erkältung
-- 🤒 bei ansteckenden Krankheiten, v.a. Cholera, Typhus, Paratyphus, Hepatitis, Salmonellose
-- 🌡️ Bei Fieber über 38,5 °C
+- 🤒 Ansteckenden Krankheiten, v.a. Cholera, Typhus, Paratyphus, Hepatitis, Salmonellose
+- 🌡️ Fieber über 38,5 °C
 
 -----------
 
-Frage: **X** wenn ich Durchfall habe und keine:r die Abholung übernimmt führe ich diese durch, da ich dafür verantwortlich bin.
+Frage: **X** Wenn ich Durchfall habe und niemand die Abholung übernimmt, führe ich sie durch, da ich dafür verantwortlich bin.
 
 -----------
 
