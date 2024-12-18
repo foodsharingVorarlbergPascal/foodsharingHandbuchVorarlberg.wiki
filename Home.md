@@ -317,58 +317,56 @@ Frage: **X** Wenn ich Durchfall habe und niemand die Abholung übernimmt, führe
 
 ## 🌱 Außerdem
 
-Foodsharing betrachtet eine drastische Reduzierung der Lebensmittelverschwendung als eine ethische, ökologische und klimapolitische Pflicht.
+Foodsharing betrachtet die drastische Reduzierung der Lebensmittelverschwendung als ethische, ökologische und klimapolitische Pflicht. 
 
-Daher gilt auch die Bitte, dass alle in verschiedenen den Betrieben Lebensmittel retten, zu denen sie Ökologisch anfahren oder laufen können. Außerdem sich dabei nicht nur Betriebe wählen, die aufgrund der erwarteten Produktauswahl besonders attraktiv erscheint.
+Daher bitten wir alle, Lebensmittel nur in Betrieben zu retten, die sie ökologisch erreichen können, und nicht nur solche auszuwählen, die aufgrund der erwarteten Produktauswahl besonders attraktiv erscheinen.
 
-Überschüssige Lebensmittel können über die Offenen Kühlschränke verschenkt werden.
+Überschüssige Lebensmittel können über die offenen Kühlschränke verschenkt werden. Foodsharing verteilt Lebensmittel an alle Menschen.
 
-Foodsharing verteilt Lebensmittel an alle Menschen.
+Um weitere Kürzel und ihre Bedeutungen zu erfahren, siehe [Glossar – foodsharing Wiki](https://wiki.foodsharing.de/Glossar).
 
-Um weitere Kürzel und ihre Bedeutungen zu erfahren siehe [Glossar – foodsharing Wiki](https://wiki.foodsharing.de/Glossar) 
+## 🌱 Weitere Schritte: Weg zum foodsharing-Ausweis
 
-## 🌱 Weitere Schritte, Weg zum foodsharing-Ausweis
+Nach dem erfolgreich bestandenen Quiz wirst du gefragt, in welchem Bezirk du wohnst. Trete anschließend gerne mehreren Bezirken in Vorarlberg bei, die für dich in Frage kommen.
 
-Nach dem erfolgreich bestandenem Quiz wirst du gefragt in welchem Bezirk du zuhause bist. Trete anschließend gern auch mehrere Bezirke in Vorarlberg, die für dich in Frage kommen bei.
+Dann wirst du persönlich begrüßt. Sende dieser Person die Buchstaben zu den richtigen Fragen/Aussagen aus diesem Handbuch.
 
-Dann wirst du persönlich begrüßt, sende dieser Person die Buchstaben zu den richtigen Fragen / Aussagen aus diesem Handbuch.
+Eine:r aus dem Begrüßungsteam vermittelt dir Termine für zwei Einführungsabholungen (EA).
 
-Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 Einführungsabholungen (EA).
-
-- Frage eine:n aus dem Begrüßungsteam per Nachricht nach den Terminen. Nenne bei der Frage, an welchen Orten / Zeiten du am besten mit zur EA kannst, z.B. Bregenz, Haselstauden (am Morgen)
-- In Vorarlberg machen wir 2 klassische Abholungen bei 2 verschiedenen Betrieben, bei dem wir Lebensmittel retten (du bekommst die Hälfte). Dafür benötigst du maximal 5 Taschen oder Kisten für den Transport. Eine Abholung dauert ca. 15 Minuten.
-- Einer der Einführungen ist die Hygieneschulung. Mehr dazu siehe oben.
-- Wenn du alle 4 Einführungen gemacht hast kannst du deinen Ausweis unter "Profil-Einstellungen" -> "Ausweis" (links), [oder direkt hier](https://github.com/%3Fpage=settings&sub=passport) als PDF herunter laden um ihn auf dem Handy vorzuzeigen. Möchtest du diesen als Karte kontaktiere bitte eine:n BOT
-- Bitte mach deine Einführungen in den nächsten 6 Monaten, sie verfallen danach. Dann muss du bei eine Person des Begrüßungsteams um Wiederaufnahme des Einführungsprozesses bitten.
+- Frage eine:n aus dem Begrüßungsteam per Nachricht nach den Terminen. Nenne dabei, an welchen Orten/Zeitpunkten du am besten zur EA kommen kannst, z.B. Bregenz, Haselstauden (am Morgen).
+- In Vorarlberg machen wir zwei klassische Abholungen bei zwei verschiedenen Betrieben, bei denen wir Lebensmittel retten (du bekommst die Hälfte). Dafür benötigst du maximal fünf Taschen oder Kisten für den Transport. Eine Abholung dauert ca. 15 Minuten.
+- Eine der Einführungen ist die Hygieneschulung. Mehr dazu siehe oben.
+- Wenn du alle vier Einführungen gemacht hast, kannst du deinen Ausweis unter "Profil-Einstellungen" -> "Ausweis" (links) [oder direkt hier](https://github.com/%3Fpage=settings&sub=passport) als PDF herunterladen, um ihn auf dem Handy vorzuzeigen. Möchtest du diesen als Karte, kontaktiere bitte eine:n BOT.
+- Bitte mache deine Einführungen in den nächsten sechs Monaten, da sie danach verfallen. Dann musst du bei einer Person des Begrüßungsteams um Wiederaufnahme des Einführungsprozesses bitten.
 
 -----------
 
-Frage: **Y** Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen  
+Frage: **Y** Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen.  
 Frage: **Z** Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
 
 -----------
 
 ## 🌱 Nach den Einführungen
 
-Wenn du einen Ausweis hast und an einer der online “Hygieneschulung Österreich” in weniger als 365 Tagen Teil genommen hast:
+Wenn du einen Ausweis hast und an einer der Online-Hygieneschulungen in Österreich innerhalb der letzten 365 Tage teilgenommen hast:
 
-- Stelle Anfragen in den Betrieben und Bezirken, in denen du gerne helfen möchtest. Der Status (Farbe) des Betriebs oder in welchem Land/Bezirk sich der Betrieb befindet, spielt für die Anfrage keine Rolle.
+- Stelle Anfragen in den Betrieben und Bezirken, in denen du helfen möchtest. Der Status (Farbe) des Betriebs oder dessen Standort spielt für die Anfrage keine Rolle.
 - Du kannst dich selbstständig in Termine eintragen und die Abholung durchführen.
 
-# 🌱Kleiner Webseiten-Guide
+# 🌱 Kleiner Webseiten-Guide
 
 - Die Plattform zeigt nur, was für die jeweilige Person relevant ist.
-- In der Obersten Leiste findest du alles: die [Karte](https://foodsharing.at/karte) mit den Betrieben und offenen Kühlschränken, den Link zum [Wiki](https://wiki.foodsharing.de/) (unter "Hilfe nötig?" oder im Menü am Handy), die Team- und persönlichen [Nachrichten](https://foodsharing.at/msg), Neue relevante Informationen (Glocke mit Anzahl der neuen Informationen) und vieles mehr. 
-- Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://foodsharing.at/dashboard). Dort siehst du alle aktuellen, persönlichen Informationen, wie Abholtermine, Termine zu Treffen und Hygieneschulungen und die neuesten Pinnwand- und Forenbeiträge.
-- Achte auf deine E-Mails, Chatnachrichten werden dir üblicherweise per mail weitergeleitet. Schau regelmäßig auf die Webseite, neue Betriebe werden dir nur per Glocke angezeigt. Wenn du magst, kannst du für schnellere Kommunikation die Android App vom [PlayStore](https://play.google.com/store/search?q=foodsharing&c=apps) oder [F-Droid](https://f-droid.org/packages/de.foodsharing.app/) verwenden. Die App bietet allerdings nur die Möglichkeit zur Kommunikation, eine Übersicht über Essenskörbe und Abgabestellen sowie eine Liste deiner Termine.
+- In der oberen Leiste findest du alles: die [Karte](https://foodsharing.at/karte) mit den Betrieben und offenen Kühlschränken, den Link zum [Wiki](https://wiki.foodsharing.de/) (unter "Hilfe nötig?" oder im Menü am Handy), die Team- und persönlichen [Nachrichten](https://foodsharing.at/msg), neue relevante Informationen (Glocke mit Anzahl der neuen Informationen) und vieles mehr.
+- Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://foodsharing.at/dashboard). Dort siehst du alle aktuellen, persönlichen Informationen wie Abholtermine, Termine zu Treffen und Hygieneschulungen sowie die neuesten Pinnwand- und Forenbeiträge.
+- Achte auf deine E-Mails, da Chatnachrichten üblicherweise per E-Mail weitergeleitet werden. Schau regelmäßig auf die Webseite, neue Betriebe werden dir nur per Glocke angezeigt. Für schnellere Kommunikation kannst du die Android-App vom [PlayStore](https://play.google.com/store/search?q=foodsharing&c=apps) oder [F-Droid](https://f-droid.org/packages/de.foodsharing.app/) verwenden. Die App bietet jedoch nur die Möglichkeit zur Kommunikation, eine Übersicht über Essenskörbe und Abgabestellen sowie eine Liste deiner Termine.
 - Einige Handy-Browser unterstützen Push-Benachrichtigungen, die du in den Profileinstellungen aktivieren kannst. So erhältst du Nachrichten sofort und kannst spontan einspringen.
-- Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten. Beispielsweise die AG zu diesem Handbuch bearbeitet dieses. Dort wird zentral ein Forum verwendet.
-- Essenskörbe sind Online Kleinanzeiger, über die man Lebensmittel verschenken kann. Fotografiere beschreiben fertig.
-- Abstimmungen / Umfragen können von der Abstimmungs-AG erstellt werden und alle Teil nehmen.
-- Termine können von den BOTs erstellt werden, bei dem alle eine Zu-oder Absage machen können
-- Für AGs und Bezirke gibt es die Möglichkeit Videokonferenzen zu organisieren (manchmal auch BBB oder Big Blue Button genannt)
-- Wir treffen uns etwa alle 2 Monate persönlich, um uns auszutauschen. Die Protokolle zu diesen Treffen findest du im [Vorarlberg Forum](https://foodsharing.at/region%3Fbid=134&sub=forum).
-- Auf der Plattform können Foodsavende eine digitale Vertrauensbanane an andere vergeben. Sie symbolisiert Verlässlichkeit, Pünktlichkeit, Vertrauenswürdigkeit und angemessenes Verhalten. Wer mit mehreren ausgezeichnet wurde hat mehr Möglichkeiten in ein Betriebsteam oder eine AG aufgenommen zu werden. Da sie nicht ohne weiteres gelöscht werden kann, muss sie gut durchdacht sein.
+- Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten. Beispielsweise bearbeitet die AG zu diesem Handbuch dieses. Dort wird zentral ein Forum verwendet.
+- Essenskörbe sind Online-Kleinanzeigen, über die man Lebensmittel verschenken kann. Fotografiere und beschreibe die Lebensmittel.
+- Abstimmungen/Umfragen können von der Abstimmungs-AG erstellt werden, an denen alle teilnehmen können.
+- Termine können von den BOTs erstellt werden, bei denen alle eine Zu- oder Absage machen können.
+- Für AGs und Bezirke gibt es die Möglichkeit, Videokonferenzen zu organisieren (manchmal auch BBB oder Big Blue Button genannt).
+- Wir treffen uns etwa alle zwei Monate persönlich, um uns auszutauschen. Die Protokolle zu diesen Treffen findest du im [Vorarlberg Forum](https://foodsharing.at/region%3Fbid=134&sub=forum).
+- Auf der Plattform können Foodsavende eine digitale Vertrauensbanane an andere vergeben. Sie symbolisiert Verlässlichkeit, Pünktlichkeit, Vertrauenswürdigkeit und angemessenes Verhalten. Wer mehrfach ausgezeichnet wurde, hat bessere Chancen, in ein Betriebsteam oder eine AG aufgenommen zu werden. Da sie nicht ohne Weiteres gelöscht werden kann, sollte sie gut durchdacht sein.
 
 ## 🌱 Betriebsteam und Abholungen
 
