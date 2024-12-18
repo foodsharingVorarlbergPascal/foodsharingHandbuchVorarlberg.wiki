@@ -76,23 +76,21 @@ BOTs leiten und repräsentieren foodsharing in einem oder mehreren Bezirken. Sie
 Frage: **H** Bei Fragen, die den Bezirk betreffen, wende ich mich an den/die BOT.
 
 -----------
-
-
 ## 🌱 Begrüßungsteam
 
-Mitglieder des Teams begrüßen neuen Foodsavenden, die das Quiz bestanden haben und einem Bezirk beitreten.
+Mitglieder des Teams begrüßen neue Foodsavende, die das Quiz bestanden haben und einem Bezirk beitreten.
 
-# 🌱 Betrieb
+## 🌱 Betrieb
 
-Ein Betrieb ist im foodsharing-Sinne ein einzelner Ort, an dem Lebensmittel verkauft, verarbeitet, oder gelagert werden (z.B. Supermarkt-Filiale, Bäckerei, Restaurant, Bauernhof, Kantine, Stand auf einem Wochenmarkt, ein Zentrallager). Bei mehreren Standorten ist jeder Standort ein Betrieb.
+Ein Betrieb ist im foodsharing-Sinne ein einzelner Ort, an dem Lebensmittel verkauft, verarbeitet oder gelagert werden (z.B. Supermarkt-Filiale, Bäckerei, Restaurant, Bauernhof, Kantine, Stand auf einem Wochenmarkt, ein Zentrallager). Bei mehreren Standorten ist jeder Standort ein Betrieb.
 
-# 🌱 Quiz
+## 🌱 Quiz
 
-Zum Quiz gelangst du wie folgt: Profilbild, rechts oben →  Einstellungen → Werde Foodsaver:in.
+Zum Quiz gelangst du wie folgt: Profilbild, rechts oben → Einstellungen → Werde Foodsaver:in.
 
-Zur Vorbereitung und danach hilft dir in Vorarlberg dieses Dokument. Für eine Ausführliche Fassung und um Hintergründe zu verstehen, kannst du das [foodsharing Wiki](https://wiki.foodsharing.de/) nutzen.
+Zur Vorbereitung und danach hilft dir in Vorarlberg dieses Dokument. Für eine ausführliche Fassung und um Hintergründe zu verstehen, kannst du das [foodsharing Wiki](https://wiki.foodsharing.de/) nutzen.
 
-[6 min langes Youtube-Video zur Vorbereitung aufs Quiz](https://youtu.be/9Fk6MHC-M1o).
+[6-minütiges YouTube-Video zur Vorbereitung aufs Quiz](https://youtu.be/9Fk6MHC-M1o).
 
 Im Quiz sind summiert maximal 2 Fehlerpunkte erlaubt (können zwischen 0,25 und 3 liegen). Nach 3 nicht bestandenen Versuchen ist eine Pause von einem Monat erforderlich. 
 
@@ -101,7 +99,7 @@ Bei Fragen wird Hilfe unter folgenden Adressen geboten:
 [servus.bludenz@foodsharing.network](mailto:servus.bludenz@foodsharing.network),  
 [servus.bregenzerwald@foodsharing.network](mailto:servus.bregenzerwald@foodsharing.network),  
 [servus.dornbirn@foodsharing.network](mailto:servus.dornbirn@foodsharing.network),  
-[servus.feldkirch@foodsharing.network](mailto:servus.feldkirch@foodsharing.network)
+[servus.feldkirch@foodsharing.network](mailto:servus.feldkirch@foodsharing.network).
 
 # 🌱 Rechtsvereinbarung Foodsavende, Eigenerklärung - Verhaltenskodex und Sorgfaltspflichten (gekürzte Variante)
 
@@ -109,40 +107,40 @@ Ich erkläre das Folgende:
 
 Ich werde im Rahmen von foodsharing als Foodsaver:in tätig werden. Das heißt, ich hole bei Lebensmittelspender:innen Lebensmittel ab und verpflichte mich, diese entweder selbst zu verbrauchen oder ausschließlich unentgeltlich an Dritte weiterzugeben (privat, Suppenküchen, Tafeln, Bahnhofsmissionen, gemeinnützige Vereine, Fairteiler, online als Essenskorb etc.). 
 
-Das oberste Ziel ist es, alle noch genießbaren Lebensmittel vor der Vernichtung zu bewahren und sie dem menschlichen Verzehr zuzuführen. Als Foodsaver handle ich ehrenamtlich aus sozialen, ethischen und ökologischen Gründen, um die Lebensmittelverschwendung und damit den Hunger, die Ressourcenverschwendung und den Klimawandel uvm. zu minimieren. 
+Das oberste Ziel ist es, alle noch genießbaren Lebensmittel vor der Vernichtung zu bewahren und sie dem menschlichen Verzehr zuzuführen. Als Foodsaver handle ich ehrenamtlich aus sozialen, ethischen und ökologischen Gründen, um die Lebensmittelverschwendung und damit den Hunger, die Ressourcenverschwendung und den Klimawandel u.v.m. zu minimieren. 
 
-Die Foodsavende sind eine effiziente, lokale und zeitnahe Ergänzung zu anderen gemeinnützigen Organisationen wie z.B. den Tafeln. Zielsetzung ist es, neben großen Lebensmittelhändler:innen möglichst allen kleinen Lebensmittelspender:innen wie Bäckereien, Bioläden, Restaurants etc. die Kooperation mit den Foodsavenden zu ermöglichen, so dass unabhängig von der Größe des Lebensmittelbetriebes keine noch genießbaren Lebensmittel weggeworfen werden müssen. 
+Die Foodsavenden sind eine effiziente, lokale und zeitnahe Ergänzung zu anderen gemeinnützigen Organisationen wie z.B. den Tafeln. Zielsetzung ist es, neben großen Lebensmittelhändler:innen möglichst allen kleinen Lebensmittelspender:innen wie Bäckereien, Bioläden, Restaurants etc. die Kooperation mit den Foodsavenden zu ermöglichen, sodass unabhängig von der Größe des Lebensmittelbetriebes keine noch genießbaren Lebensmittel weggeworfen werden müssen. 
 
-Ich setze mich für zufriedene Kooperationspartner und eine ein gutes Klima im Betriebsteam ein.
+Ich setze mich für zufriedene Kooperationspartner und ein gutes Klima im Betriebsteam ein.
 
-Ich verpflichte mich, keine Betriebe anzusprechen bzw. Kooperationen aufzubauen, so lange ich nicht den Status Betriebsverantwortliche:r habe. 
+Ich verpflichte mich, keine Betriebe anzusprechen bzw. Kooperationen aufzubauen, solange ich nicht den Status Betriebsverantwortliche:r habe. 
 
 Ziel ist es, eine Abholquote von 100% zu erreichen. 
 
 Als Foodsaver:in sichere ich zu, Kühlware und leicht verderbliche Lebensmittel bis zur Übergabe an Dritte sachgerecht zu lagern bzw. zu kühlen und andernfalls solche Lebensmittel nicht an Dritte weiterzugeben. 
 
-Als Foodsaver:in garantiere ich, während der Abholungen oder danach keine noch essbaren Lebensmittel zu entsorgen und mich verantwortlich und fachgerecht um die Entsorgung der nicht mehr genießbaren Lebensmittel, aber auch Verpackungen, Kartons etc. zu kümmern. 
+Als Foodsaver:in garantiere ich, während der Abholungen oder danach keine noch essbaren Lebensmittel zu entsorgen und mich verantwortlich und fachgerecht um die Entsorgung der nicht mehr genießbaren Lebensmittel sowie Verpackungen, Kartons etc. zu kümmern. 
 
-Desweiteren verpflichte ich mich, den Ort, an dem die Ware entgegengenommen bzw. getrennt wird, mindestens so sauber zu hinterlassen, wie ich ihn vorgefunden habe. Die Lebensmittel werden zu den Zeiten abgeholt, zu welchen es die Lebensmittelspendebetriebe wünschen. Normalerweise sind dies feste Zeiten, allerdings stehen die Foodsavenden auch bereit, um außerterminlich Lebensmittel abzuholen. 
+Des Weiteren verpflichte ich mich, den Ort, an dem die Ware entgegengenommen bzw. getrennt wird, mindestens so sauber zu hinterlassen, wie ich ihn vorgefunden habe. Die Lebensmittel werden zu den Zeiten abgeholt, zu welchen es die Lebensmittelspendebetriebe wünschen. Normalerweise sind dies feste Zeiten, allerdings stehen die Foodsavenden auch bereit, um außerterminlich Lebensmittel abzuholen. 
 
-Ich bestätige, die Verhaltensregeln einzuhalten. Verstöße andere Foodsavenden melde ich einem / einer Betriebsverantwortlichem:n oder Botschafter:in. 
+Ich bestätige, die Verhaltensregeln einzuhalten. Verstöße anderer Foodsavenden melde ich einem/einer Betriebsverantwortlichen oder Botschafter:in. 
 
 -----------
 
-Frage: **I** mit der Bestätigung der Rechtsvereinbarung für Foodsavende, darf ich keine Kooperationen aufbauen
+Frage: **I** Mit der Bestätigung der Rechtsvereinbarung für Foodsavende darf ich keine Kooperationen aufbauen.
 
 -----------
 
 ## 🌱 Verhaltensregeln
 
-Die Verhaltensregeln sind im Wiki als [Verhaltensregeln](https://wiki.foodsharing.de/Verhaltensregeln), [Regelverletzungen Konsequenzen und Bearbeitung](https://wiki.foodsharing.de/Regelverletzungen_-_Konsequenzen_und_Bearbeitung), [Grundsätze](https://wiki.foodsharing.de/Grunds%C3%A4tze) und  [Kontext und Selbstverständnis](https://wiki.foodsharing.de/Kontext_und_Selbstverst%C3%A4ndnis) sehr ausführlich beschrieben und erläutert, diese Punkte  sind hier redundanzfrei zusammengefasst.
+Die Verhaltensregeln sind im Wiki als [Verhaltensregeln](https://wiki.foodsharing.de/Verhaltensregeln), [Regelverletzungen, Konsequenzen und Bearbeitung](https://wiki.foodsharing.de/Regelverletzungen_-_Konsequenzen_und_Bearbeitung), [Grundsätze](https://wiki.foodsharing.de/Grunds%C3%A4tze) und [Kontext und Selbstverständnis](https://wiki.foodsharing.de/Kontext_und_Selbstverst%C3%A4ndnis) sehr ausführlich beschrieben und erläutert. Diese Punkte sind hier redundanzfrei zusammengefasst.
 
 - Foodsavende sind verpflichtet, in ihrem Profil auf der foodsharing-Plattform Name, Postadresse, Geburtsdatum, Profilfoto, auf dem sie erkennbar sind, und eine Telefonnummer korrekt einzutragen, aktuell zu halten und sie auf Anfrage mit einem Ausweisdokument nachzuweisen.
-- Informationen zu den internen Abläufen bei foodsharing (z.B. persönliche Daten anderer Foodsavenden, Details zu Kooperationen, Abholzeiten) dürfen nur innerhalb von foodsharing und nur an die Foodsavende kommuniziert werden, die sie für die Arbeit bei foodsharing benötigen.
+- Informationen zu den internen Abläufen bei foodsharing (z.B. persönliche Daten anderer Foodsavenden, Details zu Kooperationen, Abholzeiten) dürfen nur innerhalb von foodsharing und nur an die Foodsavenden kommuniziert werden, die sie für die Arbeit bei foodsharing benötigen.
 
 -----------
 
-Frage: **J** Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren lassen
+Frage: **J** Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren lassen.
 
 -----------
 
