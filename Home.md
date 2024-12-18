@@ -370,67 +370,67 @@ Wenn du einen Ausweis hast und an einer der Online-Hygieneschulungen in Österre
 
 ## 🌱 Betriebsteam und Abholungen
 
-- In den Betriebsteams werden die Kooperationen mit betrieben geregelt. Dort steht geschrieben, wie die Abholung abläuft und was du zur Kooperation wissen musst.
-- In dem du auf eines der Fragezeichen klickst kannst du die Abholung übernehmen. Erst wird der Termin rot, nach einer Bestätigung durch einen BV, grün markiert. Trotzdem bist du für den Termin verantwortlich, außer er wird abgelehnt. 
-- Für alle Betrieben in denen die Personen oft Lebensmittel retten wollen eine Fairnesregel eingestellt und beschrieben. Beispiel:  
+- In den Betriebsteams werden die Kooperationen mit Betrieben geregelt. Dort steht, wie die Abholung abläuft und was du zur Kooperation wissen musst.
+- Wenn du auf eines der Fragezeichen klickst, kannst du die Abholung übernehmen. Zuerst wird der Termin rot markiert, nach einer Bestätigung durch einen BV wird er grün. Du bist jedoch für den Termin verantwortlich, es sei denn, er wird abgelehnt.
+- Für alle Betriebe, in denen Personen oft Lebensmittel retten, gilt eine Fairnessregel. Beispiel:  
   Dies ist ein Rosinenbetrieb. Zusätzlich zu den Betriebsregeln gilt folgende betriebsübergreifende Fairnessregel für Abholungen:  
-  Innerhalb von jeweils 14 Tagen vor und nach der gewünschten Abholung dürfen insgesamt nicht mehr als 2 Abholungen bei Rosinenbetrieben eingetragen sein. Pro Tag darf höchstens insgesamt 1-mal bei Rosinenbetrieben abgeholt werden. 48 Stunden vor der Abholung bleibt diese Regel unberücksichtigt.
-- Musst du einen Termin absagen klickst du auf dein Profilbild beim entsprechenden Termin. Wähle anschließend "Team Kontaktieren" wenn du niemand persönlich den Termin übergeben hast.
-- Mit dem Teamchat erreichst du alle Personen, die bei diesem Betrieb abholen (wollen).
-- In der Mitgliederliste siehst du auch die Telefonnummern, die du im Notfall nutzen sollst, wenn du Ersatz suchen musst.
-- Auf deinem eigenen Profil werden dir mögliche Abholtermine aller deiner Betriebe angezeigt: dein Profil -> Abholungen -> Abholoptionen
+  Innerhalb von jeweils 14 Tagen vor und nach der gewünschten Abholung dürfen insgesamt nicht mehr als zwei Abholungen bei Rosinenbetrieben eingetragen sein. Pro Tag darf höchstens einmal bei Rosinenbetrieben abgeholt werden. 48 Stunden vor der Abholung bleibt diese Regel unberücksichtigt.
+- Wenn du einen Termin absagen musst, klicke auf dein Profilbild beim entsprechenden Termin. Wähle anschließend "Team kontaktieren", wenn du niemandem den Termin persönlich übergeben hast.
+- Mit dem Teamchat erreichst du alle Personen, die bei diesem Betrieb abholen möchten.
+- In der Mitgliederliste siehst du auch die Telefonnummern, die du im Notfall nutzen kannst, wenn du Ersatz suchen musst.
+- Auf deinem eigenen Profil werden dir mögliche Abholtermine aller deiner Betriebe angezeigt: dein Profil -> Abholungen -> Abholoptionen.
 
 -----------
 
-Frage: **B** bei betrieben ohne Fairnessregel darf ich so viele Termine für mich reservieren wie ich kann
+Frage: **B** Bei Betrieben ohne Fairnessregel darf ich so viele Termine für mich reservieren, wie ich kann.
 
 -----------
 
 ### 🌱 Kooperationen
 
-Kooperationen werden von BVs organisiert. Wir überzeugen Sie unverkäufliche Lebensmittel an uns zu verschenken mit den Stichpunkten
+Kooperationen werden von BVs organisiert. Wir überzeugen sie, unverkäufliche Lebensmittel an uns zu verschenken, mit den folgenden Stichpunkten:
 
 - Nachhaltigkeit
 - Weniger Abfall
-- Weniger Abfallkosten (es ist für betriebe ein Vorteil, aber nicht unser Ziel)
+- Weniger Abfallkosten (es ist für Betriebe ein Vorteil, aber nicht unser Ziel)
 - Wir machen kein Geld
 - Haftungsausschluss (Ausweis)
 - Wir machen euch keine Arbeit
 - Wir sind gut organisiert
 
-Willst du Betriebe ansprechen brauchst du bereits den fs Ausweis und musst das BV-Quiz bestanden haben. Alles weitere machst du gemeinsam mit einer erfahrenen Person
+Wenn du Betriebe ansprechen möchtest, benötigst du bereits den fs-Ausweis und musst das BV-Quiz bestanden haben. Alles Weitere machst du gemeinsam mit einer erfahrenen Person.
 
-Es ist sehr willkommen, wenn foodsharing bekannter wird. Helfe uns dabei, indem du deinen Freunden von der Initiative erzählst. Denn mehr Helfer heißt mehr Kooperationen heißt mehr Lebensmittelrettung.
+Es ist sehr willkommen, wenn foodsharing bekannter wird. Helfe uns dabei, indem du deinen Freunden von der Initiative erzählst. Denn mehr Helfer bedeutet mehr Kooperationen und mehr Lebensmittelrettung.
 
 ### 🌱 Weitere Informationen
 
-- Den aktuellen Status der Vorarlberger Bezirke findest du in den Status Treads der Bezirks Foren.
-- Wir haben keine weiteren Internet-Auftritte! Facebook-Seiten oder andere Social-Media-Seiten mit ähnlichen Namen haben zwar ähnliche Ziele, sind aber nicht dieselben Initiativen.
+- Den aktuellen Status der Vorarlberger Bezirke findest du in den Status-Threads der Bezirksforen.
+- Wir haben keine weiteren Internetauftritte! Facebook-Seiten oder andere Social-Media-Seiten mit ähnlichen Namen verfolgen zwar ähnliche Ziele, sind jedoch nicht dieselben Initiativen.
 
 ### 🌱 Fairteilung, Fairteiler, Offene Kühlschränke und Abgabestellen
 
-Fairteilung bedeutet, dass etwas bedingungslos und gerecht an andere verteilt wird. Verteilt werden kann an Freunde, Nachbarn, Bekannte, online über foodsharing.at als Essenskorb, in Flüchtlingslager, Obdachlosenhilfen, Sportvereinen, uvm.
+Fairteilung bedeutet, dass etwas bedingungslos und gerecht an andere verteilt wird. Verteilt werden kann an Freunde, Nachbarn, Bekannte, online über foodsharing.at als Essenskorb, in Flüchtlingslagern, Obdachlosenhilfen, Sportvereinen usw.
 
-Ein Fairteiler ist ein Ort, an den alle Menschen kostenlos genießbare Lebensmittel bringen und nehmen dürfen. Er besteht bestenfalls aus einem Kühlschrank, Regalen und/oder Schränken, die von Tieren geschützt sind.
+Ein Fairteiler ist ein Ort, an den alle Menschen kostenlos genießbare Lebensmittel bringen und nehmen dürfen. Er besteht idealerweise aus einem Kühlschrank, Regalen und/oder Schränken, die vor Tieren geschützt sind.
 
-In Vorarlberg gibt es die Offenen Kühlschränke, die das gleiche Prinzip verfolgen und genauso genutzt werden können. Diese werden allerdings nicht von foodsharing betreut.
+In Vorarlberg gibt es die Offenen Kühlschränke, die das gleiche Prinzip verfolgen und ebenfalls genutzt werden können. Diese werden jedoch nicht von foodsharing betreut.
 
-Spendenboxen und Videoüberwachung ist in den Fairteilern nicht gestattet.
+Spendenboxen und Videoüberwachung sind in den Fairteilern nicht gestattet.
 
 Diese Lebensmittel dürfen nicht in den Fairteiler oder in Offene Kühlschränke:
 
-- nach Ablauf des Verbrauchsdatums
-- bei denen die Verpackung schon geöffnet ist
-- Produkte mit Alkohol, Tabak, sonstige Drogen
-- vom Buffet
+- Nach Ablauf des Verbrauchsdatums
+- Bei denen die Verpackung bereits geöffnet ist
+- Produkte mit Alkohol, Tabak und sonstigen Drogen
+- Vom Buffet
 - Arzneimittel
 - Speisen mit rohem Ei 
-- selbst gesammelte Pilze
-- Kühlwaren, bei denen die Kühlkette durchbrochen wurde 
-- empfindliche Lebensmittel wie roher Fisch oder Hackfleisch, usw.
-- Gekochter Reis und Reisgerichte (Risotto, etc.)
+- Selbst gesammelte Pilze
+- Kühlwaren, bei denen die Kühlkette unterbrochen wurde 
+- Empfindliche Lebensmittel wie roher Fisch oder Hackfleisch
+- Gekochter Reis und Reisgerichte (Risotto usw.)
 - Säuglings- und Kindernahrung
-- Für Kinder Ungeeignetes (Cola, Energie Drinks, alkoholfreies Bier etc.)
+- Für Kinder ungeeignete Produkte (Cola, Energydrinks, alkoholfreies Bier usw.)
 - Nahrungsergänzungsmittel
 - Tierfutter
 - Pflanzen/Blumen nur abseits
@@ -438,49 +438,48 @@ Diese Lebensmittel dürfen nicht in den Fairteiler oder in Offene Kühlschränke
 In Fairteilern und Offenen Kühlschränken:
 
 - Trenne Backwaren und frische Lebensmittel
-- Packe Gebäck ab z.B. 10 – 20 Stück je Beutel
-- Plaziere erde behaftete Lebensmittel ganz unten
+- Packe Gebäck in Beuteln mit 10–20 Stück
+- Platziere erdebehaftete Lebensmittel ganz unten
 - Decke frisch zubereitete Speisen gut ab
-- Kennzeichne selbst gemachtes mit einer vollständigen Zutatenliste und Allergenen
+- Kennzeichne Selbstgemachtes mit einer vollständigen Zutatenliste und Allergenen
 - Lagere keine Lebensmittel in Müllsäcken
-- Portioniere Großgebinde wenn möglich
-- Verwende nur Lebensmittelecht gekenzeichnete Verpackung
+- Portioniere Großgebinde, wenn möglich
+- Verwende nur lebensmittelecht gekennzeichnete Verpackungen
 
-Für das reinigen der  Fairteiler eignen sich Papier- und Hygienetücher, Wischtücher, Wasser mit Spülmittel oder Essig, eine Sprühflasche mit Küchen- oder Desinfektionsreiniger, Flächen-Desinfektionsmittel, eine Gebäckzange, einen Handbesen, Sackerln für loses Gebäck sowie einen Abfallsack oder -behälter. Damit bleibt der Fairteiler sauber und einladend. 
+Für die Reinigung der Fairteiler eignen sich Papier- und Hygienetücher, Wischtücher, Wasser mit Spülmittel oder Essig, eine Sprühflasche mit Küchen- oder Desinfektionsreiniger, Flächen-Desinfektionsmittel, eine Gebäckzange, ein Handbesen, Sackerln für loses Gebäck sowie ein Abfallsack oder -behälter. Damit bleibt der Fairteiler sauber und einladend.
 
 - Vor jedem Befüllen reinigen!
-- Temperaturkontrolle Kühlschrank (In Liste beim Fairteiler eintragen oder Foto!)
-- Loses Gebäck im Fairteiler verpacken, wenn noch ok
-- Ungenießbare Lebensmittel Fachgerecht entsorgen! Müll trennen!
-- Feuchte Reinigung und Desinfektion innen und Reinigung außen
-- Reinigen Fairteiler-Umgebung
+- Temperaturkontrolle im Kühlschrank (In Liste beim Fairteiler eintragen oder Foto!)
+- Loses Gebäck im Fairteiler verpacken, wenn noch in Ordnung
+- Ungenießbare Lebensmittel fachgerecht entsorgen! Müll trennen!
+- Feuchte Reinigung und Desinfektion innen sowie Reinigung außen
+- Fairteiler-Umgebung reinigen
 
 -----------
 
-Frage: **C** Für Brot muss ich leider verpacken wenn keine Gebäckzange am Fairteiler ist
+Frage: **C** Für Brot muss ich leider verpacken, wenn keine Gebäckzange im Fairteiler ist.
 
 -----------
 
 ### 🌱 Kosten und Geld
 
-Das Retten und Fairteilen der Lebensmittel findet ausnahmslos geldfrei statt. Die Anmeldung auf der foodsharing-Plattform ist kostenlos, nicht kommerziell und ohne Werbung und wird es auch für immer bleiben.
+Das Retten und Fairteilen von Lebensmitteln findet ausnahmslos geldfrei statt. Die Anmeldung auf der foodsharing-Plattform ist kostenlos, nicht kommerziell und ohne Werbung und wird es auch für immer bleiben.
 
-Auch den Botschaftenden und Betriebsverantwortlichen ist es nicht erlaubt Gelder zu beanspruchen. Spendengelder und Ausgaben sind im Forum dokumentiert.
+Botschafter:innen und Betriebsverantwortliche dürfen keine Gelder beanspruchen. Spendengelder und Ausgaben sind im Forum dokumentiert.
 
-Auch weitere arbeiten wie Entwicklung, Beratung durch Anwälte, IT-Support, Kooperation mit Handelspartner:innen, überregionale Bildungsarbeit, die foodsharing Akademie und um alle anderen anfallenden Aufgaben wie Mediation, Presse, Internationalisierung, Übersetzung, Veranstaltungen, das foodsharing Festival, und das Wiki erfolgen ehrenamtlich. Für das Webhosting haben wir seit jahren mit manitu.de (Server) und mailbox.org (E-Mail) zwei Sponsoren, die uns bereits seit Jahren unterstützen. 
+Weitere Arbeiten wie Entwicklung, Beratung durch Anwälte, IT-Support, Kooperation mit Handelspartner:innen, überregionale Bildungsarbeit, die foodsharing Akademie sowie alle anderen anfallenden Aufgaben wie Mediation, Presse, Internationalisierung, Übersetzung, Veranstaltungen, das foodsharing Festival und das Wiki erfolgen ehrenamtlich. Für das Webhosting haben wir seit Jahren mit manitu.de (Server) und mailbox.org (E-Mail) zwei Sponsoren, die uns unterstützen.
 
-Betriebe dürfen allerdings Pfandgeld auf Pfandverpackung verlangen.
+Betriebe dürfen jedoch Pfandgeld auf Pfandverpackungen verlangen.
 
-Für Material oder Dienstleistungen, können, wenn keine geldfreie Lösung gefunden werden kann, Partner:innen (z.B. lokale Sponsoren, Hochschulen, etc.) gebeten werden. Für Flyer können Spenden gesammelt werden.
+Für Material oder Dienstleistungen können, wenn keine geldfreie Lösung gefunden werden kann, Partner:innen (z.B. lokale Sponsoren, Hochschulen usw.) um Unterstützung gebeten werden. Für Flyer können Spenden gesammelt werden.
 
-Für foodsharing-Arbeit sowie Bildungsarbeit können Spenden bestenfalls Sachspenden angenommen werden, z.B. Öl für Kochpartys, ein Lastenfahrrad für Abholungen, Ausstattung für einen Fairteiler, Handschuhe, Putzmittel
-Spendengelder an den Foodsharing Bezirk werden transparent für alle verwaltet.
-Der foodsharing e.V. mit Sitz in Berlin ist ein spendenfinanzierter Verein, der gelegentlich bei Kosten wie Versicherungen und für große foodsharing-Veranstaltungen unterstützt. „Haputsponsoren“ gibt es nicht.
-Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich hier im Wiki lesen.
+Für die foodsharing-Arbeit sowie Bildungsarbeit können idealerweise Sachspenden angenommen werden, z.B. Öl für Kochpartys, ein Lastenfahrrad für Abholungen, Ausstattung für einen Fairteiler, Handschuhe und Putzmittel. Spendengelder an den foodsharing-Bezirk werden transparent für alle verwaltet.
+
+Der foodsharing e.V. mit Sitz in Berlin ist ein spendenfinanzierter Verein, der gelegentlich bei Kosten wie Versicherungen und für große foodsharing-Veranstaltungen unterstützt. „Hauptsponsoren“ gibt es nicht. Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich hier im Wiki nachlesen.
 
 -----------
 
-Frage: **D** Nicht einmal auf Pfandflaschen darf ich Geld verlangen
+Frage: **D** Nicht einmal auf Pfandflaschen darf ich Geld verlangen.
 
 -----------
 
