@@ -419,15 +419,12 @@ Frage C Für Brot muss ich leider verpacken wenn keine Gebäckzange am Fairteile
 
 ### 🌱 Kosten und Geld
 
-```
 Das Retten und Fairteilen der Lebensmittel findet ausnahmslos geldfrei statt. Die Anmeldung auf der foodsharing-Plattform ist kostenlos, nicht kommerziell und ohne Werbung und wird es auch für immer bleiben.
-```
 
- Auch den Botschaftenden und Betriebsverantwortlichen ist es nicht erlaubt Gelder zu beanspruchen. Spendengelder und Ausgaben sind im Forum dokumentiert.
+Auch den Botschaftenden und Betriebsverantwortlichen ist es nicht erlaubt Gelder zu beanspruchen. Spendengelder und Ausgaben sind im Forum dokumentiert.
 
 Auch weitere arbeiten wie Entwicklung, Beratung durch Anwälte, IT-Support, Kooperation mit Handelspartner:innen, überregionale Bildungsarbeit, die foodsharing Akademie und um alle anderen anfallenden Aufgaben wie Mediation, Presse, Internationalisierung, Übersetzung, Veranstaltungen, das foodsharing Festival, und das Wiki erfolgen ehrenamtlich. Für das Webhosting haben wir seit jahren mit manitu.de (Server) und mailbox.org (E-Mail) zwei Sponsoren, die uns bereits seit Jahren unterstützen. 
 
-```
 Betriebe dürfen allerdings Pfandgeld auf Pfandverpackung verlangen.
 
 Für Material oder Dienstleistungen, können, wenn keine geldfreie Lösung gefunden werden kann, Partner:innen (z.B. lokale Sponsoren, Hochschulen, etc.) gebeten werden. Für Flyer können Spenden gesammelt werden.
@@ -437,7 +434,6 @@ Spendengelder an den Foodsharing Bezirk werden transparent für alle verwaltet.
 Der foodsharing e.V. mit Sitz in Berlin ist ein spendenfinanzierter Verein, der gelegentlich bei Kosten wie Versicherungen und für große foodsharing-Veranstaltungen unterstützt. „Haputsponsoren“ gibt es nicht.
 Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich hier im Wiki lesen.
 Frage D Nicht einmal auf Pfandflaschen darf ich Geld verlangen
-```
 
 ## 🌱 foodsharing Bezirk
 
