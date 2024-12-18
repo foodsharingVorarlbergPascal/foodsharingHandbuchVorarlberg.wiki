@@ -1,28 +1,22 @@
 # Foodsharing Vorarlberg Handbuch
 
-Kann noch unvollständig sein, in Bearbeitung
-
 Wir setzen uns für mehr Lebensmittelwertschätzung und gegen  
 Lebensmittelverschwendung ein.
 
-Als Mitglied der Initiative foodsharing.at in Vorarlberg hast du die Möglichkeit bei Kooperierenden Betrieben die Abholung unverkäuflicher Lebensmittel zu übernehmen und holst diese zur festgelegten Zeit ab. Was und wie viel das ist, ist unbekannt. Meistens ist es aber recht viel, kann von geschickten Fahrradfahrern bei Kooperationen in Vorarlberg Autfrei abgeholt werden. Wie du die Lebensmittel verwendest, ist dir überlassen, wenn du sie nicht verkaufst oder eine Tauschware erwartest und dafür sorgst, das sie von Menschen gegessen werden. Wer Mitglied werden will, muss vier Einführungen und ein Quiz bestehen. Dann kannst du selbst entscheiden, wann und wie oft du Abholungen machen möchtest. 
+Als Mitglied der Initiative foodsharing.at in Vorarlberg hast du die Möglichkeit bei Kooperierenden Betrieben die Abholung unverkäuflicher Lebensmittel zu übernehmen und holst diese zur festgelegten Zeit ab. Was und wie viel das ist, ist unbekannt. Meistens ist es aber recht viel, kann von geschickten Fahrradfahrern bei Kooperationen in Vorarlberg Autofrei abgeholt werden. Wie du die Lebensmittel verwendest, ist dir überlassen, wenn du sie nicht verkaufst oder eine Tauschware erwartest und dafür sorgst, das sie von Menschen gegessen werden. Wer Mitglied werden will, muss vier Einführungen und ein Quiz bestehen. Dann kannst du selbst entscheiden, wann und wie oft du Abholungen machen möchtest. 
 
   
 Dieses Handbuch ist eine Einführung und ein Nachschlagewerk für alle Foodsavenden, die in Vorarlberg Abholungen machen bzw. machen wollen. 
 
 Es hilft zur Vorbereitung auf das Quiz, dient als eine Einführung und beinhaltet alle Informationen, die für foodsharing in Vorarlberg wichtig sind.
 
-Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wirst du noch brauchen. Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
-
-----
+Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wirst diese abgeben müssen. Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
 
 Frage: Foodsharing Vorarlberg ist A eine Initiative B eine Organisation
 
 Frage: F Ich muss mich regelmäßig beteiligen.
 
-----
-
-Für unser Ziel Lebensmittel vor der Tonne zu retten, benötigen wir Kooperationspartner, denen wir eine gute Zusammenarbeit gewährleisten. Das schaffen wir mit den von foodsharing ausgearbeiteten Regeln, die im Wiki beschrieben und hier im Handbuch zusammengefasst sind. Das Wiki ist sehr ausführlich, wodurch die Gefahr besteht, dass wesentliche Inhalte überflogen werden.
+Für unser Ziel Lebensmittel vor der Tonne zu retten, benötigen wir Kooperationspartner, denen wir eine gute Zusammenarbeit gewährleisten. Das schaffen wir mit den von foodsharing ausgearbeiteten Regeln, die im Wiki beschrieben und hier im Handbuch zusammengefasst sind. Das Wiki ist sehr ausführlich, wodurch die Gefahr besteht, dass wesentliche Inhalte überflogen werden. In Vorarlberg halten wir uns an die Reglen in diesem Handbuch beschrieben. Bei Differenzen im Vergleich zum Wiki gelten die dort festgelegten Regeln.
 
 In den Titeln ist markiert, von wem das Kapitel unbedingt verstanden werden muss.
 
@@ -31,6 +25,8 @@ In den Titeln ist markiert, von wem das Kapitel unbedingt verstanden werden muss
 🛒 Für alle die als Betriebsverantwortliche Kooperationen aufbauen oder pflegen wollen
 
 🗣️ Personen die Botschafter:in werden wollen
+
+📖 Über dieses Handbuch, Arbeitsweise der Autoren
 
 Änderungsvorschläge, Korrekturen und Kritik zu dem Handbuch an handbuch.vorarlberg@foodsharing.network senden.
 
@@ -96,7 +92,7 @@ Bei Fragen wird Hilfe unter folgenden Adressen geboten:
 
 [servus.dornbirn@foodsharing.network](mailto:servus.dornbirn@foodsharing.network)
 
-[servus.feldkirch@foodsharingnetwork](mailto:servus.feldkirch@foodsharing.network)
+[servus.feldkirch@foodsharing.network](mailto:servus.feldkirch@foodsharing.network)
 
 # 🌱 Rechtsvereinbarung Foodsavende, Eigenerklärung - Verhaltenskodex und Sorgfaltspflichten (gekürzte Variante)
 
@@ -197,7 +193,7 @@ Bakterien vermehren sich durch Zellteilung rasant. Auf zu kühlende Produkten, w
 
 ### 🌱 Basis Schulung
 
-In Österreich musst du mindestens jährlich bei der Online Hygiene Schulung teilnehmen. Um dich, andere und Kooperationen zu schützen. [Termine siehst du auf deinem Dashboard oder im Bezirk Österreich](https://github.com/region%3Fbid=63&sub=events). Besonderheiten zu Betrieben findest du in den Betriebsteams. Der Inhalt der Schulung ist in diesem Kapitel zusammen gefasst.
+In Österreich musst du mindestens jährlich bei der Online Hygiene Schulung teilnehmen. Um dich, andere und Kooperationen zu schützen. [Termine siehst du auf deinem Dashboard oder im Bezirk Österreich](https://github.com/region%3Fbid=63&sub=events). Besonderheiten zu Betrieben findest du in den Betriebsteams. Der Inhalt der Schulung ist in diesem Kapitel zusammen gefasst. Die ausführliche Hygieneschulung, die mit dem Quiz auf der Plattform bestätigt werden muss ist auch gültig. Zu diesem Quiz findest du auf der Profilseite links.
 
 Frage: R bis ich die Schulung für Abholungen brauche habe ich eine Übergangsfrist.
 
@@ -218,12 +214,17 @@ Bei korrektem Umgang können VD-Lebensmittel am selben Tag noch genießbar sein.
 Frage: T Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich darauf hinweise.
 
 ### 🌱 Sensible Lebensmittel
-🥩 rohes Fleisch  
-🐟 roher Fisch   
-🥚 rohe Eier  
+
+🥩 rohes Fleisch
+
+🐟 roher Fisch 
+
+🥚 rohe Eier
+
 🐚 rohe Meeresfrüchte
 
 ### 🌱 Empfindliche Lebensmittel
+
 🥗 Feinkost, fertige Salate  
 🍰 Creme- und Frucht-Backwaren  
 🥛 Milchprodukte  
@@ -264,6 +265,8 @@ Trage saubere Kleidung und binde deine Haare zusammen. Verwende saubere Transpor
 
 Beim Umgang mit offenen Lebensmitteln, wie Backwaren und bei Buffetabholungen müssen 30 Sekunden gründlich die Hände gewaschen werden. Sonst, sind saubere Einweghandschuhe unmittelbar vor dem Umgang mit den Lebensmitteln anzuziehen (nicht lose aus der Hosentasche).
 
+Frage: W Dreckige Hände sind schon ein Problem auch wenn die Lebensmittel manchmal dreckiger sind
+
 ### 🌱 Bei Krankheit kein Umgang mit offenen Lebensmitteln
 
 Der Umgang mit Lebensmitteln ist zu unterlassen bei Krankheiten wie z.B.:
@@ -275,6 +278,8 @@ Der Umgang mit Lebensmitteln ist zu unterlassen bei Krankheiten wie z.B.:
 - bei ansteckenden Krankheiten, v.a. Cholera, Typhus, Paratyphus, Hepatitis, Salmonellose
 - Bei Fieber über 38,5 °C
 
+Frage: X wenn ich Durchfall habe und keine:r die Abholung übernimmt führe ich diese durch, da ich dafür verantwortlich bin.
+
 ## 🌱 Außerdem
 
 Foodsharing betrachtet eine drastische Reduzierung der Lebensmittelverschwendung als eine ethische, ökologische und klimapolitische Pflicht.
@@ -283,58 +288,63 @@ Daher gilt auch die Bitte, dass alle in verschiedenen den Betrieben Lebensmittel
 
 Überschüssige Lebensmittel können über die Offenen Kühlschränke verschenkt werden.
 
-Auch den Botschaftenden und Betriebsverantwortlichen ist es nicht erlaubt Gelder zu beanspruchen. Spendengelder und Ausgaben sind im Forum dokumentiert.
-
-Der Zugang zur foodsharing-Plattform ist und bleibt kostenlos. 
-
 Foodsharing verteilt Lebensmittel an alle Menschen.
 
 Um weitere Kürzel und ihre Bedeutungen zu erfahren siehe [Glossar – foodsharing Wiki](https://wiki.foodsharing.de/Glossar) 
 
-# 🌱 Nach dem Quiz
+## 🌱 Weitere Schritte, Weg zum foodsharing-Ausweis
 
-Du wirst auf der Webseite gefragt in welchem Bezirk du Lebensmittel retten willst. Wähle dazu einen oder mehrere Bezirke in Vorarlberg, die für dich in Frage kommen.
+Nach dem erfolgreich bestandenem Quiz wirst du gefragt in welchem Bezirk du zuhause bist. Trete anschließend gern auch mehrere Bezirke in Vorarlberg, die für dich in Frage kommen bei.
 
-## 🌱 Neu Im Bezirk
+Dann wirst du persönlich begrüßt, sende dieser Person die Buchstaben zu den richtigen Fragen / Aussagen aus diesem Handbuch.
+
+Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 [Einführungsabholungen (EA)](https://wiki.foodsharing.de/Einf%C3%BChrungsabholungen).
+
+- Frage eine:n aus dem Begrüßungsteam per Nachricht nach den Terminen. Nenne bei der Frage, an welchen Orten / Zeiten du am besten mit zur EA kannst, z.B. Bregenz, Haselstauden (am Morgen)
+- In Vorarlberg machen wir 2 klassische Abholungen bei 2 verschiedenen Betrieben, bei dem wir Lebensmittel retten (du bekommst die Hälfte). Dafür benötigst du maximal 5 Taschen oder Kisten für den Transport. Eine Abholung dauert ca. 15 Minuten.
+- Einer der Einführungen ist die Hygieneschulung. Mehr dazu siehe oben.
+- Wenn du alle 4 Einführungen gemacht hast kannst du deinen Ausweis unter "Profil-Einstellungen" -> "Ausweis" (links), [oder direkt hier](https://github.com/%3Fpage=settings&sub=passport) als PDF herunter laden um ihn auf dem Handy vorzuzeigen. Möchtest du diesen als Karte kontaktiere bitte eine:n BOT
+- Bitte mach deine Einführungen in den nächsten 6 Monaten, sie verfallen danach. Dann muss du bei eine Person des Begrüßungsteams um Wiederaufnahme des Einführungsprozesses bitten.
+
+Frage: Y Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen
+
+Frage: Z Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
+
+## 🌱 Nach den Einführungen
 
 Wenn du einen Ausweis hast und an einer der online “Hygieneschulung Österreich” in weniger als 365 Tagen Teil genommen hast:
 
 - Stelle Anfragen in den Betrieben und Bezirken, in denen du gerne helfen möchtest. Der Status (Farbe) des Betriebs oder in welchem Land/Bezirk sich der Betrieb befindet, spielt für die Anfrage keine Rolle.
-- Du kannst dich selbstständig in Termine eintragen und die Abholung durchführen. 
-
-## 🌱 Weitere Schritte, Weg zum foodsharing-Ausweis
-
-Nach dem erfolgreich bestandenem Quiz wirst du persönlich begrüßt, sende dieser Person die Buchstaben zu den richtigen Fragen / Aussagen aus diesem Handbuch. Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 [Einführungsabholungen (EA)](https://wiki.foodsharing.de/Einf%C3%BChrungsabholungen).
-
-- Frage eine:n aus dem Begrüßungsteam per Nachricht nach den Terminen. Nenne bei der Frage, an welchen Orten / Zeiten du am besten mit zur EA kannst, z.B. Bregenz, Haselstauden (am Morgen)
-- In Vorarlberg machen wir 2 klassische Abholungen bei 2 verschiedenen Betrieben, bei dem wir Lebensmittel retten (du bekommst die Hälfte). Dafür benötigst du maximal 5 Taschen oder Kisten für den Transport. Wenn du magst, kannst du auch Handschuhe oder Tücher für die Hände mitbringen. Eine Abholung dauert ca. 15 Minuten.
-- Einer der Einführungen ist die Hygieneschulung. Mehr dazu siehe oben.
-- Wenn du alle 4 Einführungen gemacht hast kannst du deinen Ausweis unter "Profil-Einstellungen" -> "Ausweis" (links), [oder direkt hier](https://github.com/%3Fpage=settings&sub=passport) als PDF herunter laden um ihn auf dem Handy vorzuzeigen. Möchtest du diesen als Karte kontaktiere bitte eine:n BOT
-- Dann kannst du dich in die Betriebe und Abholtermine eintragen, wie oben beschrieben.
-- Bitte mach deine Einführungen in den nächsten 6 Monaten, sie verfallen danach. Dann muss du bei eine Person des Begrüßungsteams um Wiederaufnahme des Einführungsprozesses bitten.
-
-Frage: W Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen
+- Du kannst dich selbstständig in Termine eintragen und die Abholung durchführen.
 
 # 🌱Kleiner Webseiten-Guide
 
-- Auf der Webseite kannst du dich umschauen und vertraut machen. Besonders interessant sind die obersten Leisten. Hier findest du alles: die [Karte](https://github.com/karte) mit den Betrieben und offenen Kühlschränken, den Link zum [Wiki](https://wiki.foodsharing.de/) (unter "Hilfe nötig?" oder im Menü am Handy), die Team- und persönlichen [Nachrichten](https://github.com/%3Fpage=msg) und vieles mehr. 
+- Die Plattform zeigt nur, was für die jeweilige Person relevant ist.
+- In der Obersten Leiste findest du alles: die [Karte](https://github.com/karte) mit den Betrieben und offenen Kühlschränken, den Link zum [Wiki](https://wiki.foodsharing.de/) (unter "Hilfe nötig?" oder im Menü am Handy), die Team- und persönlichen [Nachrichten](https://github.com/%3Fpage=msg), Neue relevante Informationen (Glocke mit Anzahl der neuen Informationen) und vieles mehr. 
 - Mit einem Klick auf das Logo links oben gelangst du zum [Dashboard](https://github.com/%3Fpage=dashboard). Dort siehst du alle aktuellen, persönlichen Informationen, wie Abholtermine, Termine zu Treffen und Hygieneschulungen und die neuesten Pinnwand- und Forenbeiträge.
-- Vergiss nicht, auf deine E-Mails zu achten, Chatnachrichten werden dir üblicherweise per mail weitergeleitet. Schau auch auf regelmäßig auf die Webseite, ob neue Betriebe hinzugekommen sind. Wenn du magst, kannst du für schnellere Kommunikation die Android App vom [PlayStore](https://play.google.com/store/search?q=foodsharing&c=apps) oder [F-Droid](https://f-droid.org/packages/de.foodsharing.app/) verwenden. Die App bietet allerdings nur die Möglichkeit zur Kommunikation, eine Übersicht über Essenskörbe und Abgabestellen sowie eine Liste deiner Termine.
-- Manche Handy-Browser unterstützen Push-Benachrichtigungen. Die findest du in den Profileinstellungen, wenn sie dein Browser unterstützt. So bekommst du alle Nachrichten sofort mit. Das ist Sinnvoll, falls du für jemanden spontan einspringen kannst.
-- In den Betriebsteams werden die Kooperationen mit betrieben geregelt. Dort steht geschrieben, wie die Abholung abläuft und alle Informationen, die du zu dieser Kooperation wissen musst 
-- Du trägst dich in einen Termin ein, indem du auf des Fragezeichen klickst. Anschließend blockiert dein Profilbild den Termin und du bist verantwortlich für die Abholung. Erst wird in deinem Profilbild ein roter Kreis gezeigt, dann grün, wenn dich ein BV bestätigt hat, das geschieht in der Regel immer. Falls nicht musst du die Abholung trotzdem durchführen.
+- Achte auf deine E-Mails, Chatnachrichten werden dir üblicherweise per mail weitergeleitet. Schau regelmäßig auf die Webseite, neue Betriebe werden dir nur per Glocke angezeigt. Wenn du magst, kannst du für schnellere Kommunikation die Android App vom [PlayStore](https://play.google.com/store/search?q=foodsharing&c=apps) oder [F-Droid](https://f-droid.org/packages/de.foodsharing.app/) verwenden. Die App bietet allerdings nur die Möglichkeit zur Kommunikation, eine Übersicht über Essenskörbe und Abgabestellen sowie eine Liste deiner Termine.
+- Einige Handy-Browser unterstützen Push-Benachrichtigungen, die du in den Profileinstellungen aktivieren kannst. So erhältst du Nachrichten sofort und kannst spontan einspringen.
+- Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten. Beispielsweise die AG zu diesem Handbuch bearbeitet dieses. Dort wird zentral ein Forum verwendet.
+- Essenskörbe sind Online Kleinanzeiger, über die man Lebensmittel verschenken kann. Fotografiere beschreiben fertig.
+- Abstimmungen / Umfragen können von der Abstimmungs-AG erstellt werden und alle Teil nehmen.
+- Termine können von den BOTs erstellt werden, bei dem alle eine Zu-oder Absage machen können
+- Für AGs und Bezirke gibt es die Möglichkeit Videokonferenzen zu organisieren (manchmal auch BBB oder Big Blue Button genannt)
+- Wir treffen uns etwa alle 2 Monate persönlich, um uns auszutauschen. Die Protokolle zu diesen Treffen findest du im [Vorarlberg Forum](https://github.com/region%3Fbid=134&sub=forum).
+- Auf der Plattform können Foodsavende eine digitale Vertrauensbanane an andere vergeben. Sie symbolisiert Verlässlichkeit, Pünktlichkeit, Vertrauenswürdigkeit und angemessenes Verhalten. Wer mit mehreren ausgezeichnet wurde hat mehr Möglichkeiten in ein Betriebsteam oder eine AG aufgenommen zu werden. Da sie nicht ohne weiteres gelöscht werden kann, muss sie gut durchdacht sein.
+
+## 🌱 Betriebsteam und Abholungen
+
+- In den Betriebsteams werden die Kooperationen mit betrieben geregelt. Dort steht geschrieben, wie die Abholung abläuft und was du zur Kooperation wissen musst.
+- In dem du auf eines der Fragezeichen klickst kannst du die Abholung übernehmen. Erst wird der Termin rot, nach einer Bestätigung durch einen BV, grün markiert. Trotzdem bist du für den Termin verantwortlich, außer er wird abgelehnt. 
 - Für alle Betrieben in denen die Personen oft Lebensmittel retten wollen eine Fairnesregel eingestellt und beschrieben. Beispiel:  
   Dies ist ein Rosinenbetrieb. Zusätzlich zu den Betriebsregeln gilt folgende betriebsübergreifende Fairnessregel für Abholungen:  
   Innerhalb von jeweils 14 Tagen vor und nach der gewünschten Abholung dürfen insgesamt nicht mehr als 2 Abholungen bei Rosinenbetrieben eingetragen sein. Pro Tag darf höchstens insgesamt 1-mal bei Rosinenbetrieben abgeholt werden. 48 Stunden vor der Abholung bleibt diese Regel unberücksichtigt.
-- Musst du einen Termin absagen klickst du auf dein Profilbild beim Termin den du absagen musst um dich auszutragen. Wähle anschließend "Team Kontaktieren" wenn du niemand persönlich den Termin übergeben hast.
-- Mit dem Teamchat erreichst du alle Personen, die bei diesem Betrieb abholen.
-- In der Mitgliederliste siehst du auch die Telefonnummern
+- Musst du einen Termin absagen klickst du auf dein Profilbild beim entsprechenden Termin. Wähle anschließend "Team Kontaktieren" wenn du niemand persönlich den Termin übergeben hast.
+- Mit dem Teamchat erreichst du alle Personen, die bei diesem Betrieb abholen (wollen).
+- In der Mitgliederliste siehst du auch die Telefonnummern, die du im Notfall nutzen sollst, wenn du Ersatz suchen musst.
 - Auf deinem eigenen Profil werden dir mögliche Abholtermine aller deiner Betriebe angezeigt: dein Profil -> Abholungen -> Abholoptionen
-- Arbeitsgruppen (AG) sind Gruppen von Personen, die ein bestimmtes Thema rund um foodsharing bearbeiten. Dort wird zentral ein Forum verwendet. Beispiel "Spar BVs", in dieser Gruppe tauschen sich alle BVs zu verschiedenen Themen rund um die Spar Supermarktkette aus.
-- Essenskörbe sind Online Anzeigen, wie Ländleanzeiger, über die man Lebensmittel verschenken kann. Fotografiere und beschreibe die Lebensmittel und stell sie online.
-- Desweiteren, können über die Webseite Abstimmungen vorgenommen, zu Terminen eingeladen und über Bezirke und Gruppen Videokonferenzen abgehalten werden.
-- Wir treffen uns etwa alle 2 Monate persönlich, um uns auszutauschen. Die Protokolle zu diesen Treffen findest du im [Vorarlberg Forum](https://github.com/region%3Fbid=134&sub=forum).
-- Auf der Plattform können Foodsavende eine digitale Vertrauensbanane an andere vergeben. Sie symbolisiert Verlässlichkeit, Pünktlichkeit, Vertrauenswürdigkeit und angemessenes Verhalten. Wer mit mehreren ausgezeichnet wurde hat mehr Möglichkeiten in ein Betriebsteam oder eine AG aufgenommen zu werden. Da sie nicht ohne weiteres gelöscht werden kann, muss sie gut durchdacht sein.
+
+Frage: B bei betrieben ohne Fairnessregel darf ich so viele Termine für mich reservieren wie ich kann
 
 ### 🌱 Kooperationen
 
@@ -350,35 +360,20 @@ Kooperationen werden von BVs organisiert. Wir überzeugen Sie unverkäufliche Le
 
 Willst du Betriebe ansprechen brauchst du bereits den fs Ausweis und musst das BV-Quiz bestanden haben. Alles weitere machst du gemeinsam mit einer erfahrenen Person
 
-### 🌱 Abholungen
-
-Bei Abholungen
-
-- Bleiben Helfer ohne fs Ausweis außerhalb des Betriebs
-- Musst du pünktlich sein, das heißt heißt auch nicht zu früh, außer eine Zeitspanne ist angegeben.
-- Dürfen keine Kommentare gemacht werden weder positive noch negative.
-
-
-- Wir erfüllen einen Standard der gelingt da wir uns an Regeln halten, die im [Wiki](https://wiki.foodsharing.de/Hauptseite) beschrieben und hier im Handbuch zusammengefasst sind.
+Es ist sehr willkommen, wenn foodsharing bekannter wird. Helfe uns dabei, indem du deinen Freunden von der Initiative erzählst. Denn mehr Helfer heißt mehr Kooperationen heißt mehr Lebensmittelrettung.
 
 ### 🌱 Weitere Informationen
 
-- Den aktuellen Status der Vorarlberger Bezirke findest du in unseren Status Treads: [Feldkirch](https://github.com/%3Fpage=bezirk&bid=4455&sub=forum&tid=188674), [Dornbirn](https://github.com/%3Fpage=bezirk&bid=811&sub=forum&tid=188667), [Bregenz](https://github.com/region%3Fbid=4454&sub=forum&tid=188680), [Bludenz](https://github.com/region%3Fbid=4456&sub=forum&tid=195215), [Bregenzerwald](https://github.com/region%3Fbid=1492&sub=forum&tid=249970).
+- Den aktuellen Status der Vorarlberger Bezirke findest du in den Status Treads der Bezirks Foren.
 - Wir haben keine weiteren Internet-Auftritte! Facebook-Seiten oder andere Social-Media-Seiten mit ähnlichen Namen haben zwar ähnliche Ziele, sind aber nicht dieselben Initiativen.
-
-### 🌱 Foodsavende = Kooperationen = Lebensmittel retten
-
-In allen Bezirken von Vorarlberg suchen wir Mitstreiter in den Rollen:
-
-- Foodsavende Es ist sehr willkommen, wenn foodsharing bekannter wird. Helfe uns dabei, indem du deinen Freunden von der Initiative erzählst.
 
 ### 🌱 Fairteilung, Fairteiler, Offene Kühlschränke und Abgabestellen
 
-Fairteilung bedeutet, dass etwas bedingungslos und gerecht an andere verteilt wird. Verteilt werden kann an Freunde, Nachbarn, Bekannte, usw., oder online bei foodsharing.at als Essenskorb. Auch zur Verteilung in Flüchtlingslager, Obdachlosenhilfe, Sportvereinen, uvm. können die Lebensmittel genutzt werden. 
+Fairteilung bedeutet, dass etwas bedingungslos und gerecht an andere verteilt wird. Verteilt werden kann an Freunde, Nachbarn, Bekannte, online über foodsharing.at als Essenskorb, in Flüchtlingslager, Obdachlosenhilfen, Sportvereinen, uvm.
 
 Ein Fairteiler ist ein Ort, an den alle Menschen kostenlos genießbare Lebensmittel bringen und nehmen dürfen. Er besteht bestenfalls aus einem Kühlschrank, Regalen und/oder Schränken, die von Tieren geschützt sind.
 
-In Vorarlberg gibt es keine Fairteiler, jedoch die Offenen Kühlschränke, die das gleiche Prinzip verfolgen und genauso genutzt werden können. Diese werden allerdings nicht von foodsharing betreut.
+In Vorarlberg gibt es die Offenen Kühlschränke, die das gleiche Prinzip verfolgen und genauso genutzt werden können. Diese werden allerdings nicht von foodsharing betreut.
 
 Spendenboxen und Videoüberwachung ist in den Fairteilern nicht gestattet.
 
@@ -400,30 +395,39 @@ Diese Lebensmittel dürfen nicht in den Fairteiler oder in Offene Kühlschränke
 - Tierfutter
 - Pflanzen/Blumen nur abseits
 
-Außerdem sollen Backwaren und frische Lebensmittel voneinander getrennt, erde behaftete Lebensmittel ganz unten, frisch zubereitete Speisen gut abgedeckt, selbst gemachtes mit einer vollständigen Zutatenliste gekennzeichnet und keine Lebensmittel in Müllsäcken gelagert sein.
+In Fairteilern und Offenen Kühlschränken:
 
-Wenn keine Zange für Gebäck vorhanden muss Gebäck abgepackt werden z.B. 10 – 20 Stück je Beutel.
-
-Großgebinde wenn möglich portioniert abgeben.
-
-   Nur als Lebensmittelecht gekenzeichnete Verpackung verwenden
-
-Zubereitete Speisen mit Inhalt, Datum und Allergene beschriften.
+- Trenne Backwaren und frische Lebensmittel
+- Packe Gebäck ab z.B. 10 – 20 Stück je Beutel
+- Plaziere erde behaftete Lebensmittel ganz unten
+- decke frisch zubereitete Speisen gut ab
+- kennzeichne selbst gemachtes mit einer vollständigen Zutatenliste und Allergenen
+- lagere keine Lebensmittel in Müllsäcken
+- Portioniere Großgebinde wenn möglich
+- Verwende nur Lebensmittelecht gekenzeichnete Verpackung
 
 Für das reinigen der  Fairteiler eignen sich Papier- und Hygienetücher, Wischtücher, Wasser mit Spülmittel oder Essig, eine Sprühflasche mit Küchen- oder Desinfektionsreiniger, Flächen-Desinfektionsmittel, eine Gebäckzange, einen Handbesen, Sackerln für loses Gebäck sowie einen Abfallsack oder -behälter. Damit bleibt der Fairteiler sauber und einladend. 
 
 - Vor jedem Befüllen reinigen!
 - Temperaturkontrolle Kühlschrank (In Liste beim Fairteiler eintragen oder Foto!)
 - Loses Gebäck im Fairteiler verpacken, wenn noch ok
-- Ungenießbare Lebensmittel entnehmen und fachgerecht entsorgen (Mülltrennung!)
+- Ungenießbare Lebensmittel Fachgerecht entsorgen! Müll trennen!
 - Feuchte Reinigung und Desinfektion innen und Reinigung außen
 - Reinigen Fairteiler-Umgebung
+
+Frage C Für Brot muss ich leider verpacken wenn keine Gebäckzange am Fairteiler ist
 
 ### 🌱 Kosten und Geld
 
 ```
 Das Retten und Fairteilen der Lebensmittel findet ausnahmslos geldfrei statt. Die Anmeldung auf der foodsharing-Plattform ist kostenlos, nicht kommerziell und ohne Werbung und wird es auch für immer bleiben.
+```
+
+ Auch den Botschaftenden und Betriebsverantwortlichen ist es nicht erlaubt Gelder zu beanspruchen. Spendengelder und Ausgaben sind im Forum dokumentiert.
+
 Auch weitere arbeiten wie Entwicklung, Beratung durch Anwälte, IT-Support, Kooperation mit Handelspartner:innen, überregionale Bildungsarbeit, die foodsharing Akademie und um alle anderen anfallenden Aufgaben wie Mediation, Presse, Internationalisierung, Übersetzung, Veranstaltungen, das foodsharing Festival, und das Wiki erfolgen ehrenamtlich. Für das Webhosting haben wir seit jahren mit manitu.de (Server) und mailbox.org (E-Mail) zwei Sponsoren, die uns bereits seit Jahren unterstützen. 
+
+```
 Betriebe dürfen allerdings Pfandgeld auf Pfandverpackung verlangen.
 
 Für Material oder Dienstleistungen, können, wenn keine geldfreie Lösung gefunden werden kann, Partner:innen (z.B. lokale Sponsoren, Hochschulen, etc.) gebeten werden. Für Flyer können Spenden gesammelt werden.
@@ -432,6 +436,7 @@ Für foodsharing-Arbeit sowie Bildungsarbeit können Spenden bestenfalls Sachspe
 Spendengelder an den Foodsharing Bezirk werden transparent für alle verwaltet.
 Der foodsharing e.V. mit Sitz in Berlin ist ein spendenfinanzierter Verein, der gelegentlich bei Kosten wie Versicherungen und für große foodsharing-Veranstaltungen unterstützt. „Haputsponsoren“ gibt es nicht.
 Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich hier im Wiki lesen.
+Frage D Nicht einmal auf Pfandflaschen darf ich Geld verlangen
 ```
 
 ## 🌱 foodsharing Bezirk
@@ -612,3 +617,13 @@ BOTs verteilen Verantwortung und Aufgaben an weitere Mitglieder mittels Arbeitsg
 BOTs repräsentieren foodsharing in ihren Bezirken nach außen. Dafür steht ihnen eine foodsharing-Emailadresse des Bezirks z.B. feldkirch@foodsharing.network bereit.
 
 BOTs achten darauf, dass die Website als Kommunikationsplattform genutzt wird.
+
+# 📖 Handbuch
+
+Änderungswünsche in diesem Handbuch sind an [handbuch.vorarlberg@foodsharing.network](mailto:handbuch.vorarlberg@foodsharing.network), an die AG Handbuch im Bezirk Vorarlberg oder ein Mitglied der AG zu senden.
+
+Für eine Änderung reicht ein einfache vorher nachher Gegenüberstellung.
+
+Intern wird zum Änderungswunsch ein Thread zur Diskussion im Forum erstellt. Spätestens 21 Tage dem Eingang wird eine mindestens 7 Tage aktive Abstimmung in der AG vorgenommen ob und wie die Änderung angenommen und durchgeführt wird.
+
+In der AG darf sich jede:r Foodsaver:in bewerben.
