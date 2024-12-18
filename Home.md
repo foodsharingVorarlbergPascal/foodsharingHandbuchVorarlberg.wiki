@@ -664,10 +664,14 @@ BOTs achten darauf, dass die Website als Kommunikationsplattform genutzt wird.
 
 # 📖 Handbuch
 
-Änderungswünsche in diesem Handbuch sind an [handbuch.vorarlberg@foodsharing.network](mailto:handbuch.vorarlberg@foodsharing.network), an die AG Handbuch im Bezirk Vorarlberg oder ein Mitglied der AG zu senden.
+Änderungswünsche in diesem Handbuch sind an [handbuch.vorarlberg@foodsharing.network](mailto:handbuch.vorarlberg@foodsharing.network), an die AG Handbuch im [Bezirk Vorarlberg](https://beta.foodsharing.at/groups?p=134) oder an ein Mitglied der AG zu senden.
 
-Für eine Änderung reicht ein einfache vorher nachher Gegenüberstellung.
+Für eine Änderung reicht eine einfache vorher-nachher-Gegenüberstellung.
 
-Intern wird zum Änderungswunsch ein Thread zur Diskussion im Forum erstellt. Spätestens 21 Tage dem Eingang wird eine mindestens 7 Tage aktive Abstimmung in der AG vorgenommen ob und wie die Änderung angenommen und durchgeführt wird.
+Intern wird zum Änderungswunsch ein Thread zur Diskussion im Forum erstellt. Spätestens 21 Tage nach Eingang wird eine mindestens 7 Tage aktive Abstimmung in der AG durchgeführt, ob und wie die Änderung angenommen und umgesetzt wird. Anschließend wird sie umgesetzt.
 
 In der AG darf sich jede:r Foodsaver:in bewerben.
+
+Die Versionshistorie ist auf [Github](https://github.com/foodsharingVorarlbergPascal/foodsharingHandbuchVorarlberg/wiki) einsehbar.
+
+Eine Kopie als Printversion ist in der [Foodsharing Cloud](https://cloud.foodsharing.at/s/E8TS5cwJM2qGF7J) zu finden.
