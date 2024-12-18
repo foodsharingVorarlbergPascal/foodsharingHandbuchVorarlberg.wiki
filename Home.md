@@ -12,9 +12,13 @@ Es hilft zur Vorbereitung auf das Quiz, dient als eine Einführung und beinhalte
 
 Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese wirst diese abgeben müssen. Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
 
+-----------
+
 Frage: Foodsharing Vorarlberg ist A eine Initiative B eine Organisation
 
 Frage: F Ich muss mich regelmäßig beteiligen.
+
+-----------
 
 Für unser Ziel Lebensmittel vor der Tonne zu retten, benötigen wir Kooperationspartner, denen wir eine gute Zusammenarbeit gewährleisten. Das schaffen wir mit den von foodsharing ausgearbeiteten Regeln, die im Wiki beschrieben und hier im Handbuch zusammengefasst sind. Das Wiki ist sehr ausführlich, wodurch die Gefahr besteht, dass wesentliche Inhalte überflogen werden. In Vorarlberg halten wir uns an die Reglen in diesem Handbuch beschrieben. Bei Differenzen im Vergleich zum Wiki gelten die dort festgelegten Regeln.
 
@@ -28,7 +32,7 @@ In den Titeln ist markiert, von wem das Kapitel unbedingt verstanden werden muss
 
 📖 Über dieses Handbuch, Arbeitsweise der Autoren
 
-Änderungsvorschläge, Korrekturen und Kritik zu dem Handbuch an handbuch.vorarlberg@foodsharing.network senden.
+Änderungsvorschläge, Korrekturen Lob und Kritik zu dem Handbuch an handbuch.vorarlberg@foodsharing.network senden.
 
 # 🌱 Rollen der Mitglieder bei foodsharing
 
@@ -36,7 +40,11 @@ In den Titeln ist markiert, von wem das Kapitel unbedingt verstanden werden muss
 
 Ein:e Foodsharer:in ist ein registriertes Mitglied von [foodsharing](https://foodsharing.at/), kann aber nur Essenskörbe (Kleinanzeige für kostenlose Lebensmittel) auf der Plattform anbieten oder abholen. Die Nächste Stufe ist die Rolle Foodsaver:in
 
+-----------
+
 Frage: Foodsharende dürfen bei Betrieben Lebensmittel abholen C ja  D nein
+
+-----------
 
 ## 🌱 Foodsaver:in
 
@@ -48,7 +56,11 @@ Frage: Foodsharende dürfen bei Betrieben Lebensmittel abholen C ja  D nein
 - Sind Mitglied eines foodsharing Stammbezirks in welchem sie per Nachricht vom Begrüßungsteam aufgenommen wurden
 - Haben die Möglichkeit sich in Abholtermine einzutragen
 
+-----------
+
 Frage: Foodsavende E haben weitere Einführungen bekommen, F können sich selbständig   in Abholtermine eintragen, G können Betriebe zur Kooperation bitten
+
+-----------
 
 ## 🌱 Betriebsverantwortliche (BV)
 
@@ -56,13 +68,21 @@ Betriebsverantwortliche haben ein weiteres Quiz bestanden.
 
 Sie sind für die Pflege der Kooperation mit einem Betrieb zuständig, Ansprech-Personen für den Betrieb und alle Foodsavenden im zugehörigen Betriebsteam.
 
+-----------
+
 Frage: H Foodsavende sind automatisch Betriebsverantwortliche
+
+-----------
 
 ## 🌱 Botschafter (BOT)
 
 BOTs leiten und repräsentieren foodsharing in einem oder mehreren Bezirken, sie koordinieren BVs und Mitglieder und sorgen für regelmäßige Treffen. BOTs schalten die Plattform für Foodsavende, die alle Einführungen bestanden haben frei, generieren den foodsharing Ausweis und verifizieren die korrekte Namensangabe.
 
+-----------
+
 Frage: I Bei Fragen, die den Bezirk betreffen, wende ich mich an den / die BOT
+
+-----------
 
 ## 🌱 Begrüßungsteam
 
@@ -118,7 +138,11 @@ Desweiteren verpflichte ich mich, den Ort, an dem die Ware entgegengenommen bzw.
 
 Ich bestätige, die Verhaltensregeln einzuhalten. Verstöße andere Foodsavenden melde ich einem / einer Betriebsverantwortlichem:n oder Botschafter:in. 
 
+-----------
+
 Frage: J mit der Bestätigung der Rechtsvereinbarung für Foodsavende, darf ich keine Kooperationen aufbauen
+
+-----------
 
 ## 🌱 Verhaltensregeln
 
@@ -129,7 +153,11 @@ Die [Verhaltensregeln](https://wiki.foodsharing.de/Verhaltensregeln) sind im Wik
 
 - Informationen zu den internen Abläufen bei foodsharing (z.B. persönliche Daten anderer Foodsavenden, Details zu Kooperationen, Abholzeiten) dürfen nur innerhalb von foodsharing und nur an die Foodsavende kommuniziert werden, die sie für die Arbeit bei foodsharing benötigen.
 
+-----------
+
 Frage: K Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren lassen
+
+-----------
 
 ### 🌱 Verhalten bei Abholungen
 
@@ -155,6 +183,8 @@ Frage: K Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigieren la
 - Mitteilungen von Beschäftigten eines Betriebs an die Abholenden müssen direkt an mindestens eine:n BV oder auf die Pinnwand für alle geschrieben werden.
 - Alle Regelungen für einen Betrieb werden stets von den BV mit dem Betrieb vereinbart und auf der Pinnwand der Betriebsseite festgelegt.
 
+-----------
+
 Frage: K Freunde ohne Foodsharing Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen
 
 Frage: L Befinden sich 2 Abholtermine nebeneinander müssen die 2 eingetragenen Personen zeitgleich in den Betrieb
@@ -164,6 +194,8 @@ Frage: M Der Betrieb sieht am foodsharingausweis, dass ich die Verantwortung fü
 Frage: N Wenn ich mich für eine Abholung eintrage muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss dann aber für Ersatz sorgen.
 
 Frage: O Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
+
+-----------
 
 ### 🌱 Als Foodsaver:in erkläre ich,
 
@@ -181,9 +213,13 @@ Als Foodsaver:in habe ich die volle Verantwortung für die Lebensmittel, die ich
 
 Ich verzichte gegenüber dem [foodsharing e.V.](https://wiki.foodsharing.de/Foodsharing_e.V._und_dessen_Vorstand), den Betreibenden der foodsharing Plattform sowie gegenüber den jeweiligen Lebensmittelspendenden auf die Geltendmachung jeglichen Schadenersatzes, auch deren Lieferant:innen gegenüber.
 
+-----------
+
 Frage: P Ich allein trage die Verantwortung über die geretteten Lebensmittel
 
 Frage: Q Fehlverhalten kann Kooperationen gefährden, daher müssen diese gemeldet werden.
+
+-----------
 
 ## 🌱 Hygiene
 
@@ -195,13 +231,21 @@ Bakterien vermehren sich durch Zellteilung rasant. Auf zu kühlende Produkten, w
 
 In Österreich musst du mindestens jährlich bei der Online Hygiene Schulung teilnehmen. Um dich, andere und Kooperationen zu schützen. [Termine siehst du auf deinem Dashboard oder im Bezirk Österreich](https://github.com/region%3Fbid=63&sub=events). Besonderheiten zu Betrieben findest du in den Betriebsteams. Der Inhalt der Schulung ist in diesem Kapitel zusammen gefasst. Die ausführliche Hygieneschulung, die mit dem Quiz auf der Plattform bestätigt werden muss ist auch gültig. Zu diesem Quiz findest du auf der Profilseite links.
 
+-----------
+
 Frage: R bis ich die Schulung für Abholungen brauche habe ich eine Übergangsfrist.
+
+-----------
 
 ### 🌱 Mindesthaltbarkeitsdatum (MHD)
 
 Das MHD ist ein Versprechen des Herstellers bis zu welchem das Lebensmittel spezifischen Eigenschaften wie Farbe, Textur, Geschmack, Konsistenz, etc. behält. Die Lebensmittel sind meistens auch danach nicht genießbar. Mit einem Hinweis können diese Lebensmittel auch nachdem das MHD überschritten ist noch weiter gegeben werden, auch über Fairteiler und Offene Kühlschränke (Ausnahme Ei siehe unten). Vor der Weitergabe oder dem Konsum bitte einen Sensorischer Test (Sehen, Riechen, Schmecken) durchführen falls dabei keine Verpackung geöffnet werden muss.
 
+-----------
+
 Frage: S Ananas in der Dose bei der das MHD 1 Mon. Überschritten ist muss ich öffnen und probieren bevor ich es weiter gebe.
+
+-----------
 
 ### 🌱 Verbrauchsdatums (VD) „zu verbrauchen bis …“
 
@@ -211,7 +255,11 @@ Das VD ist besonders relevant für Lebensmittel, bei denen eine sensorische Prü
 
 Bei korrektem Umgang können VD-Lebensmittel am selben Tag noch genießbar sein.
 
+-----------
+
 Frage: T Hackfleisch mit überschrittenem VD kann ich weiter geben, wenn ich darauf hinweise.
+
+-----------
 
 ### 🌱 Sensible Lebensmittel
 
@@ -255,9 +303,13 @@ Lagerung: dunkel, trocken
 
 🥚 Eier haben ein MHD von 28 Tage nach dem Legedatum. Sie dürfen nach Ablauf des MHD nicht mehr weiter gegeben oder roh verzehrt werden. Temperaturänderungen können die Schale der Eier beeinträchtigen und somit die Haltbarkeit verringern, da Bakterien wie Salmonellen eindringen können. Eier können selbst verwendet und auf mindestens 70 °C erhitzt werden. Danach sind sie etwa zwei Wochen haltbar.
 
+-----------
+
 Frage: U Zubereiteten Reis kann ich selbst sofort gefrieren und nach dem Auftauen sofort erhitzen und essen.
 
 Frage: V Eier mit 5 Tagen überschrittenem MHD darf ich nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen, die enthalten sein können, absterben; Toxine scheiden diese nicht aus.
+
+-----------
 
 ### 🌱 Abholung
 
@@ -265,7 +317,11 @@ Trage saubere Kleidung und binde deine Haare zusammen. Verwende saubere Transpor
 
 Beim Umgang mit offenen Lebensmitteln, wie Backwaren und bei Buffetabholungen müssen 30 Sekunden gründlich die Hände gewaschen werden. Sonst, sind saubere Einweghandschuhe unmittelbar vor dem Umgang mit den Lebensmitteln anzuziehen (nicht lose aus der Hosentasche).
 
+-----------
+
 Frage: W Dreckige Hände sind schon ein Problem auch wenn die Lebensmittel manchmal dreckiger sind
+
+-----------
 
 ### 🌱 Bei Krankheit kein Umgang mit offenen Lebensmitteln
 
@@ -278,7 +334,11 @@ Der Umgang mit Lebensmitteln ist zu unterlassen bei Krankheiten wie z.B.:
 - bei ansteckenden Krankheiten, v.a. Cholera, Typhus, Paratyphus, Hepatitis, Salmonellose
 - Bei Fieber über 38,5 °C
 
+-----------
+
 Frage: X wenn ich Durchfall habe und keine:r die Abholung übernimmt führe ich diese durch, da ich dafür verantwortlich bin.
+
+-----------
 
 ## 🌱 Außerdem
 
@@ -306,9 +366,13 @@ Eine:r aus dem Begrüßungsteam vermittelt dir Termine für 2 [Einführungsabhol
 - Wenn du alle 4 Einführungen gemacht hast kannst du deinen Ausweis unter "Profil-Einstellungen" -> "Ausweis" (links), [oder direkt hier](https://github.com/%3Fpage=settings&sub=passport) als PDF herunter laden um ihn auf dem Handy vorzuzeigen. Möchtest du diesen als Karte kontaktiere bitte eine:n BOT
 - Bitte mach deine Einführungen in den nächsten 6 Monaten, sie verfallen danach. Dann muss du bei eine Person des Begrüßungsteams um Wiederaufnahme des Einführungsprozesses bitten.
 
+-----------
+
 Frage: Y Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen
 
 Frage: Z Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
+
+-----------
 
 ## 🌱 Nach den Einführungen
 
@@ -344,7 +408,11 @@ Wenn du einen Ausweis hast und an einer der online “Hygieneschulung Österreic
 - In der Mitgliederliste siehst du auch die Telefonnummern, die du im Notfall nutzen sollst, wenn du Ersatz suchen musst.
 - Auf deinem eigenen Profil werden dir mögliche Abholtermine aller deiner Betriebe angezeigt: dein Profil -> Abholungen -> Abholoptionen
 
+-----------
+
 Frage: B bei betrieben ohne Fairnessregel darf ich so viele Termine für mich reservieren wie ich kann
+
+-----------
 
 ### 🌱 Kooperationen
 
@@ -415,7 +483,11 @@ Für das reinigen der  Fairteiler eignen sich Papier- und Hygienetücher, Wischt
 - Feuchte Reinigung und Desinfektion innen und Reinigung außen
 - Reinigen Fairteiler-Umgebung
 
+-----------
+
 Frage C Für Brot muss ich leider verpacken wenn keine Gebäckzange am Fairteiler ist
+
+-----------
 
 ### 🌱 Kosten und Geld
 
@@ -433,7 +505,12 @@ Für foodsharing-Arbeit sowie Bildungsarbeit können Spenden bestenfalls Sachspe
 Spendengelder an den Foodsharing Bezirk werden transparent für alle verwaltet.
 Der foodsharing e.V. mit Sitz in Berlin ist ein spendenfinanzierter Verein, der gelegentlich bei Kosten wie Versicherungen und für große foodsharing-Veranstaltungen unterstützt. „Haputsponsoren“ gibt es nicht.
 Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich hier im Wiki lesen.
+
+-----------
+
 Frage D Nicht einmal auf Pfandflaschen darf ich Geld verlangen
+
+-----------
 
 ## 🌱 foodsharing Bezirk
 
