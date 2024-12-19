@@ -659,17 +659,20 @@ BOTs verteilen Verantwortung und Aufgaben an weitere Mitglieder mittels Arbeitsg
 BOTs repräsentieren foodsharing in ihren Bezirken nach außen. Dafür steht ihnen eine foodsharing-E-Mail-Adresse des Bezirks, z.B. feldkirch@foodsharing.network, zur Verfügung.
 
 BOTs achten darauf, dass die Website als Kommunikationsplattform genutzt wird.
-
 # 📖 Handbuch
 
-Änderungswünsche in diesem Handbuch sind an [handbuch.vorarlberg@foodsharing.network](mailto:handbuch.vorarlberg@foodsharing.network), an die AG Handbuch im [Bezirk Vorarlberg](https://beta.foodsharing.at/groups?p=134) oder an ein Mitglied der AG zu senden.
+Änderungswünsche in diesem Handbuch sind an [handbuch.vorarlberg@foodsharing.network](mailto:handbuch.vorarlberg@foodsharing.network), an die AG Handbuch im [Bezirk Vorarlberg](https://foodsharing.at/groups?p=134) oder an ein Mitglied der AG zu senden.  
+In der AG darf sich jede:r Foodsaver:in bewerben.
 
 Für eine Änderung reicht eine einfache vorher-nachher-Gegenüberstellung.
 
-Intern wird zum Änderungswunsch ein Thread zur Diskussion im Forum erstellt. Spätestens 21 Tage nach Eingang wird eine mindestens 7 Tage aktive Abstimmung in der AG durchgeführt, ob und wie die Änderung angenommen und umgesetzt wird. Anschließend wird sie umgesetzt.
+Intern wird zum Änderungswunsch ein Thread zur Diskussion im Forum erstellt. Spätestens 21 Tage nach Eingang wird eine mindestens 7 Tage aktive Abstimmung in der AG durchgeführt, ob und wie die Änderung angenommen und umgesetzt wird. Anschließend wird sie umgesetzt.  
+Kleine, nicht inhaltliche Korrekturen werden schneller umgesetzt.
 
-In der AG darf sich jede:r Foodsaver:in bewerben.
+Änderungen werden auf [Github](https://github.com/foodsharingVorarlbergPascal/foodsharingHandbuchVorarlberg/wiki) gepflegt, damit die Versionshistorie eingesehen werden kann.
 
-Die Versionshistorie ist auf [Github](https://github.com/foodsharingVorarlbergPascal/foodsharingHandbuchVorarlberg/wiki) einsehbar.
+Eine Kopie als Printversion ist in der [Foodsharing Cloud (A)](https://cloud.foodsharing.at/s/E8TS5cwJM2qGF7J) zu finden.
 
-Eine Kopie als Printversion ist in der [Foodsharing Cloud](https://cloud.foodsharing.at/s/E8TS5cwJM2qGF7J) zu finden.
+## 📖 Ziel des Handbuchs
+
+Oberstes Ziel ist es, angehende Foodsaver:innen gezielt auf das Quiz und die Arbeit als Foodsaver:in vorzubereiten. Daher ist es vollständig, kurz, aber prägnant. Die Besonderheiten in Vorarlberg sind in diesem Handbuch nachschlagbar.
