@@ -475,7 +475,7 @@ Für Material oder Dienstleistungen können, wenn keine geldfreie Lösung gefund
 
 Für die foodsharing-Arbeit sowie Bildungsarbeit können idealerweise Sachspenden angenommen werden, z.B. Öl für Kochpartys, ein Lastenfahrrad für Abholungen, Ausstattung für einen Fairteiler, Handschuhe und Putzmittel. Spendengelder an den foodsharing-Bezirk werden transparent für alle verwaltet.
 
-Der foodsharing e.V. mit Sitz in Berlin ist ein spendenfinanzierter Verein, der gelegentlich bei Kosten wie Versicherungen und für große foodsharing-Veranstaltungen unterstützt. „Hauptsponsoren“ gibt es nicht. Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich hier im Wiki nachlesen.
+Der foodsharing e.V. mit Sitz in Berlin ist ein spendenfinanzierter Verein, der gelegentlich bei Kosten wie Versicherungen und für große foodsharing-Veranstaltungen unterstützt. „Hauptsponsoren“ gibt es nicht. Wie Gelder auf überregionalen Ebenen verwendet werden, kannst du ausführlich [hier im Wiki](https://wiki.foodsharing.de/Umgang_mit_Geld_bei_foodsharing) nachlesen.
 
 -----------
 
@@ -559,7 +559,7 @@ Nach dem Anlegen werden alle im Bezirk automatisch per Glocke informiert.
 ### 🛒 1. Pinnwandeintrag (Vorschlag)
 
 > Der Betrieb wird angesprochen, wenn wir etwa 100% der Abholungen garantieren können.  
-> Schreibt mir, wie oft und unter welchen Umständen (morgens, abends, Mi., Fr., Fahrrad ...) ihr beim Betrieb Lebensmittel retten könnt.
+> Schreibt wie oft und unter welchen Umständen (morgens, abends, Mi., Fr., Fahrrad ...), ihr beim Betrieb Lebensmittel retten könnt.
 
 ### 🛒 Öffentliche Informationen zum Betrieb (Vorschlag)
 
@@ -570,8 +570,6 @@ Nach dem Anlegen werden alle im Bezirk automatisch per Glocke informiert.
 Verwende die [Kooperationszusammenfassung auf einem Papier](https://cloud.foodsharing.at/s/oL8JR4ACPK2yctN), um den Betrieb mit einer Checkliste über die Kooperation und die Ansprechpartner zu informieren.
 
 Im Wiki kannst du die [Checkliste für den Kooperationsaufbau](https://wiki.foodsharing.de/Kooperationsaufbau_-_Checkliste) sowie [Formulare und Mustertexte](https://wiki.foodsharing.de/Formulare_und_Mustertexte_f%C3%BCr_foodsharing-Bezirke#4.29_Betriebe) als Unterstützung und zum Training nutzen.
-
-Kooperationen werden meist durch ein Gespräch abgelehnt oder nach mehreren Gesprächen bzw. einer Abholung zustande kommen.
 
 ### Weitere Dokumente
 
@@ -598,7 +596,7 @@ Wichtig:
 
 ### 🛒 Beispiel bei E-Mails (Vorschlag)
 
-> Im Anhang habe ich wichtige Unterlagen und weitere Informationen zu uns zusammengefasst.  
+> Im Anhang sind wichtige Unterlagen und weitere Informationen zu uns zusammengefasst.  
 > Die weiteren Informationen sind:
 >
 > - KooperationsZusammenfassung.pdf  
@@ -633,7 +631,7 @@ Wenn eine Kooperation gefährdet ist, suchen BVs Hilfe bei den BOTs. Für Ketten
 
 ### 🛒 Betriebsverantwortung abgeben oder teilen
 
-Wenn die Betriebsverantwortung nicht alleine geführt werden soll oder abgegeben werden muss, schlage den zuständigen Botschafter:innen einen zuverlässigen und vertrauensvollen Foodsaver:in vor, der das Quiz für Betriebsverantwortliche bestanden hat und dem du die Aufgabe zutraust. Du kannst auch die Bots um Hilfe bei der Suche bitten.
+Wenn die Betriebsverantwortung nicht alleine geführt werden soll oder abgegeben werden muss, schlage den zuständigen Botschafter:innen einen zuverlässigen und vertrauensvollen Foodsaver:in vor, der das Quiz für Betriebsverantwortliche bestanden hat und dem du die Aufgabe zutraust. Du kannst auch die BOTs um Hilfe bei der Suche bitten.
 
 Informiere deine:n Nachfolger:in ggf. über Probleme.
 
