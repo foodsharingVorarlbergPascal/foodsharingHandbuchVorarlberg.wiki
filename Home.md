@@ -123,7 +123,7 @@ Als Foodsaver:in garantiere ich, während der Abholungen oder danach keine noch 
 
 Des Weiteren verpflichte ich mich, den Ort, an dem die Ware entgegengenommen bzw. getrennt wird, mindestens so sauber zu hinterlassen, wie ich ihn vorgefunden habe. Die Lebensmittel werden zu den Zeiten abgeholt, zu welchen es die Lebensmittelspendebetriebe wünschen. Normalerweise sind dies feste Zeiten, allerdings stehen die Foodsavenden auch bereit, um außerterminlich Lebensmittel abzuholen. 
 
-Ich bestätige, die Verhaltensregeln einzuhalten. Verstöße anderer Foodsavenden melde ich einem/einer Betriebsverantwortlichen oder Botschafter:in. 
+Ich bestätige, die Regeln einzuhalten. Verletzungen anderer Foodsavenden melde ich einem/einer Betriebsverantwortlichen oder Botschafter:in. 
 
 -----------
 
@@ -131,9 +131,9 @@ Frage: **I** Mit der Bestätigung der Rechtsvereinbarung für Foodsavende darf i
 
 -----------
 
-## 🌱 Verhaltensregeln
+## 🌱 Regeln
 
-Die Verhaltensregeln sind im Wiki als [Verhaltensregeln](https://wiki.foodsharing.de/Verhaltensregeln), [Regelverletzungen, Konsequenzen und Bearbeitung](https://wiki.foodsharing.de/Regelverletzungen_-_Konsequenzen_und_Bearbeitung), [Grundsätze](https://wiki.foodsharing.de/Grunds%C3%A4tze) und [Kontext und Selbstverständnis](https://wiki.foodsharing.de/Kontext_und_Selbstverst%C3%A4ndnis) sehr ausführlich beschrieben und erläutert. Diese Punkte sind hier redundanzfrei zusammengefasst.
+Die Regeln sind im Wiki als [Verhaltensregeln](https://wiki.foodsharing.de/Verhaltensregeln), [Regelverletzungen, Konsequenzen und Bearbeitung](https://wiki.foodsharing.de/Regelverletzungen_-_Konsequenzen_und_Bearbeitung), [Grundsätze](https://wiki.foodsharing.de/Grunds%C3%A4tze) und [Kontext und Selbstverständnis](https://wiki.foodsharing.de/Kontext_und_Selbstverst%C3%A4ndnis) sehr ausführlich beschrieben und erläutert. Diese Punkte sind hier redundanzfrei zusammengefasst.
 
 - Foodsavende sind verpflichtet, in ihrem Profil auf der foodsharing-Plattform Name, Postadresse, Geburtsdatum, Profilfoto, auf dem sie erkennbar sind, und eine Telefonnummer korrekt einzutragen, aktuell zu halten und sie auf Anfrage mit einem Ausweisdokument nachzuweisen.
 - Informationen zu den internen Abläufen bei foodsharing (z.B. persönliche Daten anderer Foodsavenden, Details zu Kooperationen, Abholzeiten) dürfen nur innerhalb von foodsharing und nur an die Foodsavenden kommuniziert werden, die sie für die Arbeit bei foodsharing benötigen.
@@ -179,7 +179,7 @@ Frage: **O** Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
 
 ### 🌱 Als Foodsaver:in erkläre ich,
 
-die in dieser Vereinbarung festgehaltenen Werte zu achten und foodsharing nicht zu schädigen. Dies beinhaltet insbesondere die Pflicht, jegliche diskreditierenden Aussagen gegen foodsharing, ihre Botschafter:innen, Foodsavenden und anderen Unterstützer:innen, auch nach Beendigung meiner Teilnahme als Foodsaver:in, zu unterlassen. Ich nehme zur Kenntnis, dass ich bei Verstoß gegen diese Erklärung, insbesondere wenn ich foodsharing durch meine Handlungen oder Aussagen vorsätzlich oder grob fahrlässig schädige, von einer Teilnahme als Foodsaver:in ausgeschlossen werde bzw. mir die Teilnahme als Foodsaver:in untersagt wird. 
+die in dieser Vereinbarung festgehaltenen Werte zu achten und foodsharing nicht zu schädigen. Dies beinhaltet insbesondere die Pflicht, jegliche diskreditierenden Aussagen gegen foodsharing, ihre Botschafter:innen, Foodsavenden und anderen Unterstützer:innen, auch nach Beendigung meiner Teilnahme als Foodsaver:in, zu unterlassen. Ich nehme zur Kenntnis, dass ich bei Verletzungen diese Erklärung, insbesondere wenn ich foodsharing durch meine Handlungen oder Aussagen vorsätzlich oder grob fahrlässig schädige, von einer Teilnahme als Foodsaver:in ausgeschlossen werde bzw. mir die Teilnahme als Foodsaver:in untersagt wird. 
 
 Ich verpflichte mich, über aktuelle Informationen und Neuigkeiten auf dem Laufenden zu bleiben (Mails lesen). 
 
@@ -187,7 +187,7 @@ Foodsharing ist parteipolitisch neutral und religionsunabhängig.
 
 ### 🌱 Meldung und Konsequenzen
 
-Alle Mitglieder sollen unbedingt Verstöße gegen Verhaltensregeln von anderen Mitgliedern oder sich selbst melden. Die Meldungen sind per persönlicher Nachricht an eine:n BV oder BOT zu senden.
+Alle Mitglieder sollen unbedingt Verletzungen von Regeln durch anderen Mitgliedern oder sich selbst melden. Die Meldungen sind an eine:n BV oder BOT zu senden.
 
 Als Foodsaver:in habe ich die volle Verantwortung für die Lebensmittel, die ich abhole, und muss selbst entscheiden, ob diese für den Verzehr bzw. die Weitergabe noch geeignet sind. 
 
@@ -517,11 +517,11 @@ Bevor ich aktiv werde, verpflichte ich mich, mit den Botschafter\*innen meiner R
 
 Vor der Ansprache eines Betriebs überprüfe ich, ob dieser bereits eingetragen ist. Nach jedem Kontakt trage ich alle relevanten Informationen noch am selben Tag bei foodsharing.at ein oder aktualisiere die Informationen, die bei der Betriebseintragung abgefragt werden.
 
-Alle Betriebe, die ich im Rahmen von foodsharing anlege und anspreche, sind Teil des foodsharing-Netzwerks. Wird mir aufgrund von Verstößen gegen die foodsharing-Regeln die Betriebsverantwortlichkeit entzogen, übernimmt bis zur Ernennung eines neuen Betriebsverantwortlichen der/die zuständige Botschafter\*in die Verantwortung. Das Gleiche gilt nach freiwilligem Rückzug als Betriebsverantwortliche:r. Es ist untersagt, die Kooperation zwischen foodsharing und einem Betrieb ohne Einverständnis und Absprache mit den Bundeslandbotschafter:innen oder dem Orgateam zu beenden.
+Alle Betriebe, die ich im Rahmen von foodsharing anlege und anspreche, sind Teil des foodsharing-Netzwerks. Wird mir aufgrund von Verletzungen der foodsharing-Regeln die Betriebsverantwortlichkeit entzogen, übernimmt bis zur Ernennung eines neuen Betriebsverantwortlichen der/die zuständige Botschafter\*in die Verantwortung. Das Gleiche gilt nach freiwilligem Rückzug als Betriebsverantwortliche:r. Es ist untersagt, die Kooperation zwischen foodsharing und einem Betrieb ohne Einverständnis und Absprache mit den Bundeslandbotschafter:innen oder dem Orgateam zu beenden.
 
 Ich sorge dafür, dass es bei allen Betrieben, für die ich verantwortlich bin, eine gute Stimmung gibt und sich alle Beteiligten – Foodsaver sowie Angestellte – wohlfühlen. Um Problemen vorzubeugen oder diese schnell zu lösen, werde ich ausreichend kommunizieren.
 
-Ich verpflichte mich, jeden Verstoß gegen die Verhaltensregeln zu überprüfen, gegebenenfalls Konsequenzen zu ziehen, zu schlichten und nach Absprache mit den zugehörigen Botschafter:innen einzelne Foodsavende aus dem Team zu nehmen.
+Ich verpflichte mich, jede Verletzung der Regeln zu überprüfen, gegebenenfalls Konsequenzen zu ziehen, zu schlichten und nach Absprache mit den zugehörigen Botschafter:innen einzelne Foodsavende aus dem Team zu nehmen.
 
 Wichtige Informationen zum Status der Kooperation sowie Änderungen werde ich umgehend auf die Pinnwand schreiben oder unter „Betrieb“ einarbeiten.
 
