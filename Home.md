@@ -386,7 +386,7 @@ Frage: **B** Bei Betrieben ohne Fairnessregel darf ich so viele Termine für mic
 
 -----------
 
-### 🌱 Kooperationen
+# 🌱 Kooperationen
 
 Kooperationen werden von BVs organisiert. Wir überzeugen sie, unverkäufliche Lebensmittel an uns zu verschenken, mit den folgenden Stichpunkten:
 
@@ -402,12 +402,12 @@ Wenn du Betriebe ansprechen möchtest, benötigst du bereits den fs-Ausweis und 
 
 Es ist sehr willkommen, wenn foodsharing bekannter wird. Helfe uns dabei, indem du deinen Freunden von der Initiative erzählst. Denn mehr Helfer bedeutet mehr Kooperationen und mehr Lebensmittelrettung.
 
-### 🌱 Weitere Informationen
+# 🌱 Weitere Informationen
 
 - Den aktuellen Status der Vorarlberger Bezirke findest du in den Status-Threads der Bezirksforen.
 - Wir haben keine weiteren Internetauftritte! Facebook-Seiten oder andere Social-Media-Seiten mit ähnlichen Namen verfolgen zwar ähnliche Ziele, sind jedoch nicht dieselben Initiativen.
 
-### 🌱 Fairteilung, Fairteiler, Offene Kühlschränke und Abgabestellen
+# 🌱 Fairteilung, Fairteiler, Offene Kühlschränke und Abgabestellen
 
 Fairteilung bedeutet, dass etwas bedingungslos und gerecht an andere verteilt wird. Verteilt werden kann an Freunde, Nachbarn, Bekannte, online über foodsharing.at als Essenskorb, in Flüchtlingslagern, Obdachlosenhilfen, Sportvereinen usw.
 
@@ -461,7 +461,7 @@ Frage: **C** Brot muss ich leider verpacken, wenn keine Gebäckzange im Fairteil
 
 -----------
 
-### 🌱 Kosten und Geld
+# 🌱 Kosten und Geld
 
 Das Retten und Fairteilen von Lebensmitteln findet ausnahmslos geldfrei statt. Die Anmeldung auf der foodsharing-Plattform ist kostenlos, nicht kommerziell und ohne Werbung und wird es auch für immer bleiben.
 
@@ -483,7 +483,7 @@ Frage: **D** Nicht einmal auf Pfandflaschen darf ich Geld verlangen.
 
 -----------
 
-## 🌱 foodsharing Bezirk
+# 🌱 foodsharing Bezirk
 
 In Vorarlberg gibt es die foodsharing-Bezirke Bregenz, Bregenzerwald, Dornbirn, Feldkirch und Bludenz. Mittelberg gehört zum foodsharing-Bezirk Oberallgäu.
 
