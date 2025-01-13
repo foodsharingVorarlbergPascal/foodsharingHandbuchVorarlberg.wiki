@@ -325,7 +325,7 @@ Daher bitten wir alle, Lebensmittel nur in Betrieben zu retten, die sie ökologi
 
 Um weitere Kürzel und ihre Bedeutungen zu erfahren, siehe [Glossar – foodsharing Wiki](https://wiki.foodsharing.de/Glossar).
 
-## 🌱 Weitere Schritte: Weg zum foodsharing-Ausweis
+## 🌱 Weg zum foodsharing-Ausweis
 
 Nach dem erfolgreich bestandenen Quiz wirst du gefragt, in welchem Bezirk du wohnst. Trete anschließend gerne mehreren Bezirken in Vorarlberg bei, die für dich in Frage kommen.
 
