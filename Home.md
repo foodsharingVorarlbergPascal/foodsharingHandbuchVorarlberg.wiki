@@ -683,4 +683,5 @@ Oberstes Ziel ist es, angehende Foodsaver:innen gezielt auf das Quiz und die Arb
 **Kopien, Weiterleitungen**
 - Original auf [Github](https://github.com/foodsharingVorarlbergPascal/foodsharingHandbuchVorarlberg/wiki) mit Versionshistorie
 - [Printversion in der Foodsharing Cloud (A)](https://cloud.foodsharing.at/s/E8TS5cwJM2qGF7J)
+- [Im Bezirksforum](https://foodsharing.at/region?bid=134&sub=forum&tid=279053) ([.de](https://foodsharing.de/region?bid=134&sub=forum&tid=279053), [beta...at](https://beta.foodsharing.at/region?bid=134&sub=forum&tid=279053), [beta...de](https://beta.foodsharing.de/region?bid=134&sub=forum&tid=279053))
 - Tiny Weiterleitung: http://tiny.cc/fsHand
