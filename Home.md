@@ -172,7 +172,7 @@ Frage: **J** Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigiere
 Frage: **K** Freunde ohne Foodsharing-Ausweis dürfen nur außerhalb des Betriebs als Tragehilfe helfen.  
 Frage: **L** Befinden sich 2 Abholtermine nebeneinander, müssen die 2 eingetragenen Personen zeitgleich in den Betrieb.  
 Frage: **M** Der Betrieb sieht am Foodsharing-Ausweis, dass ich die Verantwortung für die Produkte übernehme.  
-Frage: **N** Wenn ich mich für eine Abholung eintrage, muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss ich dann aber für Ersatz sorgen.  
+Frage: **N** Wenn ich mich für eine Abholung eintrage, muss ich diese durchführen und sollte sie nur in Ausnahmefällen absagen, muss dann aber für Ersatz sorgen.  
 Frage: **O** Im Betriebsteam haben alle die gleichen Aufgaben, inklusive BV.
 
 -----------
