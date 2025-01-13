@@ -674,3 +674,12 @@ Eine Kopie als Printversion ist in der [Foodsharing Cloud (A)](https://cloud.foo
 ## 📖 Ziel des Handbuchs
 
 Oberstes Ziel ist es, angehende Foodsaver:innen gezielt auf das Quiz und die Arbeit als Foodsaver:in vorzubereiten. Daher ist es vollständig, kurz, aber prägnant. Die Besonderheiten in Vorarlberg sind in diesem Handbuch nachschlagbar.
+
+## 📖 Links zum Handbuch
+### 📖 Bezirke
+- [Dornbirn](https://beta.foodsharing.at/region/811)
+- [Bludenz](https://beta.foodsharing.at/region/4456)
+- [Bregenz](https://beta.foodsharing.at/region/4454)
+- [Bregenzerwald](https://beta.foodsharing.at/region/1492)
+- [Feldkirch](https://beta.foodsharing.at/region/4455)
+- [Vorarlberg](https://beta.foodsharing.at/region/134)
