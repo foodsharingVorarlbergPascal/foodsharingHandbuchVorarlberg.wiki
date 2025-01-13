@@ -667,19 +667,20 @@ Für eine Änderung reicht eine einfache vorher-nachher-Gegenüberstellung.
 Intern wird zum Änderungswunsch ein Thread zur Diskussion im Forum erstellt. Spätestens 21 Tage nach Eingang wird eine mindestens 7 Tage aktive Abstimmung in der AG durchgeführt, ob und wie die Änderung angenommen und umgesetzt wird. Anschließend wird sie umgesetzt.  
 Kleine, nicht inhaltliche Korrekturen werden schneller umgesetzt.
 
-Änderungen werden auf [Github](https://github.com/foodsharingVorarlbergPascal/foodsharingHandbuchVorarlberg/wiki) gepflegt, damit die Versionshistorie eingesehen werden kann.
-
-Eine Kopie als Printversion ist in der [Foodsharing Cloud (A)](https://cloud.foodsharing.at/s/E8TS5cwJM2qGF7J) zu finden.
-
 ## 📖 Ziel des Handbuchs
 
 Oberstes Ziel ist es, angehende Foodsaver:innen gezielt auf das Quiz und die Arbeit als Foodsaver:in vorzubereiten. Daher ist es vollständig, kurz, aber prägnant. Die Besonderheiten in Vorarlberg sind in diesem Handbuch nachschlagbar.
 
 ## 📖 Links zum Handbuch
-### 📖 Bezirke
+**Bezirke**
 - [Dornbirn](https://beta.foodsharing.at/region/811)
 - [Bludenz](https://beta.foodsharing.at/region/4456)
 - [Bregenz](https://beta.foodsharing.at/region/4454)
 - [Bregenzerwald](https://beta.foodsharing.at/region/1492)
 - [Feldkirch](https://beta.foodsharing.at/region/4455)
 - [Vorarlberg](https://beta.foodsharing.at/region/134)
+
+**Kopien, Weiterleitungen**
+- Original auf [Github](https://github.com/foodsharingVorarlbergPascal/foodsharingHandbuchVorarlberg/wiki) mit Versionshistorie
+- [Printversion in der Foodsharing Cloud (A)](https://cloud.foodsharing.at/s/E8TS5cwJM2qGF7J)
+- Tiny Weiterleitung: http://tiny.cc/fsHand
