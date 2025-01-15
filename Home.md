@@ -9,7 +9,7 @@ Dieses Handbuch ist eine Einführung und ein Nachschlagewerk für alle Foodsaven
 
 Es hilft dir zur Vorbereitung auf das Quiz, dient als Einführung und beinhaltet alle wichtigen Informationen, die für foodsharing in Vorarlberg wichtig sind.
 
-Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese musst du abgeben. Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
+Notiere dir gleich die Buchstaben der richtigen Aussagen und Antworten. Diese musst du formlos abgeben z.B. "Antworten sind ADE...". Im Folgenden notiere z.B. nur A (B und F sind nämlich falsch).
 
 -----------
 
@@ -52,7 +52,7 @@ Frage: **C** Foodsharende dürfen bei Betrieben Lebensmittel abholen.
 
 -----------
 
-Frage: Foodsavende **D** haben weitere Einführungen erhalten, **E** können sich selbstständig in Abholtermine eintragen, **F** können Betriebe zur Kooperation bitten.
+Frage: Foodsavende **D** haben Einführungen erhalten, **E** können sich selbstständig in Abholtermine eintragen, **F** können Betriebe zur Kooperation bitten.
 
 -----------
 
@@ -212,7 +212,7 @@ In Österreich ist eine jährliche Teilnahme an der Online-Hygieneschulung erfor
 
 -----------
 
-Frage: **R** Bis ich die Schulung für Abholungen benötige, habe ich eine Übergangsfrist.
+Frage: **R** Bis ich die Hygieneschulung benötige, habe ich eine Übergangsfrist.
 
 -----------
 
@@ -281,8 +281,8 @@ Lagerung: dunkel und trocken.
 
 -----------
 
-Frage: **U** Kann ich zubereiteten Reis sofort einfrieren und nach dem Auftauen direkt erhitzen und essen?  
-Frage: **V** Darf ich Eier mit 5 Tagen überschrittenem MHD nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen absterben, während Toxine nicht ausgeschieden werden?
+Frage: **U** Ich es ist nicht riskant zubereiteten Reis sofort einzufrieren und nach dem Auftauen direkt erhitzen und essen.  
+Frage: **V** Ich darf Eier mit 5 Tagen überschrittenem MHD nicht weitergeben, aber selbst Kekse daraus backen, da Salmonellen absterben, während Toxine nicht ausgeschieden werden.
 
 -----------
 
@@ -343,7 +343,7 @@ Eine:r aus dem Begrüßungsteam vermittelt dir Termine für zwei Einführungsabh
 
 Frage: **Y** Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen.  
 Frage: **Z** Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
-
+Es kommen noch weitere Fragen
 -----------
 
 ## 🌱 Nach den Einführungen
@@ -382,7 +382,7 @@ Wenn du einen Ausweis hast und an einer der Online-Hygieneschulungen in Österre
 
 -----------
 
-Frage: **B** Bei Betrieben ohne Fairnessregel darf ich so viele Termine für mich reservieren, wie ich kann.
+Frage: **B** Bei Betrieben ohne Fairnessregel darf ich theoretisch so viele Termine für mich reservieren, wie ich will.
 
 -----------
 
