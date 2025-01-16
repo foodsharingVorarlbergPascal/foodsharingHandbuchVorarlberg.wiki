@@ -145,17 +145,13 @@ Frage: **J** Ich muss meinen echten Namen angeben, sonst muss ich ihn korrigiere
 -----------
 ### 🌱 Verhalten bei Abholungen
 
-- Pünktliche Abholung, nicht überpünktlich.
+- Die Abholenden sind stets höflich, rücksichtsvoll und pünktlich, jedoch nicht überpünktlich. Sie orientieren sich an den Wünschen der Mitarbeiter, hinterlassen den Abholort ordentlich und akzeptieren eine Wartezeit von bis zu 15 Minuten. Diskussionen und Kommentare zur Menge, Art und Verwendung der von den FS geretteten Lebensmittel sind zu unterlassen.
 - Kein Mitbringen von Personen ohne Foodsharing-Ausweis (keine Kinder, keine Tiere). Weitere Personen müssen als "Tragehilfe" abseits des Betriebs warten (z.B. wenn du zu wenig Kapazität eingeplant hast).
 - Es dürfen nur diejenigen abholen, die für den Termin eingetragen sind oder als Ersatz einspringen. Angehende FS dürfen nach Akzeptieren der Rechtsvereinbarung und Genehmigung des Begrüßungsteams eine Einführungsabholung gemeinsam mit einem FS durchführen.
 - Der FS-Ausweis muss mitgeführt und unaufgefordert in der Hand gehalten werden.
 - Abholungen außerhalb der festgelegten Termine sind nur nach Absprache mit einem BV und Termin auf der Plattform erlaubt.
-- Holen mehrere FS gemeinsam ab, dann betreten und verlassen sie den Betrieb gemeinsam und führen die Abholung ohne Diskussion durch. Gerettetes wird, wenn nicht anders vereinbart, gerecht geteilt.
+- Holen mehrere FS gemeinsam ab, dann betreten und verlassen sie den Betrieb gemeinsam. Gerettetes wird diskussionslos und wenn nicht anders vereinbart, gerecht geteilt.
 - Alle übergebenen Lebensmittel, die noch genießbar sind, werden mitgenommen.
-- Während der Abholung ist Rücksicht auf die Kundschaft und Beschäftigten des Betriebs zu nehmen. Diskussionen werden nicht geführt.
-- Kommentare zu Menge, Art und Verwendung der von den FS geretteten LM sind zu unterlassen.
-- Die Abholenden sind immer höflich.
-- Die Abholenden richten sich nach den Wünschen der Beschäftigten und hinterlassen den Abholort ordentlich. Eine vom Betrieb gewünschte Wartezeit bis 15 Minuten muss akzeptiert werden.
 - Auf Pfandverpackungen wird bei der Abholung Pfand gezahlt; dieser darf bei der Weitergabe verlangt werden.
 - Foodsavende müssen vor der Abholung Pinnwandeinträge, Besonderheiten und Chat aus dem Betriebsteam kennen.
 - Alle Abholungen bei Betrieben werden über die jeweilige Betriebsseite auf der Online-Plattform von foodsharing koordiniert. Nur in Absprache mit den BOTs können, wenn erforderlich, andere Kommunikationswege genutzt werden, sofern dadurch kein Teammitglied ausgeschlossen wird.
