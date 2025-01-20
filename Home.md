@@ -671,11 +671,11 @@ Oberstes Ziel ist es, angehende Foodsaver:innen gezielt auf das Quiz und die Arb
 
 ## 📖 Links zum Handbuch
 **Bezirke**
-- [Dornbirn](https://beta.foodsharing.at/region/811), [Willkommen](https://beta.foodsharing.at/region?bid=811&sub=forum&tid=279135)
-- [Bludenz](https://beta.foodsharing.at/region/4456), [Willkommen](https://beta.foodsharing.at/region?bid=4456&sub=forum&tid=195216)
-- [Bregenz](https://beta.foodsharing.at/region/4454), [Willkommen](https://beta.foodsharing.at/region?bid=4454&sub=forum&tid=188682)
-- [Bregenzerwald](https://beta.foodsharing.at/region/1492), [Willkommen](https://beta.foodsharing.at/region?bid=1492&sub=forum&tid=249971)
-- [Feldkirch](https://beta.foodsharing.at/region/4455), [Willkommen](https://beta.foodsharing.at/region?bid=4455&sub=forum&tid=188675)
+- [Dornbirn](https://beta.foodsharing.at/region/811), [Willkommen](https://beta.foodsharing.at/region?bid=811&sub=forum&tid=279135), [Hygiene](https://beta.foodsharing.at/region?bid=811&sub=forum&tid=270499)
+- [Bludenz](https://beta.foodsharing.at/region/4456), [Willkommen](https://beta.foodsharing.at/region?bid=4456&sub=forum&tid=195216), [Hygiene](https://beta.foodsharing.at/region?bid=4456&sub=forum&tid=270496)
+- [Bregenz](https://beta.foodsharing.at/region/4454), [Willkommen](https://beta.foodsharing.at/region?bid=4454&sub=forum&tid=188682), [Hygiene](https://beta.foodsharing.at/region?bid=4454&sub=forum&tid=270495)
+- [Bregenzerwald](https://beta.foodsharing.at/region/1492), [Willkommen](https://beta.foodsharing.at/region?bid=1492&sub=forum&tid=249971), [Hygiene](https://beta.foodsharing.at/region?bid=1492&sub=forum&tid=270498)
+- [Feldkirch](https://beta.foodsharing.at/region/4455), [Willkommen](https://beta.foodsharing.at/region?bid=4455&sub=forum&tid=188675), [Hygiene](https://beta.foodsharing.at/region?bid=4455&sub=forum&tid=270497)
 - [Vorarlberg](https://beta.foodsharing.at/region/134)
 
 **Kopien, Weiterleitungen**
