@@ -204,7 +204,8 @@ Bakterien vermehren sich rasant durch Zellteilung. Eine unterbrochene Kühlkette
 
 ### 🌱 Basisschulung
 
-In Österreich ist eine jährliche Teilnahme an der Online-Hygieneschulung erforderlich, um dich, andere und Kooperationen zu schützen. [Termine findest du auf deinem Dashboard oder im Bezirk Österreich](https://foodsharing.at/region?bid=63&sub=events). Besonderheiten zu Betrieben sind in den Betriebsteams zu finden. Der Inhalt der Schulung ist in diesem Kapitel zusammengefasst. Die ausführliche Hygieneschulung, die mit einem Quiz auf der Plattform bestätigt werden muss, ist ebenfalls gültig. Das Quiz findest du auf der Profilseite links.
+In Österreich ist eine jährliche Teilnahme an der Online-Hygieneschulung erforderlich, um dich, andere und Kooperationen zu schützen. [Termine findest du auf deinem Dashboard oder im Bezirk Österreich](https://foodsharing.at/region?bid=63&sub=events). Der Inhalt der Schulung ist in diesem Kapitel zusammengefasst.
+Die ausführliche Hygieneschulung, die mit einem Quiz auf der Plattform bestätigt werden muss, ist ebenfalls gültig und kann ich manchen Betrieben nötig sein. Das Quiz findest du auf der [Profilseite links](https://foodsharing.at/user/current/settings?sub=hygiene). Alle anderen Schulungen, z.B. die der METRO sind nicht gültig.
 
 -----------
 
@@ -340,6 +341,7 @@ Eine:r aus dem Begrüßungsteam vermittelt dir Termine für zwei Einführungsabh
 Frage: **Y** Sobald ich mit dem Einführungsprozess durch bin, kann ich mich in die Abholungstermine in den Betriebsteams eintragen.  
 Frage: **Z** Ich muss die Ergebnisse aus diesen Fragen an die Person senden, die mich begrüßt.
 Es kommen noch weitere Fragen
+
 -----------
 
 ## 🌱 Nach den Einführungen
